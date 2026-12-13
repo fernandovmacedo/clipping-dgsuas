@@ -5,51 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Clipping de 07/12/2026 — Clipping de notícias Rede SUAS</title>
+  <script src="../static/tema.js"></script>
+  <link rel="stylesheet" href="../static/govbr/core-lite.min.css">
   <link rel="stylesheet" href="../static/site.css">
   <script type="module" src="../static/site.js"></script>
 </head>
 <body data-raiz="../" data-dia="2026-12-07">
-  <a class="pular" href="#conteudo">Ir ao conteúdo</a>
-  <header class="cabecalho">
-    <div class="faixa largura">
-      <a class="marca" href="../index.html">Clipping de notícias Rede SUAS</a>
-      <div class="ferramentas">
-        <form class="busca-cabecalho" action="../2026-12-07/clipping.html">
-          <label class="sr" for="busca-edicao">Buscar na edição</label>
-          <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
-          <button type="submit">Buscar</button>
-        </form>
-        <form data-data data-destino="index.html" hidden>
-          <label class="sr" for="data-edicao">Data da edição</label>
-          <input type="date" id="data-edicao" name="dia" value="2026-12-07" required>
-          <button type="submit">Abrir edição</button>
-          <span class="sr" role="status"></span>
+  <a class="br-button primary pular" href="#conteudo">Ir ao conteúdo</a>
+  <header class="br-header small cabecalho">
+    <div class="largura">
+      <div class="header-bottom faixa">
+        <div class="header-menu">
+          <img class="header-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+          <span class="br-divider vertical" aria-hidden="true"></span>
+          <a class="header-title marca" href="../index.html">Clipping de notícias Rede SUAS</a>
+        </div>
+        <button class="br-button circle small tema-botao" type="button" data-tema-botao
+                aria-label="Modo noturno" aria-pressed="false" hidden><span aria-hidden="true">☾</span></button>
+        <form class="busca-cabecalho" role="search" action="../2026-12-07/clipping.html">
+          <div class="br-input input-highlight small">
+            <label class="sr" for="busca-edicao">Buscar na edição</label>
+            <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
+          </div>
+          <button class="br-button primary small" type="submit">Buscar</button>
         </form>
       </div>
+      <nav class="menu" aria-label="Seções">
+        <a href="../2026-12-07/index.html#snas">SNAS</a>
+<a href="../2026-12-07/index.html#suas">SUAS</a>
+<a href="../2026-12-07/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-07/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo</a>
+
+      </nav>
     </div>
-    <nav class="menu largura" aria-label="Seções">
-      <a href="../2026-12-07/index.html#snas">SNAS</a>
-      <a href="../2026-12-07/index.html#suas">SUAS</a>
-      <a href="../2026-12-07/index.html#estendido">Cadastro Único e benefícios</a>
-      <a href="../2026-12-07/index.html#mds">MDS</a>
-      <a href="../arquivo/index.html">Arquivo</a>
-    </nav>
   </header>
-  <main class="largura" id="conteudo">
+  <main class="largura" id="conteudo" tabindex="-1">
     <div class="edicao">
       <div>
-        <time datetime="2026-12-07">07/12/2026</time>
-<span class="etiqueta">Histórica</span>      </div>
-      <nav aria-label="Edições vizinhas">
-<a rel="prev" href="../2026-12-06/index.html">← Anterior <span class="sr">06/12/2026</span></a><a rel="next" href="../2026-12-08/index.html">Seguinte → <span class="sr">08/12/2026</span></a>      </nav>
+<p class="data-atual">Edição de <time datetime="2026-12-07">07/12/2026</time></p><span class="br-tag small etiqueta">Histórica</span>      </div>
+      <div class="edicao-controles">
+        <form class="seletor-data" data-data data-destino="index.html" hidden>
+  <div class="br-input">
+    <label for="data-edicao">Data da edição</label>
+    <input type="date" id="data-edicao" name="dia" value="2026-12-07" required>
+  </div>
+  <button class="br-button secondary" type="submit">Abrir edição</button>
+  <p class="sr" role="status"></p>
+</form>
+
+        <nav class="edicoes-vizinhas" aria-label="Edições vizinhas">
+<a rel="prev" href="../2026-12-06/index.html"><span aria-hidden="true">←</span> Anterior <span class="sr">06/12/2026</span></a><a rel="next" href="../2026-12-08/index.html">Seguinte <span aria-hidden="true">→</span> <span class="sr">08/12/2026</span></a>        </nav>
+      </div>
     </div>
 <h1>Clipping da edição</h1>
 <div data-clipping data-index="../2026-12-07/indice.json">
-  <form class="filtros" data-filtros hidden>
-    <label>Título <input type="search" name="q"></label>
-    <label>Seção <select name="secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select></label>
-    <label>Veículo <select name="fonte"><option value="">Todos</option><option>A Crítica</option><option>A Gazeta do Acre</option><option>A Notícia</option><option>Agora RN</option><option>Brasil de Fato</option><option>Congresso em Foco</option><option>ContilNet Notícias</option><option>Correio do Povo</option><option>Diário Catarinense</option><option>Diário da Manhã</option><option>Diário do Comércio</option><option>Diário do Nordeste</option><option>Diário do Pará</option><option>Diário do Vale</option><option>Diário dos Campos</option><option>Folha de Londrina</option><option>g1</option><option>Gazeta do Povo</option><option>GP1</option><option>Imirante.com (O Estado do Maranhão)</option><option>InfoMoney</option><option>Jornal de Brasília</option><option>Jornal de Santa Catarina</option><option>Jornal Opinião</option><option>Jornal Pequeno</option><option>Jornal Primeira Página</option><option>Meia Hora</option><option>Midiamax</option><option>Notícias da Prefeitura de Aparecida de Goiânia</option><option>Notícias da Prefeitura de Avaré</option><option>Notícias da Prefeitura de Baraúna</option><option>Notícias da Prefeitura de Barra de Santana</option><option>Notícias da Prefeitura de Bragança</option><option>Notícias da Prefeitura de Coronel Vivida</option><option>Notícias da Prefeitura de Crato</option><option>Notícias da Prefeitura de Giruá</option><option>Notícias da Prefeitura de Guaíra</option><option>Notícias da Prefeitura de Itu</option><option>Notícias da Prefeitura de Juazeiro</option><option>Notícias da Prefeitura de Jundiá</option><option>Notícias da Prefeitura de Limeira</option><option>Notícias da Prefeitura de Maracanaú</option><option>Notícias da Prefeitura de Novo Hamburgo</option><option>Notícias da Prefeitura de Patrocínio</option><option>Notícias da Prefeitura de Pelotas</option><option>Notícias da Prefeitura de Penedo</option><option>Notícias da Prefeitura de Piracicaba</option><option>Notícias da Prefeitura de Porto de Moz</option><option>Notícias da Prefeitura de Poço de José de Moura</option><option>Notícias da Prefeitura de Pureza</option><option>Notícias da Prefeitura de Rio Branco</option><option>Notícias da Prefeitura de Rio das Ostras</option><option>Notícias da Prefeitura de Santana</option><option>Notícias da Prefeitura de São Bento do Norte</option><option>Notícias da Prefeitura de São Bento do Una</option><option>Notícias da Prefeitura de São José da Boa Vista</option><option>Notícias da Prefeitura de São Ludgero</option><option>Notícias da Prefeitura de Taquarussu</option><option>Notícias da Prefeitura de Toledo</option><option>Notícias da Prefeitura de Uberaba</option><option>Notícias da Prefeitura de Uberlândia</option><option>Notícias da Prefeitura de Vilhena</option><option>Notícias da Prefeitura de Vitória</option><option>Notícias da Prefeitura de Vitória da Conquista</option><option>Notícias da Prefeitura de Várzea</option><option>Notícias da Prefeitura de Várzea Grande</option><option>Notícias – Prefeitura de São Luís</option><option>O Dia</option><option>O Estado de S. Paulo (Estadão)</option><option>O Globo</option><option>O Progresso</option><option>O Rio Branco</option><option>Só Notícias</option><option>TNH1</option><option>Tribuna do Paraná</option><option>Valor Econômico</option></select></label>
-    <button type="reset">Limpar</button>
+  <form class="filtros" aria-label="Filtros do clipping" data-filtros hidden>
+    <div class="br-input">
+      <label for="filtro-titulo">Título</label>
+      <input type="search" name="q" id="filtro-titulo">
+    </div>
+    <div class="br-input">
+      <label for="filtro-secao">Seção</label>
+      <select name="secao" id="filtro-secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select>
+    </div>
+    <div class="br-input">
+      <label for="filtro-fonte">Veículo</label>
+      <select name="fonte" id="filtro-fonte"><option value="">Todos</option><option value="A Crítica">A Crítica · AM</option><option value="A Gazeta do Acre">A Gazeta do Acre · AC</option><option value="A Notícia">A Notícia · SC</option><option value="Agora RN">Agora RN · RN</option><option value="Brasil de Fato">Brasil de Fato</option><option value="Congresso em Foco">Congresso em Foco · DF</option><option value="ContilNet Notícias">ContilNet Notícias · AC</option><option value="Correio do Povo">Correio do Povo · RS</option><option value="Diário Catarinense">Diário Catarinense · SC</option><option value="Diário da Manhã">Diário da Manhã · GO</option><option value="Diário do Comércio">Diário do Comércio · MG</option><option value="Diário do Nordeste">Diário do Nordeste · CE</option><option value="Diário do Pará">Diário do Pará · PA</option><option value="Diário do Vale">Diário do Vale · RJ</option><option value="Diário dos Campos">Diário dos Campos · PR</option><option value="Folha de Londrina">Folha de Londrina · PR</option><option value="g1">g1</option><option value="Gazeta do Povo">Gazeta do Povo</option><option value="GP1">GP1 · PI</option><option value="Imirante.com (O Estado do Maranhão)">Imirante.com (O Estado do Maranhão) · MA</option><option value="InfoMoney">InfoMoney</option><option value="Jornal de Brasília">Jornal de Brasília · DF</option><option value="Jornal de Santa Catarina">Jornal de Santa Catarina · SC</option><option value="Jornal Opinião">Jornal Opinião · AC</option><option value="Jornal Pequeno">Jornal Pequeno · MA</option><option value="Jornal Primeira Página">Jornal Primeira Página · TO</option><option value="Meia Hora">Meia Hora · RJ</option><option value="Midiamax">Midiamax · MS</option><option value="Notícias da Prefeitura de Aparecida de Goiânia">Notícias da Prefeitura de Aparecida de Goiânia · GO</option><option value="Notícias da Prefeitura de Avaré">Notícias da Prefeitura de Avaré · SP</option><option value="Notícias da Prefeitura de Baraúna">Notícias da Prefeitura de Baraúna · PB</option><option value="Notícias da Prefeitura de Barra de Santana">Notícias da Prefeitura de Barra de Santana · PB</option><option value="Notícias da Prefeitura de Bragança">Notícias da Prefeitura de Bragança · PA</option><option value="Notícias da Prefeitura de Coronel Vivida">Notícias da Prefeitura de Coronel Vivida · PR</option><option value="Notícias da Prefeitura de Crato">Notícias da Prefeitura de Crato · CE</option><option value="Notícias da Prefeitura de Giruá">Notícias da Prefeitura de Giruá · RS</option><option value="Notícias da Prefeitura de Guaíra">Notícias da Prefeitura de Guaíra · PR</option><option value="Notícias da Prefeitura de Itu">Notícias da Prefeitura de Itu · SP</option><option value="Notícias da Prefeitura de Juazeiro">Notícias da Prefeitura de Juazeiro · BA</option><option value="Notícias da Prefeitura de Jundiá">Notícias da Prefeitura de Jundiá · RN</option><option value="Notícias da Prefeitura de Limeira">Notícias da Prefeitura de Limeira · SP</option><option value="Notícias da Prefeitura de Maracanaú">Notícias da Prefeitura de Maracanaú · CE</option><option value="Notícias da Prefeitura de Novo Hamburgo">Notícias da Prefeitura de Novo Hamburgo · RS</option><option value="Notícias da Prefeitura de Patrocínio">Notícias da Prefeitura de Patrocínio · MG</option><option value="Notícias da Prefeitura de Pelotas">Notícias da Prefeitura de Pelotas · RS</option><option value="Notícias da Prefeitura de Penedo">Notícias da Prefeitura de Penedo · AL</option><option value="Notícias da Prefeitura de Piracicaba">Notícias da Prefeitura de Piracicaba · SP</option><option value="Notícias da Prefeitura de Porto de Moz">Notícias da Prefeitura de Porto de Moz · PA</option><option value="Notícias da Prefeitura de Poço de José de Moura">Notícias da Prefeitura de Poço de José de Moura · PB</option><option value="Notícias da Prefeitura de Pureza">Notícias da Prefeitura de Pureza · RN</option><option value="Notícias da Prefeitura de Rio Branco">Notícias da Prefeitura de Rio Branco · AC</option><option value="Notícias da Prefeitura de Rio das Ostras">Notícias da Prefeitura de Rio das Ostras · RJ</option><option value="Notícias da Prefeitura de Santana">Notícias da Prefeitura de Santana · AP</option><option value="Notícias da Prefeitura de São Bento do Norte">Notícias da Prefeitura de São Bento do Norte · RN</option><option value="Notícias da Prefeitura de São Bento do Una">Notícias da Prefeitura de São Bento do Una · PE</option><option value="Notícias da Prefeitura de São José da Boa Vista">Notícias da Prefeitura de São José da Boa Vista · PR</option><option value="Notícias da Prefeitura de São Ludgero">Notícias da Prefeitura de São Ludgero · SC</option><option value="Notícias da Prefeitura de Taquarussu">Notícias da Prefeitura de Taquarussu · MS</option><option value="Notícias da Prefeitura de Toledo">Notícias da Prefeitura de Toledo (todas as UFs)</option><option value="Notícias da Prefeitura de Toledo · MG">Notícias da Prefeitura de Toledo · MG</option><option value="Notícias da Prefeitura de Toledo · PR">Notícias da Prefeitura de Toledo · PR</option><option value="Notícias da Prefeitura de Uberaba">Notícias da Prefeitura de Uberaba · MG</option><option value="Notícias da Prefeitura de Uberlândia">Notícias da Prefeitura de Uberlândia · MG</option><option value="Notícias da Prefeitura de Vilhena">Notícias da Prefeitura de Vilhena · RO</option><option value="Notícias da Prefeitura de Vitória da Conquista">Notícias da Prefeitura de Vitória da Conquista · BA</option><option value="Notícias da Prefeitura de Vitória">Notícias da Prefeitura de Vitória · ES</option><option value="Notícias da Prefeitura de Várzea Grande">Notícias da Prefeitura de Várzea Grande · MT</option><option value="Notícias da Prefeitura de Várzea">Notícias da Prefeitura de Várzea · RN</option><option value="Notícias – Prefeitura de São Luís">Notícias – Prefeitura de São Luís · MA</option><option value="O Dia">O Dia · PI</option><option value="O Estado de S. Paulo (Estadão)">O Estado de S. Paulo (Estadão)</option><option value="O Globo">O Globo</option><option value="O Progresso">O Progresso · MA</option><option value="O Rio Branco">O Rio Branco · AC</option><option value="Só Notícias">Só Notícias · MT</option><option value="TNH1">TNH1 · AL</option><option value="Tribuna do Paraná">Tribuna do Paraná · PR</option><option value="Valor Econômico">Valor Econômico</option></select>
+    </div>
+    <button class="br-button secondary" type="reset">Limpar</button>
   </form>
   <p role="status" data-status></p>
   <section class="secao" id="snas" data-secao>
@@ -67,81 +91,21 @@
       <h3><a class="" href="https://www.brasildefato.com.br/2026/12/07/apos-demolicao-protesto-da-casa-mirabal-garante-compromisso-por-novo-imovel-em-porto-alegre/">Após demolição, protesto da Casa Mirabal garante compromisso por novo imóvel em Porto Alegre</a></h3>
 <p class="primeiro-paragrafo">O Movimento de Mulheres Olga Benario realizou uma mobilização no Centro Histórico de Porto Alegre na manhã desta segunda-feira (7) para cobrar da prefeitura uma alternativa que assegure a continuidade do trabalho de acolhimento e assistência a mulheres em situação de violência e aos filhos delas. O protesto foi motivado pela demolição parcial, realizada pela administração municipal no sábado (5),…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Correio do Povo</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/cidades/apos-protesto-prefeitura-de-porto-alegre-e-movimento-mirabal-entram-em-acordo-para-busca-de-novo-espaco-de-acolhimento-1.1771055">Após protesto, prefeitura de Porto Alegre e Movimento Mirabal entram em acordo para busca de novo espaço de acolhimento</a></h3>
-<p class="primeiro-paragrafo">A Prefeitura de Porto Alegre entrou em acordo com representantes do Movimento Mirabal, nesta segunda-feira, após um protesto que durou a manhã toda, em que manifestantes chegaram a atear fogo em pneus na rua Siqueira Campos, no Centro Histórico, no cruzamento com a rua Júlio de Castilhos, por volta das 7h30min.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Pará</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://diariodopara.com.br/belem/belem-tera-emissao-de-identidade-e-servicos-gratuitos-neste-sabado-12-veja-onde/">Belém terá emissão de identidade e serviços gratuitos neste sábado (12); veja onde</a></h3>
-<p class="primeiro-paragrafo">A população da Região Metropolitana de Belém terá acesso a uma série de serviços gratuitos neste sábado (12), durante o Projeto Dignidade Doméstica, promovido pela Justiça do Trabalho da 8ª Região (Pará e Amapá). A ação será realizada das 8h às 14h, na Usina da Paz do Icuí-Guajará.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/casa-e-ponte-desabam-apos-fortes-temporais-em-pirapozinho.ghtml">Casa e ponte desabam após fortes temporais em Pirapozinho</a></h3>
-<p class="primeiro-paragrafo">Casa desaba após fortes chuvas atingirem Pirapozinho (SP) — Foto: Reprodução/Prefeitura</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Folha de Londrina</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.folhadelondrina.com.br/politica/conselho-do-idoso-cobra-prefeitura-por-atrasar-repasses-a-ilpis-3330096e.html">Conselho do Idoso cobra Prefeitura por atrasar repasses a ILPIs</a></h3>
-<p class="primeiro-paragrafo">Conselho do Idoso cobra Prefeitura por atrasar repasses a ILPIs</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário dos Campos</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://dcmais.com.br/ponta-grossa/camara-vai-reavaliar-pl-que-preve-moradia-a-pessoas-em-situacao-de-rua-em-pg-2/">Câmara vai reavaliar PL que prevê moradia a pessoas em situação de rua em PG</a></h3>
-<p class="primeiro-paragrafo">Câmara vai reavaliar PL que prevê moradia a pessoas em situação de rua em PG</p>    </article>
+<p class="primeiro-paragrafo">Uma casa desabou após as fortes chuvas que atingiram Pirapozinho (SP) na noite de domingo (6). Segundo a prefeitura, ninguém ficou ferido. Outras ocorrências foram registradas na região de Presidente Prudente.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/justica-proibe-uso-indiscriminado-de-spray-de-pimenta-e-gas-lacrimogeneo-por-gcm-e-pm-contra-populacao-de-rua-em-sp.ghtml">Justiça proíbe uso indiscriminado de spray de pimenta e gás lacrimogêneo por GCM e PM contra população de rua em SP</a></h3>
-<p class="primeiro-paragrafo">Padre Júlio Lancelotti é atingido por spray de gás lacrimogêneo disparado por GCM durante operação em São Paulo. — Foto: Reprodução/Redes sociais</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>A Crítica</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.acritica.com/geral/lula-cobra-punicao-a-incendios-criminosos-equipes-do-governo-intensificam-acoes-no-norte/">Lula cobra punição a incêndios criminosos. Equipes do Governo intensificam ações no Norte</a></h3>
-<p class="primeiro-paragrafo">Lula cobra punição a incêndios criminosos. Equipes do Governo intensificam ações no Norte</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>ContilNet Notícias</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://contilnetnoticias.com.br/cotidiano/mp-da-15-dias-para-prefeitura-explicar-falhas-em-abrigo-infantil-no-acre/">MP dá 15 dias para prefeitura explicar falhas em abrigo infantil no Acre</a></h3>
-<p class="primeiro-paragrafo">A situação administrativa e as condições de funcionamento da Casa de Acolhimento Institucional de Crianças e Adolescentes de Sena Madureira passaram a ser alvo de um novo acompanhamento do Ministério Público do Estado do Acre (MPAC). Durante uma fiscalização, foram identificadas diversas pendências, entre elas a falta de documentos obrigatórios e falhas nos planos individuais de atendimento das…</p>    </article>
+<p class="primeiro-paragrafo">A Justiça de São Paulo determinou que agentes da Guarda Civil Metropolitana (GCM), da Polícia Militar e equipes de zeladoria urbana não utilizem de forma imoderada e indiscriminada armas de menor potencial ofensivo, como spray de pimenta e gás lacrimogêneo, contra pessoas em situação de rua, profissionais de saúde e entidades que atuam na assistência social e pastoral.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/07/moradores-fazem-forca-tarefa-para-escoar-agua-que-alagou-casas-em-campo-grande.ghtml">Moradores fazem força-tarefa para escoar água que alagou casas</a></h3>
 <p class="primeiro-paragrafo">Moradores do bairro Santa Emília, em Campo Grande, tiveram as casas invadidas pela água após a forte chuva que atingiu a capital na madrugada desta segunda-feira (7). Em uma rua que passa por obras de drenagem e pavimentação, a população precisou usar os próprios equipamentos para retirar montes de terra e abrir caminho para a água escoar, na tentativa de evitar novos alagamentos.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Meia Hora</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.meiahora.com.br/geral/2026/12/7329372-muro-desaba-sobre-residencia-e-deixa-feridos-em-sao-paulo.html">Muro desaba sobre residência e deixa feridos em São Paulo</a></h3>
-<p class="primeiro-paragrafo">Um muro de um conjunto habitacional construído pela Companhia de Desenvolvimento Habitacional e Urbano (CDHU) desabou sobre uma residência na noite de sábado, 5, na Comunidade Terra Prometida, no Itaim Paulista, zona leste de São Paulo. Ao menos sete pessoas estavam no imóvel e sofreram ferimentos leves.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Midiamax</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://midiamax.com.br/cotidiano/2026/chuva-150-mm-volta-isolar-porto-murtinho-alaga-casas-deixa-familias-desalojadas/">Porto Murtinho volta a ficar isolada e famílias desalojadas após 150 mm de chuva</a></h3>
-<p class="primeiro-paragrafo">Única rota de acesso a Porto Murtinho, as rodovias estaduais não pavimentadas MS-267 e MS-185 voltaram a ficar alagadas, isolando a cidade enquanto a BR-267 segue partida ao meio, na manhã desta segunda-feira (7). Chuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/07/entidades-assistenciais-cobram-regularizacao-de-repasses-financeiros-da-prefeitura-de-pocos-de-caldas-mg.ghtml">Poços de Caldas: Entidades cobram repasses atrasados da prefeitura</a></h3>
 <p class="primeiro-paragrafo">Dezenas de profissionais de instituições assistenciais fizeram uma manifestação nesta segunda-feira (7), em Poços de Caldas (MG), para cobrar a regularização dos repasses financeiros da Prefeitura às entidades que mantêm convênios com o município. Os representantes afirmam que os pagamentos estão atrasados há dois meses e meio e que os problemas têm ocorrido de forma recorrente há cerca de um ano.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>GP1</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.gp1.com.br/pi/piaui/noticia/2026/12/7/prefeitura-de-santo-antonio-de-lisboa-realiza-entrega-de-fardamentos-para-alunos-de-capoeira-637786.html">Prefeitura de Santo Antônio de Lisboa realiza entrega de fardamentos para alunos de capoeira</a></h3>
-<p class="primeiro-paragrafo">A Prefeitura de Santo Antônio de Lisboa, por meio da Secretaria Municipal de Assistência Social, realizou neste sábado, 5 de dezembro, a entrega de fardamentos para os alunos do projeto de capoeira do município.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>O Progresso</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://oprogressonet.com/noticia/55662/prefeitura-realiza-acao-de-atendimento-para-catadores-materiais-reciclaveis-em-imperatriz">Prefeitura realiza ação de atendimento para catadores de materiais recicláveis em Imperatriz</a></h3>
-<p class="primeiro-paragrafo">A Prefeitura de Imperatriz, por meio da Secretaria Municipal de Desenvolvimento Social (SEDES), realizou, na última sexta-feira (4), uma ação de atendimento na Associação dos Catadores de Materiais Recicláveis de Imperatriz (Ascamari), localizada na Avenida Itaipu, no bairro Recanto Universitário. A atividade reuniu cerca de 50 pessoas e levou diferentes serviços aos trabalhadores associados e…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Correio do Povo</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/cidades/projeto-leopoldense-mulheres-em-acao-encerra-atividades-de-2026-com-arte-e-troca-de-poemas-1.1771031">Projeto leopoldense Mulheres em Ação encerra atividades de 2026 com arte e troca de poemas</a></h3>
-<p class="primeiro-paragrafo">O projeto Mulheres em Ação, da Associação Meninos e Meninas de Progresso (Ammep), de São Leopoldo, que atende 35 moradoras em situação de vulnerabilidade do bairro Santos Dumont, em um encontro semanal, encerrou as atividades de 2026 com arte, empatia e compartilhamento de saberes.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/rede-de-assistencia-social-do-df-registra-mais-de-521-mil-atendimentos-em-oito-meses/">Rede de assistência social do DF registra mais de 521 mil atendimentos em oito meses</a></h3>
-<p class="primeiro-paragrafo">A rede de proteção social do Distrito Federal registrou 521.088 atendimentos entre abril e novembro deste ano. Os serviços abrangem desde a prevenção de situações de vulnerabilidade até o acolhimento de pessoas com direitos violados, além da orientação às famílias e do acesso a benefícios e políticas públicas. O trabalho é celebrado nesta segunda-feira (7), Dia Nacional da Assistência Social.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>A Gazeta do Acre</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-3-metros-em-dezembro-e-defesa-civil-reforca-monitoramento-na-capital/">Rio Acre sobe quase 3 metros em dezembro e Defesa Civil reforça monitoramento na capital</a></h3>
-<p class="primeiro-paragrafo">A Defesa Civil de Rio Branco intensificou o acompanhamento do nível do Rio Acre, que opera em regime de monitoramento 24 horas por dia após as chuvas constantes registradas neste início de dezembro. Depois de enfrentar uma vazante de baixa histórica no mês de novembro, o manancial já acumulou uma elevação de quase três metros nos primeiros dias do mês — com um salto de 98 centímetros apenas entre…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/rio-acre-volta-a-subir-apos-minima-historica-e-defesa-civil-reforca-preparacao-para-possiveis-enchentes-em-rio-branco/">Rio Acre volta a subir após mínima histórica e Defesa Civil reforça preparação para possíveis enchentes em Rio Branco</a></h3>
-<p class="primeiro-paragrafo">A elevação do nível do Rio Acre após uma das menores marcas históricas registradas em novembro colocou a Defesa Civil de Rio Branco em estado de atenção. Com as chuvas constantes de dezembro, o manancial já apresentou aumento de aproximadamente três metros, enquanto o município reforça o monitoramento e prepara medidas preventivas para possíveis ocorrências durante o período chuvoso.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>O Rio Branco</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://oriobranco.net/rio-branco-formaliza-adesao-ao-conecta-cras-para-ampliar-inclusao-digital-na-assistencia-social/">Rio Branco formaliza adesão ao Conecta CRAS para ampliar inclusão digital na assistência social</a></h3>
-<p class="primeiro-paragrafo">A Prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, formalizou na manhã desta segunda-feira (7) a adesão ao programa Conecta CRAS. O ato ocorreu no gabinete do secretário municipal de Assistência Social, Ivan Ferreira, com o objetivo de modernizar os equipamentos socioassistenciais e expandir o acesso da população aos recursos digitais.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/07/cheia-do-rio-pardo-deixa-ate-20-pessoas-desalojadas-em-area-rural-de-serra-azul-sp.ghtml">Rio Pardo: cheia deixa até 20 desalojados em Serra Azul, SP</a></h3>
@@ -151,139 +115,199 @@
       <h3><a class="" href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/video-muro-da-cdhu-desaba-sobre-casa-e-atinge-familia-no-itaim-paulista-zona-leste-de-sp.ghtml">VÍDEO: Muro desaba sobre casa e atinge família no Itaim Paulista, Zona Leste de SP</a></h3>
 <p class="primeiro-paragrafo">O muro de um conjunto habitacional construído pela Companhia de Desenvolvimento Habitacional e Urbano (CDHU) desabou sobre uma casa na noite de sábado (5), por volta das 19h30, na Comunidade Terra Prometida, na Rua Manoel Rodrigues Santiago, na altura do número 911, no Itaim Paulista, na Zona Leste de São Paulo.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Barra de Santana</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Correio do Povo · RS</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/cidades/apos-protesto-prefeitura-de-porto-alegre-e-movimento-mirabal-entram-em-acordo-para-busca-de-novo-espaco-de-acolhimento-1.1771055">Após protesto, prefeitura de Porto Alegre e Movimento Mirabal entram em acordo para busca de novo espaço de acolhimento</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Porto Alegre entrou em acordo com representantes do Movimento Mirabal, nesta segunda-feira, após um protesto que durou a manhã toda, em que manifestantes chegaram a atear fogo em pneus na rua Siqueira Campos, no Centro Histórico, no cruzamento com a rua Júlio de Castilhos, por volta das 7h30min.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Pará · PA</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://diariodopara.com.br/belem/belem-tera-emissao-de-identidade-e-servicos-gratuitos-neste-sabado-12-veja-onde/">Belém terá emissão de identidade e serviços gratuitos neste sábado (12); veja onde</a></h3>
+<p class="primeiro-paragrafo">A população da Região Metropolitana de Belém terá acesso a uma série de serviços gratuitos neste sábado (12), durante o Projeto Dignidade Doméstica, promovido pela Justiça do Trabalho da 8ª Região (Pará e Amapá). A ação será realizada das 8h às 14h, na Usina da Paz do Icuí-Guajará.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Folha de Londrina · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.folhadelondrina.com.br/politica/conselho-do-idoso-cobra-prefeitura-por-atrasar-repasses-a-ilpis-3330096e.html">Conselho do Idoso cobra Prefeitura por atrasar repasses a ILPIs</a></h3>
+<p class="primeiro-paragrafo">Colegiado rejeitou pedido da administração para utilizar quase R$ 1 milhão do Fundo do Idoso para custear despesas das instituições</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário dos Campos · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://dcmais.com.br/ponta-grossa/camara-vai-reavaliar-pl-que-preve-moradia-a-pessoas-em-situacao-de-rua-em-pg-2/">Câmara vai reavaliar PL que prevê moradia a pessoas em situação de rua em PG</a></h3>
+<p class="primeiro-paragrafo">A Câmara Municipal de Ponta Grossa aprovou vistas ao Projeto de Lei nº 281/2026, que institui diretrizes do programa Moradia Primeiro. O Plenário voltou atrás e retirou o projeto da Ordem do Dia desta segunda-feira (7), após ter sido aprovado em primeira discussão na última quarta (2).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>A Crítica · AM</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.acritica.com/geral/lula-cobra-punicao-a-incendios-criminosos-equipes-do-governo-intensificam-acoes-no-norte/">Lula cobra punição a incêndios criminosos. Equipes do Governo intensificam ações no Norte</a></h3>
+<p class="primeiro-paragrafo">Representantes de diversas pastas e órgãos coordenaram o planejamento voltado ao combate e à repressão aos incêndios florestais no oeste do Pará. Encontro no Pará definiu as próximas etapas da presença federal no território, com a continuidade e intensificação das atividades</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>ContilNet Notícias · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://contilnetnoticias.com.br/cotidiano/mp-da-15-dias-para-prefeitura-explicar-falhas-em-abrigo-infantil-no-acre/">MP dá 15 dias para prefeitura explicar falhas em abrigo infantil no Acre</a></h3>
+<p class="primeiro-paragrafo">A situação administrativa e as condições de funcionamento da Casa de Acolhimento Institucional de Crianças e Adolescentes de Sena Madureira passaram a ser alvo de um novo acompanhamento do Ministério Público do Estado do Acre (MPAC). Durante uma fiscalização, foram identificadas diversas pendências, entre elas a falta de documentos obrigatórios e falhas nos planos individuais de atendimento das…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Meia Hora · RJ</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.meiahora.com.br/geral/2026/12/7329372-muro-desaba-sobre-residencia-e-deixa-feridos-em-sao-paulo.html">Muro desaba sobre residência e deixa feridos em São Paulo</a></h3>
+<p class="primeiro-paragrafo">Um muro de um conjunto habitacional construído pela Companhia de Desenvolvimento Habitacional e Urbano (CDHU) desabou sobre uma residência na noite de sábado, 5, na Comunidade Terra Prometida, no Itaim Paulista, zona leste de São Paulo. Ao menos sete pessoas estavam no imóvel e sofreram ferimentos leves.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Midiamax · MS</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://midiamax.com.br/cotidiano/2026/chuva-150-mm-volta-isolar-porto-murtinho-alaga-casas-deixa-familias-desalojadas/">Porto Murtinho volta a ficar isolada e famílias desalojadas após 150 mm de chuva</a></h3>
+<p class="primeiro-paragrafo">Única rota de acesso a Porto Murtinho, as rodovias estaduais não pavimentadas MS-267 e MS-185 voltaram a ficar alagadas, isolando a cidade enquanto a BR-267 segue partida ao meio, na manhã desta segunda-feira (7). Chuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>GP1 · PI</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.gp1.com.br/pi/piaui/noticia/2026/12/7/prefeitura-de-santo-antonio-de-lisboa-realiza-entrega-de-fardamentos-para-alunos-de-capoeira-637786.html">Prefeitura de Santo Antônio de Lisboa realiza entrega de fardamentos para alunos de capoeira</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Santo Antônio de Lisboa, por meio da Secretaria Municipal de Assistência Social, realizou neste sábado, 5 de dezembro, a entrega de fardamentos para os alunos do projeto de capoeira do município.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Progresso · MA</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://oprogressonet.com/noticia/55662/prefeitura-realiza-acao-de-atendimento-para-catadores-materiais-reciclaveis-em-imperatriz">Prefeitura realiza ação de atendimento para catadores de materiais recicláveis em Imperatriz</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Imperatriz, por meio da Secretaria Municipal de Desenvolvimento Social (SEDES), realizou, na última sexta-feira (4), uma ação de atendimento na Associação dos Catadores de Materiais Recicláveis de Imperatriz (Ascamari), localizada na Avenida Itaipu, no bairro Recanto Universitário. A atividade reuniu cerca de 50 pessoas e levou diferentes serviços aos trabalhadores associados e…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Correio do Povo · RS</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/cidades/projeto-leopoldense-mulheres-em-acao-encerra-atividades-de-2026-com-arte-e-troca-de-poemas-1.1771031">Projeto leopoldense Mulheres em Ação encerra atividades de 2026 com arte e troca de poemas</a></h3>
+<p class="primeiro-paragrafo">O projeto Mulheres em Ação, da Associação Meninos e Meninas de Progresso (Ammep), de São Leopoldo, que atende 35 moradoras em situação de vulnerabilidade do bairro Santos Dumont, em um encontro semanal, encerrou as atividades de 2026 com arte, empatia e compartilhamento de saberes.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/rede-de-assistencia-social-do-df-registra-mais-de-521-mil-atendimentos-em-oito-meses/">Rede de assistência social do DF registra mais de 521 mil atendimentos em oito meses</a></h3>
+<p class="primeiro-paragrafo">A rede de proteção social do Distrito Federal registrou 521.088 atendimentos entre abril e novembro deste ano. Os serviços abrangem desde a prevenção de situações de vulnerabilidade até o acolhimento de pessoas com direitos violados, além da orientação às famílias e do acesso a benefícios e políticas públicas. O trabalho é celebrado nesta segunda-feira (7), Dia Nacional da Assistência Social.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>A Gazeta do Acre · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-3-metros-em-dezembro-e-defesa-civil-reforca-monitoramento-na-capital/">Rio Acre sobe quase 3 metros em dezembro e Defesa Civil reforça monitoramento na capital</a></h3>
+<p class="primeiro-paragrafo">A Defesa Civil de Rio Branco intensificou o acompanhamento do nível do Rio Acre, que opera em regime de monitoramento 24 horas por dia após as chuvas constantes registradas neste início de dezembro. Depois de enfrentar uma vazante de baixa histórica no mês de novembro, o manancial já acumulou uma elevação de quase três metros nos primeiros dias do mês — com um salto de 98 centímetros apenas entre…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/rio-acre-volta-a-subir-apos-minima-historica-e-defesa-civil-reforca-preparacao-para-possiveis-enchentes-em-rio-branco/">Rio Acre volta a subir após mínima histórica e Defesa Civil reforça preparação para possíveis enchentes em Rio Branco</a></h3>
+<p class="primeiro-paragrafo">A elevação do nível do Rio Acre após uma das menores marcas históricas registradas em novembro colocou a Defesa Civil de Rio Branco em estado de atenção. Com as chuvas constantes de dezembro, o manancial já apresentou aumento de aproximadamente três metros, enquanto o município reforça o monitoramento e prepara medidas preventivas para possíveis ocorrências durante o período chuvoso.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Rio Branco · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://oriobranco.net/rio-branco-formaliza-adesao-ao-conecta-cras-para-ampliar-inclusao-digital-na-assistencia-social/">Rio Branco formaliza adesão ao Conecta CRAS para ampliar inclusão digital na assistência social</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, formalizou na manhã desta segunda-feira (7) a adesão ao programa Conecta CRAS. O ato ocorreu no gabinete do secretário municipal de Assistência Social, Ivan Ferreira, com o objetivo de modernizar os equipamentos socioassistenciais e expandir o acesso da população aos recursos digitais.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Notícias da Prefeitura de Barra de Santana · PB</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://barradesantana.pb.gov.br/7-de-dezembro-dia-nacional-da-assistencia-social/">7 de dezembro: Dia Nacional da Assistência Social</a></h3>
 <p class="primeiro-paragrafo">💚 7 DE DEZEMBRO | DIA NACIONAL DA ASSISTÊNCIA SOCIAL!</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Várzea Grande</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Várzea Grande · MT</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.varzeagrande.mt.gov.br/conteudo/26291/assist%C3%AAncia-social-amplia-servi%C3%A7os-e-transforma-a-vida-de-fam%C3%ADlias-em-v%C3%A1rzea-grande">Assistência Social amplia serviços e transforma a vida de famílias em Várzea Grande</a></h3>
 <p class="primeiro-paragrafo">Novos espaços de atendimento, expansão de programas, qualificação profissional e ações de proteção fortalecem a rede de assistência social e ampliam oportunidades para a população.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Avaré</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Avaré · SP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://avare.sp.gov.br/acao-de-diagnostico-social-e-realizada-na-vila-esperanca/">Ação de diagnóstico social é realizada na Vila Esperança</a></h3>
 <p class="primeiro-paragrafo">Visitas domiciliares identificaram demandas em diferentes áreas para subsidiar ações integradas da Prefeitura de Avaré</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Crato</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Crato · CE</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.crato.ce.gov.br/informa/6000/cras-ded-de-luna-realiza-confraterniza-o-natalina-">CRAS Dedé de Luna realiza confraternização Natalina com grupo de idosos do Muriti, em Crato</a></h3>
 <p class="primeiro-paragrafo">O Centro de Referência de Assistência Social (CRAS) Mestre Dedé de Luna, localizado no bairro Muriti, promoveu na manhã desta quarta-feira (9) um momento de confraternização natalina voltado ao grupo de idosos acompanhado pelo equipamento público. A iniciativa reuniu os participantes em uma programação descontraída para celebrar o período festivo e fortalecer os vínculos comunitários.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Toledo</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Toledo · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.toledo.pr.gov.br/noticias/assistencia-social/certi-coopagro-encerra-2026-com-espetaculo-de-danca-teatro-e-musica">Certi Coopagro encerra 2026 com espetáculo de dança, teatro e música</a></h3>
 <p class="primeiro-paragrafo">O trabalho desenvolvido ao longo de 2026 no Centro de Revitalização da Terceira Idade (Certi) Dr. Ernesto Dall’Oglio, no Jardim Coopagro, foi apresentado à comunidade na noite da última sexta-feira (4), durante o espetáculo de encerramento das atividades do ano. A programação reuniu participantes e familiares em apresentações de dança folclórica e pop, teatro e música, além da exposição de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Porto de Moz</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Porto de Moz · PA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://portodemoz.pa.gov.br/confraternizacao-dos-cras/">Confraternização dos Cras</a></h3>
 <p class="primeiro-paragrafo">O momento foi marcado por atividades lúdicas, brincadeiras, lanche coletivo e</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Avaré</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Avaré · SP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://avare.sp.gov.br/confraternizacao-no-camping-reune-idosos-de-equipamentos-sociais-de-avare/">Confraternização no Camping reúne idosos de equipamentos sociais de Avaré</a></h3>
 <p class="primeiro-paragrafo">Encontro no Camping Municipal teve coral, fanfarra, aula funcional e exposição de artesanato</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Pureza</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Pureza · RN</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://pureza.rn.gov.br/dia-nacional-da-assistencia-social/">DIA NACIONAL DA ASSISTÊNCIA SOCIAL!</a></h3>
 <p class="primeiro-paragrafo">Neste Dia Nacional da Assistência Social, celebramos o trabalho de todos os profissionais que, com compromisso, dedicação e acolhimento, contribuem diariamente para a proteção social e a garantia de direitos da nossa população.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São Bento do Una</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São Bento do Una · PE</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.saobentodouna.pe.gov.br/dia-nacional-da-assistencia-social-comemora-33-anos-da-loas/">Dia Nacional da Assistência Social comemora 33 anos da LOAS</a></h3>
 <p class="primeiro-paragrafo">🎂🎉 Hoje celebramos o Dia Nacional da Assistência Social e os 33 anos da LOAS, reafirmando a assistência social como direito e instrumento de dignidade, proteção e inclusão.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Baraúna</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Baraúna · PB</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://barauna.pb.gov.br/noticias/dia-nacional-da-assistencia-social-e-celebrado-em-7-de-dezembro">Dia Nacional da Assistência Social é celebrado em 7 de dezembro</a></h3>
-<p class="primeiro-paragrafo">Dia Nacional da Assistência Social é celebrado em 7 de dezembro</p>    </article>
+<p class="primeiro-paragrafo">Em 7 de dezembro é celebrado o Dia Nacional da Assistência Social. A data destaca a importância da Assistência Social na garantia de direitos, no fortalecimento dos vínculos familiares e na construção de uma sociedade mais justa, humana e acolhedora.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista · BA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.pmvc.ba.gov.br/domingo-de-cidadania-suas-na-comunidade-aproxima-servicos-publicos-dos-moradores-de-cabeceira/">Domingo de cidadania: Suas na Comunidade aproxima serviços públicos dos moradores de Cabeceira</a></h3>
-<p class="primeiro-paragrafo">Postado em 7 de dezembro de 2026 as 10:40:34</p>    </article>
+<p class="primeiro-paragrafo">Segunda edição da ação no povoado do distrito de José Gonçalves, realizada neste domingo (6), reuniu serviços de assistência social, habitação, saúde e desenvolvimento rural, com atendimentos que alcançaram das famílias do Quilombo do Alto da Cabeceira a venezuelanos indígenas da etnia Warao.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória · ES</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.vitoria.es.gov.br/noticia/entrelacos-encontro-fortalece-rede-de-acolhimento-e-parcerias-na-assistencia-social-de-vitoria-57919">Entrelaços: encontro fortalece rede de acolhimento e parcerias na Assistência Social de Vitória</a></h3>
 <p class="primeiro-paragrafo">&#34;Entrelaços: conectando acolhimentos, parceiros e possibilidades&#34;. Esse foi o tema escolhido para o encontro dos serviços da Proteção Social Especial de Alta Complexidade da Secretaria de Assistência Social (Semas), que teve como propósito fortalecer conexões, compartilhar experiências e ampliar as possibilidades de atuação integrada na rede socioassistencial. O evento reuniu profissionais dos 18…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Piracicaba</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Piracicaba · SP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://piracicaba.sp.gov.br/noticias/escola-eunice-aparecida-rodrigues-no-serra-verde-tambem-vai-atender-atingidos-pelas-cheias-em-piracicaba/">Escola Eunice Aparecida Rodrigues, no Serra Verde, também vai atender atingidos pelas cheias em Piracicaba</a></h3>
-<p class="primeiro-paragrafo">Escola Eunice Aparecida Rodrigues, no Serra Verde, também vai atender atingidos pelas cheias em Piracicaba</p>    </article>
+<p class="primeiro-paragrafo">Ginásio do Prezotto também foi preparado para abrigar famílias; bairros mais atingidos pelas águas do Piracicamirim são Bosque da Água Branca, Serra Verde e Maracanã</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Toledo</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Toledo · MG</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.toledo.mg.gov.br/noticias/festa-das-fam-lias-do-cras-re-ne-bingo-brinquedos-e-divers-o-para-as-fam-lias-atendidas-em-toledo">Festa das Famílias do CRAS reúne bingo, brinquedos e diversão para as famílias atendidas em Toledo</a></h3>
 <p class="primeiro-paragrafo">Evento no ginásio reuniu famílias atendidas pelo CRAS com bingo premiado, brinquedos infláveis, pintura facial, pipoca e algodão-doce</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Itu</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Itu · SP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://itu.sp.gov.br/funssol-de-itu-recebe-veiculo-do-governo-do-estado/">Funssol de Itu recebe veículo do Governo do Estado</a></h3>
 <p class="primeiro-paragrafo">A presidente do Fundo Social de Solidariedade (Funssol) de Itu, Rita Passos, participou na última sexta-feira (04/12), da 3ª etapa do Programa de Equipagem dos Fundos Sociais Municipais e Balanço Anual 2026, cerimônia realizada no Palácio dos Bandeirantes, que contou com as presenças do governador do Estado, Tarcísio de Freitas, da primeira-dama do Estado, Cristiane Freitas, e da vice-prefeita de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Patrocínio</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Patrocínio · MG</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://pmp.patrocinio.mg.gov.br/portal/governo-municipal-fortalece-a-assistencia-social-e-anuncia-novos-programas-para-2027/">Governo Municipal fortalece a Assistência Social e anuncia novos programas para 2027</a></h3>
 <p class="primeiro-paragrafo">Com mais de 52 mil atendimentos às famílias desde 2025, investimentos na infraestrutura e ampliação dos serviços, o Governo Municipal de Patrocínio vem fortalecendo as políticas públicas de assistência social. Para 2027, estão previstas ainda as implantações dos programas Jovem Aprendiz e Patrocínio Sem Fome, voltados à geração de oportunidades e à segurança alimentar.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Guaíra</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Guaíra · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.guaira.pr.gov.br/noticias/noticia/7890">Guaíra homenageia profissionais no Dia do Trabalhador do SUAS</a></h3>
-<p class="primeiro-paragrafo">Guaíra homenageia profissionais no Dia do Trabalhador do SUAS</p>    </article>
+<p class="primeiro-paragrafo">O Município de Guaíra, por meio da Secretaria Municipal de Assistência Social (SEMAS), homenageia, nesta segunda-feira, 7 de dezembro, as trabalhadoras e os trabalhadores do Sistema Único de Assistência Social (SUAS). A data integra o calendário oficial do município desde 2023, conforme a Lei Municipal nº 2.320/2023.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Várzea</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Várzea · RN</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://site.varzea.rn.gov.br/hoje-07-de-dezembro-celebramos-o-dia-nacional-da-assistencia-social/">Hoje, 07 de dezembro, celebramos o Dia Nacional da Assistência Social!</a></h3>
 <p class="primeiro-paragrafo">Hoje, 07 de dezembro, celebramos o Dia Nacional da Assistência Social! 💙🤝</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Limeira</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Limeira · SP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.limeira.sp.gov.br/imprensa/noticias/geral/idosos-do-scfv-da-seprosom-celebram-fim-de-ano-em-tarde-de-confraternizacao">Idosos do SCFV da Seprosom celebram fim de ano em tarde de confraternização</a></h3>
-<p class="primeiro-paragrafo">Idosos do SCFV da Seprosom celebram fim de ano em tarde de confraternização</p>    </article>
+<p class="primeiro-paragrafo">Evento no Nosso Clube marcou o encerramento das atividades de 2026</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Giruá</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Giruá · RS</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.girua.rs.gov.br/site/Noticias/obras/60968-inaugurado-centro-de-referencia-de-assistencia-social---cras">Inaugurado Centro de Referência de Assistência Social</a></h3>
 <p class="primeiro-paragrafo">Inaugurado Centro de Referência de Assistência Social - CRAS</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Jundiá</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Jundiá · RN</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://jundia.rn.gov.br/jundia-levando-talento-e-cultura-para-alem-das-nossas-fronteiras/">Jundiá levando talento e cultura para além das nossas fronteiras!</a></h3>
 <p class="primeiro-paragrafo">🎶✨ Jundiá levando talento e cultura para além das nossas fronteiras!</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vilhena</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vilhena · RO</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://vilhena.ro.gov.br/natal-feliz-prepara-programacao-especial-para-familias-de-vilhena/">Natal Feliz prepara programação especial para famílias de Vilhena</a></h3>
 <p class="primeiro-paragrafo">Além da ação no Parque de Exposições, o evento terá atividades nas comunidades rurais de Nova Conquista e São Lourenço</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Várzea Grande</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Várzea Grande · MT</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.varzeagrande.mt.gov.br/conteudo/26284/acelera-vg-realiza-mais-de-200-atendimentos-a-moradores-do-chap%C3%A9u-do-sol">Notícia</a></h3>
 <p class="primeiro-paragrafo">Reporter: LETICIA KATHUCIA</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Novo Hamburgo</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Novo Hamburgo · RS</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.novohamburgo.rs.gov.br/noticia/novo-hamburgo-recebe-reconhecimento-cinco-eixos-programa-familia-gaucha">Novo Hamburgo recebe reconhecimento nos cinco eixos do Programa Família Gaúcha</a></h3>
-<p class="primeiro-paragrafo">Novo Hamburgo recebe reconhecimento nos cinco eixos do Programa Família Gaúcha</p>    </article>
+<p class="primeiro-paragrafo">Novo Hamburgo teve destaque no ato de reconhecimento dos municípios participantes do Programa Família Gaúcha, realizado pelo Governo do Estado na terça-feira (1º), em Porto Alegre. O Município foi reconhecido nas cinco dimensões de atuação da iniciativa, conquistando quatro certificações na categoria Ouro e uma na Prata. O resultado evidencia o trabalho desenvolvido pela rede municipal de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Taquarussu</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Taquarussu · MS</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://taquarussu.ms.gov.br/__trashed-2/">Prefeito Clóvis do Banco recebe assessor de Tereza Cristina para entrega de novo veículo ao município</a></h3>
 <p class="primeiro-paragrafo">Na manhã desta segunda-feira (7 de dezembro), o prefeito de Taquarussu, Clóvis do Banco, recebeu Marco Aurélio Santullo, assessor da senadora Tereza Cristina, para a entrega de um veículo Chevrolet Spin, com capacidade para sete passageiros, avaliado em R$ 152 mil.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Rio Branco</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Rio Branco · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.riobranco.ac.gov.br/direitos-humanos/sasdh/prefeitura-de-rio-branco-adere-ao-conecta-cras-para-ampliar-conectividade-e-modernizar-servicos-de-assistencia-social/">Prefeitura de Rio Branco adere ao Conecta CRAS para ampliar conectividade e modernizar serviços de assistência social</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, formalizou, na manhã desta segunda-feira (7), a adesão ao programa Conecta CRAS. A assinatura ocorreu no gabinete do secretário municipal de Assistência Social, Ivan Ferreira, e representa mais um avanço na modernização dos serviços socioassistenciais e na ampliação do acesso da população às…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Santana</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Santana · AP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://santana.ap.gov.br/prefeitura-de-santana-reune-equipes-para-alinhar-medidas-de-assistencia-e-enfrentamento-aos-incendios-urbanos-e-florestais/">Prefeitura de Santana reúne equipes para alinhar medidas de assistência e enfrentamento aos incêndios urbanos e florestais</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Santana realizou, nesta segunda-feira (7), uma reunião técnica com equipes municipais, representantes do Governo do Estado, instituições e vereadores para alinhar medidas de enfrentamento aos incêndios urbanos e florestais no município. Entre os principais assuntos esteve a situação provocada pelo incêndio na área conhecida como Bueiro, na comunidade do Ambrósio.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São Ludgero</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São Ludgero · SC</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.saoludgero.sc.gov.br/prefeitura-de-sao-ludgero-inaugura-nesta-sexta-feira-11-a-reforma-e-ampliacao-do-cras/">Prefeitura de São Ludgero inaugura nesta sexta-feira (11) a reforma e ampliação do CRAS</a></h3>
 <p class="primeiro-paragrafo">Solenidade acontece às 15h30, na sede da unidade, no bairro Madre Tereza; investimento modernizou a estrutura de atendimento da Assistência Social com mais de 300 m² de melhorias para a comunidade.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias – Prefeitura de São Luís</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias – Prefeitura de São Luís · MA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.saoluis.ma.gov.br/portal/noticias/0/3/3975/prefeitura-de-sao-luis-promove-mutirao-de-educacao-ambiental-e-leva-servicos-sociais-e-de-saude-ao-parque-tematico-quinta-do-diamante/">Prefeitura de São Luís promove mutirão de educação ambiental e leva serviços sociais e de saúde ao...</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de São Luís realizou, neste sábado (5), uma ação de educação ambiental no Parque Temático Quinta do Diamante, com o objetivo de incentivar a preservação dos espaços públicos, a destinação correta dos resíduos e a participação da comunidade nos cuidados com o meio ambiente. A iniciativa foi realizada por meio da Secretaria Municipal de Obras e Serviços Públicos (SEMOSP) e da…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Piracicaba</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Piracicaba · SP</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://piracicaba.sp.gov.br/noticias/prefeitura-garante-acolhimento-as-familias-atingidas-pela-cheia-e-inicia-forca-tarefa-de-limpeza-e-recuperacao-nesta-terca-feira/">Prefeitura garante acolhimento às famílias atingidas pela cheia e inicia força-tarefa de limpeza e recuperação nesta terça-feira</a></h3>
-<p class="primeiro-paragrafo">Prefeitura garante acolhimento às famílias atingidas pela cheia e inicia força-tarefa de limpeza e recuperação nesta terça-feira</p>    </article>
+<p class="primeiro-paragrafo">Levantamento aponta que entre 300 e 500 residências podem ter sido atingidas; equipes municipais atuam no atendimento às famílias e na recuperação de áreas afetadas</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Pelotas</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Pelotas · RS</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.pelotas.rs.gov.br/noticia/processo-seletivo-do-pim-ja-tem-classificacao-final">Processo seletivo do PIM já tem classificação final</a></h3>
-<p class="primeiro-paragrafo">Processo seletivo do PIM já tem classificação final</p>    </article>
+<p class="primeiro-paragrafo">A convocação dos candidatos aprovados será realizada posteriormente</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São Bento do Norte</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São Bento do Norte · RN</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://saobentodonorte.rn.gov.br/2026/12/07/suas-na-praca/">SUAS NA PRAÇA</a></h3>
 <p class="primeiro-paragrafo">SUAS NA PRAÇA: assistência social, cuidado e cidadania mais perto da população!</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São José da Boa Vista</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São José da Boa Vista · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://saojosedaboavista.pr.gov.br/vigilancia-socioassistencial-de-sjbv-apresenta-boletim-informativo/">Vigilância Socioassistencial de SJBV apresenta “Boletim Informativo”</a></h3>
 <p class="primeiro-paragrafo">No mês de novembro aconteceu a primeira reunião de Alinhamento Conceitual sobre Vigilância Socioassistencial, na sala de reuniões da Secretaria Municipal de Assistência Social, com participação 10 trabalhadores técnicos do CRAS, Proteção Especial e da Secretaria Municipal de Assistência Social. Considerando as características de um município de pequeno porte e a disponibilidade inicial de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Coronel Vivida</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Coronel Vivida · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://coronelvivida.pr.gov.br/%f0%9f%9a%97-assistencia-social-de-coronel-vivida-recebe-novo-veiculo-para-fortalecer-acoes-voltadas-as-mulheres/">🚗 Assistência Social de Coronel Vivida recebe novo veículo para fortalecer ações voltadas às mulheres!</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Assistência Social de Coronel Vivida recebeu um novo veículo, disponibilizado por meio da Secretaria de Estado da Mulher, Igualdade Racial e Pessoa Idosa – SEMIPI.</p>    </article>
   </section>
@@ -294,53 +318,13 @@
       <h3><a class="" href="https://www.infomoney.com.br/politica/ajuste-fiscal-governo-propoe-limitar-expansao-dos-gastos-a-18-acima-da-inflacao/">Ajuste fiscal: governo propõe limitar expansão dos gastos a 1,8% acima da inflação</a></h3>
 <p class="primeiro-paragrafo">O governo federal anunciou nesta segunda-feira (7) uma proposta de emenda à Constituição (PEC) que estabelece um limite de 1,8% para o crescimento real das despesas públicas sempre que houver aumento da dívida bruta do governo geral em relação ao Produto Interno Bruto (PIB). O conjunto de medidas apresentado pela equipe econômica prevê uma economia de R$ 78 bilhões em 2027 e de cerca de R$ 300…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/assistencia-social-do-hospital-de-base-ajuda-pacientes-a-acessar-beneficios-e-garantir-direitos/">Assistência social do Hospital de Base ajuda pacientes a acessar benefícios e garantir direitos</a></h3>
-<p class="primeiro-paragrafo">Quando recebeu o diagnóstico de câncer de intestino, há dois anos e meio, José Fernandes de Miranda, de 63 anos, precisou interromper as atividades profissionais e ficou sem renda. Além de enfrentar a doença, ele e a família passaram a lidar com dificuldades para manter as despesas domésticas. Durante o tratamento no Hospital de Base do Distrito Federal (HBDF), o apoio do Serviço Social foi…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/bpc-tera-reajuste-em-2027-e-beneficio-pode-chegar-a-r-1-741-em-janeiro/">BPC terá reajuste em 2027 e benefício pode chegar a R$ 1.741 em janeiro</a></h3>
-<p class="primeiro-paragrafo">O Benefício de Prestação Continuada (BPC) poderá passar de R$ 1.621 para R$ 1.741 em 2027, conforme a previsão do governo federal para o novo salário mínimo. O reajuste representa um aumento de R$ 120 e deverá beneficiar idosos e pessoas com deficiência que recebem o auxílio.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Nordeste</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://diariodonordeste.verdesmares.com.br/negocios/bolsa-familia-antecipa-pagamento-para-10-de-dezembro-veja-detalhes-1.3810363">Bolsa Família antecipa pagamento para 10 de dezembro; veja detalhes</a></h3>
-<p class="primeiro-paragrafo">O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) anunciou que vai antecipar e unificar os pagamentos do Bolsa Família para esta quinta-feira (10).</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Santa Catarina</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.nsctotal.com.br/economia/bolsa-familia-chega-mais-cedo-para-beneficiarios-em-dezembro-em-ultima-rodada-de-pagamentos-de-2026">Bolsa Família chega mais cedo para beneficiários em dezembro em última rodada de pagamentos de 2026</a></h3>
-<p class="primeiro-paragrafo">O Bolsa Família chega mais cedo em dezembro, quando acontece a última rodada de pagamentos de 2026. Ainda nesta semana, os beneficiários poderão receber os depósitos de no mínimo de R$ 691 mais cedo por causa do alerta de Super El Niño.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/bolsa-familia-de-dezembro-sera-antecipado-para-todos-os-nis-no-dia-10/">Bolsa Família de dezembro será antecipado para todos os NIS no dia 10</a></h3>
-<p class="primeiro-paragrafo">07/12/2026 – 14:34</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Pará</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://diariodopara.com.br/noticias/bolsa-familia-de-dezembro-tem-pagamento-antecipado-veja-quando-o-dinheiro-cai-na-conta/">Bolsa Família de dezembro tem pagamento antecipado; veja quando o dinheiro cai na conta</a></h3>
-<p class="primeiro-paragrafo">Os beneficiários do Bolsa Família terão acesso à última parcela de 2026 antes do habitual. Em dezembro, o governo federal antecipou o calendário de pagamentos, e os primeiros depósitos começam nesta quinta-feira, 10. O benefício tem valor mínimo de R$ 600 por família, mas pode ultrapassar essa quantia com os adicionais previstos pelo programa.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>O Dia</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://portalodia.com/noticias/geral/bolsa-familia-de-mais-de-48-mil-teresinenses-pode-ser-bloqueado-em-2026-entenda-600003326.html">Bolsa Família de mais de 48 mil teresinenses pode ser bloqueado em 2026; entenda</a></h3>
-<p class="primeiro-paragrafo">- Famílias beneficiárias do Bolsa Família em Teresina devem realizar o acompanhamento das condicionalidades da Saúde até 31 de dezembro de 2026.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/pi/piaui/noticia/2026/12/07/beneficiarios-bolsa-familia.ghtml">Bolsa Família em Teresina: 48 mil podem ter benefício suspenso</a></h3>
 <p class="primeiro-paragrafo">Mais de 48 mil beneficiários do Bolsa Família em Teresina podem ter o auxílio suspenso ou cancelado por não terem atualizado o acompanhamento de saúde exigido pelo programa, segundo a Secretaria Municipal de Cidadania, Assistência Social e Políticas Integradas (Semcaspi).</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/bolsa-familia-48-mil-beneficiarios-ainda-precisam-realizar-o-acompanhamento-15313459.ghtml">Bolsa Família: 48 mil beneficiários ainda precisam realizar o acompanhamento</a></h3>
-<p class="primeiro-paragrafo">Bolsa Família: 48 mil beneficiários ainda precisam realizar o acompanhamento</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/bolsa-familia-cuidados-de-saude-para-evitar-bloqueio-do-beneficio/">Bolsa Família: cuidados de saúde para evitar bloqueio do benefício</a></h3>
-<p class="primeiro-paragrafo">07/12/2026 – 14:40</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário da Manhã</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.dm.com.br/cotidiano/cadastro-unico-itinerante-chega-ao-parque-real-nesta-quarta-feira-9/">Cadastro Único Itinerante atende moradores do Parque Real, em Aparecida</a></h3>
-<p class="primeiro-paragrafo">Moradores do Parque Real e de bairros vizinhos, em Aparecida de Goiânia, poderão acessar os serviços do Cadastro Único sem precisar se deslocar até as unidades fixas de atendimento. A região recebe, nesta quarta-feira (9) e quinta-feira (10), mais uma edição do Cadastro Único Itinerante, com atendimento das 8h às 16h, no Colégio Estadual Geraldo Ribeiro da Silva, localizado na Rua Visconde de…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>ContilNet Notícias</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://contilnetnoticias.com.br/noticias/durigan-2a-rodada-ajuste-fiscal-garante-estabilizacao-da-divida-em-2030/">Durigan: 2ª rodada ajuste fiscal garante estabilização da dívida em 2030</a></h3>
-<p class="primeiro-paragrafo">O ministro da Fazenda, Dario Durigan, disse que a nova rodada do ajuste fiscal garante a estabilização da dívida pública em 2030. O pacote anunciado nesta segunda-feira (7) estabelece mecanismos de contenção de gastos sempre que houver aumento anual da dívida pública em relação ao PIB (Produto Interno Bruto).</p>    </article>
+<p class="primeiro-paragrafo">Editorias</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>O Estado de S. Paulo (Estadão)</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.estadao.com.br/economia/claudio-considera/fim-da-miseria-caberia-no-orcamento-e-movimentaria-a-economia/">Fim da miséria caberia no orçamento e movimentaria a economia</a></h3>
@@ -350,111 +334,151 @@
       <h3><a class="" href="https://www.gazetadopovo.com.br/economia/governo-lula-novo-ajuste-fiscal-nesta-segunda-aperto-gastos/">Governo Lula anuncia novo ajuste fiscal nesta segunda-feira com aperto nos gastos</a></h3>
 <p class="primeiro-paragrafo">O governo do presidente Luiz Inácio Lula da Silva (PT) anuncia, nesta segunda-feira (7), a segunda etapa do pacote de ajuste fiscal com medidas para conter o crescimento das despesas públicas e aumentar a arrecadação. As propostas têm potencial para gerar uma economia de R$ 70 bilhões a R$ 80 bilhões por ano e devem incluir mudanças na Previdência, no Benefício de Prestação Continuada (BPC), nas…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>GP1</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.gp1.com.br/brasil/noticia/2026/12/7/governo-lula-anuncia-pacote-fiscal-com-aumento-de-impostos-sobre-produtores-rurais-bancos-e-big-techs-637850.html">Governo Lula anuncia pacote fiscal com aumento de impostos sobre produtores rurais, bancos e big techs</a></h3>
-<p class="primeiro-paragrafo">O aumento da tributação sobre produtores rurais, bancos e empresas de tecnologia está entre as principais medidas do novo pacote fiscal anunciado pelo Governo Lula nesta segunda-feira (7). A equipe econômica estima um impacto de R$ 645,9 bilhões entre 2027 e 2030, considerando também as propostas aprovadas pelo Congresso Nacional em novembro.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Primeira Página</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornalprimeirapaginato.com/governo-lula-prepara-novo-pacote-fiscal-de-ate-r-80-bilhoes-com-possiveis-mudancas-na-previdencia-e-no-bpc/">Governo Lula prepara novo pacote fiscal de até R$ 80 bilhões com possíveis mudanças na Previdência e no BPC</a></h3>
-<p class="primeiro-paragrafo">O governo do presidente Luiz Inácio Lula da Silva (PT) deve apresentar nesta segunda-feira (7) uma nova etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas e ampliar a arrecadação. As propostas em discussão têm potencial estimado de R$ 70 bilhões a R$ 80 bilhões por ano, mas os valores e o conteúdo definitivo ainda dependem de confirmação.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml">Governo anuncia nesta segunda nova etapa do pacote fiscal para equilibrar contas públicas</a></h3>
 <p class="primeiro-paragrafo">O governo do presidente Luiz Inácio Lula da Silva (PT) anuncia, nesta segunda-feira (7), as medidas que irão compor a próxima etapa do pacote de ajuste fiscal, para conter o crescimento das despesas públicas e aumentar a arrecadação.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>TNH1</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.tnh1.com.br/noticia/nid/governo-anuncia-nova-etapa-do-pacote-fiscal-nesta-segunda-veja-o-que-se-sabe/">Governo anuncia nova etapa do pacote fiscal nesta segunda; veja o que se sabe</a></h3>
-<p class="primeiro-paragrafo">O governo de Luiz Inácio Lula da Silva anunciou novas medidas de ajuste fiscal, com potencial para gerar entre R$ 70 bilhões e R$ 80 bilhões anuais, visando conter o crescimento das despesas públicas e aumentar a arrecadação.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Correio do Povo</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/economia/governo-apresenta-pec-de-ajuste-fiscal-confira-as-medidas-1.1771127">Governo apresenta PEC de ajuste fiscal; confira as medidas</a></h3>
-<p class="primeiro-paragrafo">Depois de uma semana de intensas negociações, o governo Lula apresenta nesta segunda-feira, 3, uma Proposta de Emenda à Constituição (PEC) com novas medidas de contenção de gastos e aumento de receitas para tentar reequilibrar as contas públicas. As estimativas da equipe econômica são de ganhos de até R$ 78,4 bilhões em 2027.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Pequeno</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://jornalpequeno.com.br/2026/12/07/governo-apresenta-ajuste-fiscal-de-ate-r-78-bi-em-2027/">Governo apresenta ajuste fiscal de até R$ 78 bi em 2027</a></h3>
-<p class="primeiro-paragrafo">A redução de despesas públicas em R$ 78,4 bilhões e o reforço de R$ 22 bilhões na arrecadação integram a segunda etapa do ajuste fiscal apresentada pelo governo federal nesta segunda-feira (7). O conjunto de medidas possui impacto potencial de R$ 100,4 bilhões em 2027.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>O Globo</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal-com-impacto-de-ate-r-80-bi-e-regra-para-atrelar-gasto-a-evolucao-da-divida.ghtml">Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra para atrelar gasto à evolução da dívida</a></h3>
-<p class="primeiro-paragrafo">Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra para atrelar gasto à evolução da dívida</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Agora RN</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://agorarn.com.br/economia/governo-pacote-fiscal-contas-publicas-2027/">Governo apresenta pacote fiscal que prevê economia de R$ 78 bilhões e aumento de R$ 22 bilhões na arrecadação</a></h3>
-<p class="primeiro-paragrafo">O governo federal apresentou nesta segunda-feira 7 uma nova etapa do ajuste das contas públicas, com propostas para limitar o crescimento das despesas e aumentar a arrecadação. A equipe econômica estima que as medidas possam reduzir gastos em até R$ 78 bilhões e gerar ao menos R$ 22 bilhões em receitas em 2027.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Tribuna do Paraná</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.tribunapr.com.br/noticias/economia/governo-federal-apresenta-pacote-fiscal-com-economia-de-r-70-bilhoes/">Governo federal apresenta pacote fiscal com economia de R$ 70 bilhões</a></h3>
-<p class="primeiro-paragrafo">A equipe econômica do governo federal apresenta nesta segunda-feira (7) um conjunto de medidas para reduzir despesas públicas e elevar a arrecadação. A expectativa é que as propostas gerem economia entre R$ 70 bilhões e R$ 80 bilhões ao ano, com alterações nas regras da Previdência, do Benefício de Prestação Continuada (BPC), das emendas parlamentares e dos gastos da máquina pública. As…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Vale</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://diariodovale.com.br/economia/governo-preve-economia-de-r-100-bilhoes-em-cortes-de-gastos-e-novos-de-impostos/">Governo prevê economia de R$ 100 bilhões em cortes de gastos e novos de impostos</a></h3>
-<p class="primeiro-paragrafo">País – O governo federal apresentou nesta segunda-feira (7) um novo conjunto de medidas para tentar controlar o crescimento das despesas públicas, reduzir o endividamento do país e ampliar a arrecadação de impostos. O pacote fiscal prevê um impacto potencial de R$ 100 bilhões nas contas públicas em 2027, considerando cortes de gastos e novas receitas.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Congresso em Foco</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.congressoemfoco.com.br/noticia/132225/hang-ataca-o-bolsa-familia-e-diz-que-nao-compensa-investir-no-maranhao">Hang ataca o Bolsa Família e diz que não compensa investir no Maranhão</a></h3>
-<p class="primeiro-paragrafo">Maranhão</p>    </article>
+<p class="primeiro-paragrafo">Medidas também devem incluir aumento da tributação sobre bancos e o agronegócio</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Valor Econômico</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://valor.globo.com/brasil/noticia/2026/12/07/durigan-e-moretti-dao-entrevista-as-15h-para-falar-sobre-plano-de-ajuste-fiscal-trabuco-participa.ghtml">Lula se reúne com equipe econômica para definir novo ajuste fiscal</a></h3>
-<p class="primeiro-paragrafo">Lula se reúne com equipe econômica para definir novo ajuste fiscal</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Só Notícias</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.sonoticias.com.br/economia/mato-grosso-tem-mais-de-103-mil-meis-inscritos-no-cadastro-unico-sinop-com-5-mil/">Mato Grosso tem mais de 103 mil MEIs inscritos no Cadastro Único; Sinop com 5 mil</a></h3>
-<p class="primeiro-paragrafo">Mato Grosso tem 103.690 microempreendedores individuais (MEIs) inscritos no Cadastro Único para Programas Sociais do governo federal (CadÚnico), segundo levantamento do Serviço de Apoio às Micro e Pequenas Empresas do Estado de Mato Grosso (Sebrae). O cadastro reúne informações sobre famílias de baixa renda e é utilizado na seleção de beneficiários de programas sociais. O número corresponde a…</p>    </article>
+<p class="primeiro-paragrafo">Proposta será apresentada por ministros e Trabuco às 15h</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Valor Econômico</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://valor.globo.com/brasil/noticia/2026/12/07/novo-pacote-fiscal-prev-taxao-das-big-techs-e-aumento-de-csll-para-bancos.ghtml">Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos</a></h3>
-<p class="primeiro-paragrafo">Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos</p>    </article>
+<p class="primeiro-paragrafo">A taxação das big techs, o aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e a inclusão dos rendimentos da atividade rural da pessoa física na tributação mínima do Imposto de Renda (IR) sobre altas rendas estão entre as medidas da nova etapa do programa de ajuste fiscal, segundo informações que circulam no mercado. As medidas serão detalhadas pelo governo nesta…</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>InfoMoney</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.infomoney.com.br/mercados/pec-do-ajuste-fiscal-entenda-em-8-pontos-o-pacote-anunciado-pelo-governo/">PEC do ajuste fiscal: entenda em 8 pontos o pacote anunciado pelo governo</a></h3>
 <p class="primeiro-paragrafo">O governo federal apresentou nesta segunda-feira (7) uma proposta de emenda à Constituição (PEC) para conter o crescimento dos gastos públicos e frear o avanço da dívida brasileira. A expectativa da equipe econômica é economizar R$ 78 bilhões em 2027 e cerca de R$ 300 bilhões até 2030.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Diário Catarinense</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.nsctotal.com.br/politica/pacote-fiscal-de-lula-preve-cortar-r-15-bilhoes-em-verbas-de-parlamentares-e-rever-despesas-com-aposentadorias-e-bpc">Pacote fiscal de Lula prevê cortar R$ 15 bilhões em verbas de parlamentares e rever despesas com aposentadorias e BPC</a></h3>
-<p class="primeiro-paragrafo">O governo Lula (PT) deve anunciar nesta segunda-feira (7) as medidas que integram a nova etapa do pacote fiscal. O objetivo é conter o crescimento das despesas públicas e aumentar a arrecadação.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>O Globo</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://oglobo.globo.com/economia/noticia/2026/12/07/pacote-fiscal-deve-incluir-taxacao-maior-para-bancos-e-para-o-agronegocio.ghtml">Pacote fiscal deve incluir taxação maior para bancos e agronegócio, além de trava para gastos</a></h3>
-<p class="primeiro-paragrafo">Pacote fiscal deve incluir taxação maior para bancos e agronegócio, além de trava para gastos</p>    </article>
+<p class="primeiro-paragrafo">Medidas serão apresentadas hoje, entre elas a definição de um limite para expansão de despesas atrelado à dívida pública. Expectativa é de impacto de até R$ 80 bilhões</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Valor Econômico</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://valor.globo.com/brasil/noticia/2026/12/07/por-r-80-bi-governo-preve-cortar-emendas-e-custeio.ghtml">Por R$ 80 bi, governo prevê cortar emendas e custeio</a></h3>
-<p class="primeiro-paragrafo">Por R$ 80 bi, governo prevê cortar emendas e custeio</p>    </article>
+<p class="primeiro-paragrafo">Pacote de ajuste terá gatilho de redução de despesa e controle permanente de gasto</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/mg/vales-mg/videos-bom-dia-inter/video/prefeitura-de-coronel-fabriciano-reforca-a-necessidade-de-atualizacao-do-cadunico-15314299.ghtml">Prefeitura de Coronel Fabriciano reforça a necessidade de atualização do CadÚnico</a></h3>
-<p class="primeiro-paragrafo">Prefeitura de Coronel Fabriciano reforça a necessidade de atualização do CadÚnico</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Comércio</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://diariodocomercio.com.br/tecnologia/quem-recebe-bpc-deve-observar-prazos-de-biometria-e-atualizacao-do-cadunico-em-2027/">Quem recebe BPC deve observar prazos de biometria e atualização do CadÚnico em 2027</a></h3>
-<p class="primeiro-paragrafo">Em 2027, quem recebe o BPC deverá observar novos prazos para identificação biométrica e atualização do CadÚnico. O valor mensal do benefício deve acompanhar o salário mínimo, além disso continuará destinado a idosos com 65 anos ou mais e a pessoas com deficiência que cumpram os critérios de acesso.</p>    </article>
+<p class="primeiro-paragrafo">A revisão cadastral evita bloqueio de programas sociais como o Bolsa Família.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>O Globo</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/regra-de-crescimento-das-despesas-ficara-abaixo-de-2percent-por-quatro-anos-veja-outros-pontos-do-pacote-de-hoje.ghtml">Regra de crescimento das despesas ficará abaixo de 2% por quatro anos. Veja outros pontos do pacote de hoje</a></h3>
-<p class="primeiro-paragrafo">Regra de crescimento das despesas ficará abaixo de 2% por quatro anos. Veja outros pontos do pacote de hoje</p>    </article>
+<p class="primeiro-paragrafo">O que eu já apurei hoje cedo sobre o pacote fiscal. O limite de aumento das despesas ficará em 2%, mas não apenas em momentos de crise, será abaixo de 2% pelos próximos quatro anos. Já se sabia que haveria essa redução, mas apenas em momentos de crise, agora, o que eu soube é que será durante todo o mandato. O conjunto de medidas fiscais será anunciado hoje às 15 horas e conterá outros pontos…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Imirante.com (O Estado do Maranhão)</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/assistencia-social-do-hospital-de-base-ajuda-pacientes-a-acessar-beneficios-e-garantir-direitos/">Assistência social do Hospital de Base ajuda pacientes a acessar benefícios e garantir direitos</a></h3>
+<p class="primeiro-paragrafo">Quando recebeu o diagnóstico de câncer de intestino, há dois anos e meio, José Fernandes de Miranda, de 63 anos, precisou interromper as atividades profissionais e ficou sem renda. Além de enfrentar a doença, ele e a família passaram a lidar com dificuldades para manter as despesas domésticas. Durante o tratamento no Hospital de Base do Distrito Federal (HBDF), o apoio do Serviço Social foi…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/bpc-tera-reajuste-em-2027-e-beneficio-pode-chegar-a-r-1-741-em-janeiro/">BPC terá reajuste em 2027 e benefício pode chegar a R$ 1.741 em janeiro</a></h3>
+<p class="primeiro-paragrafo">O Benefício de Prestação Continuada (BPC) poderá passar de R$ 1.621 para R$ 1.741 em 2027, conforme a previsão do governo federal para o novo salário mínimo. O reajuste representa um aumento de R$ 120 e deverá beneficiar idosos e pessoas com deficiência que recebem o auxílio.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Nordeste · CE</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://diariodonordeste.verdesmares.com.br/negocios/bolsa-familia-antecipa-pagamento-para-10-de-dezembro-veja-detalhes-1.3810363">Bolsa Família antecipa pagamento para 10 de dezembro; veja detalhes</a></h3>
+<p class="primeiro-paragrafo">O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) anunciou que vai antecipar e unificar os pagamentos do Bolsa Família para esta quinta-feira (10).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Santa Catarina · SC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.nsctotal.com.br/economia/bolsa-familia-chega-mais-cedo-para-beneficiarios-em-dezembro-em-ultima-rodada-de-pagamentos-de-2026">Bolsa Família chega mais cedo para beneficiários em dezembro em última rodada de pagamentos de 2026</a></h3>
+<p class="primeiro-paragrafo">O Bolsa Família chega mais cedo em dezembro, quando acontece a última rodada de pagamentos de 2026. Ainda nesta semana, os beneficiários poderão receber os depósitos de no mínimo de R$ 691 mais cedo por causa do alerta de Super El Niño.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/bolsa-familia-de-dezembro-sera-antecipado-para-todos-os-nis-no-dia-10/">Bolsa Família de dezembro será antecipado para todos os NIS no dia 10</a></h3>
+<p class="primeiro-paragrafo">O pagamento do Bolsa Família de dezembro de 2026 será antecipado e unificado em 10 de dezembro, quinta-feira. Todas as famílias beneficiárias poderão movimentar os valores a partir dessa data, independentemente do final do Número de Identificação Social (NIS).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Pará · PA</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://diariodopara.com.br/noticias/bolsa-familia-de-dezembro-tem-pagamento-antecipado-veja-quando-o-dinheiro-cai-na-conta/">Bolsa Família de dezembro tem pagamento antecipado; veja quando o dinheiro cai na conta</a></h3>
+<p class="primeiro-paragrafo">Os beneficiários do Bolsa Família terão acesso à última parcela de 2026 antes do habitual. Em dezembro, o governo federal antecipou o calendário de pagamentos, e os primeiros depósitos começam nesta quinta-feira, 10. O benefício tem valor mínimo de R$ 600 por família, mas pode ultrapassar essa quantia com os adicionais previstos pelo programa.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Dia · PI</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://portalodia.com/noticias/geral/bolsa-familia-de-mais-de-48-mil-teresinenses-pode-ser-bloqueado-em-2026-entenda-600003326.html">Bolsa Família de mais de 48 mil teresinenses pode ser bloqueado em 2026; entenda</a></h3>
+<p class="primeiro-paragrafo">- Famílias beneficiárias do Bolsa Família em Teresina devem realizar o acompanhamento das condicionalidades da Saúde até 31 de dezembro de 2026.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/bolsa-familia-cuidados-de-saude-para-evitar-bloqueio-do-beneficio/">Bolsa Família: cuidados de saúde para evitar bloqueio do benefício</a></h3>
+<p class="primeiro-paragrafo">O acompanhamento de saúde do Bolsa Família vale em todo o Brasil e integra as condições para a continuidade do benefício. Para evitar pendências, as famílias devem procurar a Unidade Básica de Saúde (UBS) de referência e verificar quais integrantes precisam ser acompanhados, conforme a idade e a situação de saúde.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário da Manhã · GO</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.dm.com.br/cotidiano/cadastro-unico-itinerante-chega-ao-parque-real-nesta-quarta-feira-9/">Cadastro Único Itinerante atende moradores do Parque Real, em Aparecida</a></h3>
+<p class="primeiro-paragrafo">Moradores do Parque Real e de bairros vizinhos, em Aparecida de Goiânia, poderão acessar os serviços do Cadastro Único sem precisar se deslocar até as unidades fixas de atendimento. A região recebe, nesta quarta-feira (9) e quinta-feira (10), mais uma edição do Cadastro Único Itinerante, com atendimento das 8h às 16h, no Colégio Estadual Geraldo Ribeiro da Silva, localizado na Rua Visconde de…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>ContilNet Notícias · AC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://contilnetnoticias.com.br/noticias/durigan-2a-rodada-ajuste-fiscal-garante-estabilizacao-da-divida-em-2030/">Durigan: 2ª rodada ajuste fiscal garante estabilização da dívida em 2030</a></h3>
+<p class="primeiro-paragrafo">O ministro da Fazenda, Dario Durigan, disse que a nova rodada do ajuste fiscal garante a estabilização da dívida pública em 2030. O pacote anunciado nesta segunda-feira (7) estabelece mecanismos de contenção de gastos sempre que houver aumento anual da dívida pública em relação ao PIB (Produto Interno Bruto).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>GP1 · PI</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.gp1.com.br/brasil/noticia/2026/12/7/governo-lula-anuncia-pacote-fiscal-com-aumento-de-impostos-sobre-produtores-rurais-bancos-e-big-techs-637850.html">Governo Lula anuncia pacote fiscal com aumento de impostos sobre produtores rurais, bancos e big techs</a></h3>
+<p class="primeiro-paragrafo">O aumento da tributação sobre produtores rurais, bancos e empresas de tecnologia está entre as principais medidas do novo pacote fiscal anunciado pelo Governo Lula nesta segunda-feira (7). A equipe econômica estima um impacto de R$ 645,9 bilhões entre 2027 e 2030, considerando também as propostas aprovadas pelo Congresso Nacional em novembro.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Primeira Página · TO</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornalprimeirapaginato.com/governo-lula-prepara-novo-pacote-fiscal-de-ate-r-80-bilhoes-com-possiveis-mudancas-na-previdencia-e-no-bpc/">Governo Lula prepara novo pacote fiscal de até R$ 80 bilhões com possíveis mudanças na Previdência e no BPC</a></h3>
+<p class="primeiro-paragrafo">O governo do presidente Luiz Inácio Lula da Silva (PT) deve apresentar nesta segunda-feira (7) uma nova etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas e ampliar a arrecadação. As propostas em discussão têm potencial estimado de R$ 70 bilhões a R$ 80 bilhões por ano, mas os valores e o conteúdo definitivo ainda dependem de confirmação.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>TNH1 · AL</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.tnh1.com.br/noticia/nid/governo-anuncia-nova-etapa-do-pacote-fiscal-nesta-segunda-veja-o-que-se-sabe/">Governo anuncia nova etapa do pacote fiscal nesta segunda; veja o que se sabe</a></h3>
+<p class="primeiro-paragrafo">O governo de Luiz Inácio Lula da Silva anunciou novas medidas de ajuste fiscal, com potencial para gerar entre R$ 70 bilhões e R$ 80 bilhões anuais, visando conter o crescimento das despesas públicas e aumentar a arrecadação.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Correio do Povo · RS</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/economia/governo-apresenta-pec-de-ajuste-fiscal-confira-as-medidas-1.1771127">Governo apresenta PEC de ajuste fiscal; confira as medidas</a></h3>
+<p class="primeiro-paragrafo">Depois de uma semana de intensas negociações, o governo Lula apresenta nesta segunda-feira, 3, uma Proposta de Emenda à Constituição (PEC) com novas medidas de contenção de gastos e aumento de receitas para tentar reequilibrar as contas públicas. As estimativas da equipe econômica são de ganhos de até R$ 78,4 bilhões em 2027.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Pequeno · MA</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://jornalpequeno.com.br/2026/12/07/governo-apresenta-ajuste-fiscal-de-ate-r-78-bi-em-2027/">Governo apresenta ajuste fiscal de até R$ 78 bi em 2027</a></h3>
+<p class="primeiro-paragrafo">A redução de despesas públicas em R$ 78,4 bilhões e o reforço de R$ 22 bilhões na arrecadação integram a segunda etapa do ajuste fiscal apresentada pelo governo federal nesta segunda-feira (7). O conjunto de medidas possui impacto potencial de R$ 100,4 bilhões em 2027.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agora RN · RN</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://agorarn.com.br/economia/governo-pacote-fiscal-contas-publicas-2027/">Governo apresenta pacote fiscal que prevê economia de R$ 78 bilhões e aumento de R$ 22 bilhões na arrecadação</a></h3>
+<p class="primeiro-paragrafo">O governo federal apresentou nesta segunda-feira 7 uma nova etapa do ajuste das contas públicas, com propostas para limitar o crescimento das despesas e aumentar a arrecadação. A equipe econômica estima que as medidas possam reduzir gastos em até R$ 78 bilhões e gerar ao menos R$ 22 bilhões em receitas em 2027.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Tribuna do Paraná · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.tribunapr.com.br/noticias/economia/governo-federal-apresenta-pacote-fiscal-com-economia-de-r-70-bilhoes/">Governo federal apresenta pacote fiscal com economia de R$ 70 bilhões</a></h3>
+<p class="primeiro-paragrafo">A equipe econômica do governo federal apresenta nesta segunda-feira (7) um conjunto de medidas para reduzir despesas públicas e elevar a arrecadação. A expectativa é que as propostas gerem economia entre R$ 70 bilhões e R$ 80 bilhões ao ano, com alterações nas regras da Previdência, do Benefício de Prestação Continuada (BPC), das emendas parlamentares e dos gastos da máquina pública. As…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Vale · RJ</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://diariodovale.com.br/economia/governo-preve-economia-de-r-100-bilhoes-em-cortes-de-gastos-e-novos-de-impostos/">Governo prevê economia de R$ 100 bilhões em cortes de gastos e novos de impostos</a></h3>
+<p class="primeiro-paragrafo">País – O governo federal apresentou nesta segunda-feira (7) um novo conjunto de medidas para tentar controlar o crescimento das despesas públicas, reduzir o endividamento do país e ampliar a arrecadação de impostos. O pacote fiscal prevê um impacto potencial de R$ 100 bilhões nas contas públicas em 2027, considerando cortes de gastos e novas receitas.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Congresso em Foco · DF</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.congressoemfoco.com.br/noticia/132225/hang-ataca-o-bolsa-familia-e-diz-que-nao-compensa-investir-no-maranhao">Hang ataca o Bolsa Família e diz que não compensa investir no Maranhão</a></h3>
+<p class="primeiro-paragrafo">Maranhão</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Só Notícias · MT</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.sonoticias.com.br/economia/mato-grosso-tem-mais-de-103-mil-meis-inscritos-no-cadastro-unico-sinop-com-5-mil/">Mato Grosso tem mais de 103 mil MEIs inscritos no Cadastro Único; Sinop com 5 mil</a></h3>
+<p class="primeiro-paragrafo">Mato Grosso tem 103.690 microempreendedores individuais (MEIs) inscritos no Cadastro Único para Programas Sociais do governo federal (CadÚnico), segundo levantamento do Serviço de Apoio às Micro e Pequenas Empresas do Estado de Mato Grosso (Sebrae). O cadastro reúne informações sobre famílias de baixa renda e é utilizado na seleção de beneficiários de programas sociais. O número corresponde a…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário Catarinense · SC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.nsctotal.com.br/politica/pacote-fiscal-de-lula-preve-cortar-r-15-bilhoes-em-verbas-de-parlamentares-e-rever-despesas-com-aposentadorias-e-bpc">Pacote fiscal de Lula prevê cortar R$ 15 bilhões em verbas de parlamentares e rever despesas com aposentadorias e BPC</a></h3>
+<p class="primeiro-paragrafo">O governo Lula (PT) deve anunciar nesta segunda-feira (7) as medidas que integram a nova etapa do pacote fiscal. O objetivo é conter o crescimento das despesas públicas e aumentar a arrecadação.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Comércio · MG</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://diariodocomercio.com.br/tecnologia/quem-recebe-bpc-deve-observar-prazos-de-biometria-e-atualizacao-do-cadunico-em-2027/">Quem recebe BPC deve observar prazos de biometria e atualização do CadÚnico em 2027</a></h3>
+<p class="primeiro-paragrafo">Em 2027, quem recebe o BPC deverá observar novos prazos para identificação biométrica e atualização do CadÚnico. O valor mensal do benefício deve acompanhar o salário mínimo, além disso continuará destinado a idosos com 65 anos ou mais e a pessoas com deficiência que cumpram os critérios de acesso.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Imirante.com (O Estado do Maranhão) · MA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://imirante.com/noticias/maranhao/2026/12/07/tsee-aneel-prorroga-prazo-atualizacao-cadastral">Tarifa Social: Aneel prorroga prazo para atualização cadastral até abril de 2027</a></h3>
 <p class="primeiro-paragrafo">MARANHÃO - A Agência Nacional de Energia Elétrica (Aneel) prorrogou para abril de 2027 o prazo para atualização cadastral dos beneficiários da Tarifa Social de Energia Elétrica (TSEE). Inicialmente, o período para regularização dos dados terminaria em 31 de dezembro de 2026.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Aparecida de Goiânia</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Aparecida de Goiânia · GO</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://aparecida.go.gov.br/acao-itinerante-do-cadastro-unico-atende-moradores-do-parque-real-nesta-quarta-e-quinta-feira/">Ação Itinerante do Cadastro Único atende moradores do Parque Real nesta quarta e quinta-feira</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Aparecida de Goiânia, por meio da Secretaria Municipal de Assistência Social, realiza nesta quarta-feira (9) e quinta-feira (10) mais uma edição do Cadastro Único Itinerante. A ação acontece das 8h às 16h, no Colégio Estadual Geraldo Ribeiro da Silva, localizado na Rua Visconde de Mauá, s/n, no Parque Real, região do Recanto dos Emboabas.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Rio das Ostras</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Rio das Ostras · RJ</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.riodasostras.rj.gov.br/beneficiarios-do-bolsa-familia-devem-buscar-unidades-de-saude-ate-dia-30/">Beneficiários do Bolsa Família devem buscar postos de saúde</a></h3>
 <p class="primeiro-paragrafo">Acompanhamento periódico garante o benefício federal e protege a saúde das famílias</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Uberlândia</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Uberlândia · MG</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.uberlandia.mg.gov.br/2026/12/07/busao-social-atende-os-moradores-dos-bairros-guarani-e-portal-do-vale-nesta-semana/">Busão Social atende os moradores dos bairros Guarani e Portal do Vale nesta semana</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Uberlândia, por meio da Secretaria Municipal de Desenvolvimento Social, ampliou a capacidade de atendimento do projeto Busão Social, que leva os serviços da pasta a comunidades de todas as regiões da cidade. Iniciada em novembro de 2025, a ação ampliada conta com dois veículos totalmente equipados para atender a população de forma mais ágil e próxima.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Juazeiro</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Juazeiro · BA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.juazeiro.ba.gov.br/juazeiro-divulga-calendario-de-pesagem-do-bolsa-familia-para-dezembro/">Juazeiro divulga calendário de pesagem do Bolsa Família para dezembro</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Saúde de Juazeiro (Sesau) divulgou o calendário de pesagem dos beneficiários do Programa Bolsa Família para dezembro. Os atendimentos integram o acompanhamento das condicionalidades de saúde do segundo semestre de 2026 e ocorrem de 3 a 18 de dezembro, em diferentes localidades do município. Nos dias 17 e 18, também haverá atendimento das 17h às 20h no auditório do Samu.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Bragança</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Bragança · PA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://braganca.pa.gov.br/pagamentos-do-bolsa-familia-de-dezembro-comecam-no-dia-10/">Pagamentos do Bolsa Família de dezembro começam no dia 10</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Bragança informa que os pagamentos do Programa Bolsa Família referentes ao mês de dezembro de 2026 começam no dia 10, para beneficiários com Número de Identificação Social (NIS) de final 1, e seguem até o dia 23, conforme o calendário escalonado de acordo com o último dígito do NIS.</p>    </article>
   </section>
@@ -465,56 +489,88 @@
       <h3><a class="" href="https://www.brasildefato.com.br/2026/12/07/da-horta-ao-fogao-cozinha-solidaria-da-vila-jardim-inaugura-sede-propria-em-porto-alegre/">Da horta ao fogão: Cozinha Solidária da Vila Jardim inaugura sede própria em Porto Alegre</a></h3>
 <p class="primeiro-paragrafo">Teve almoço, teve roda de samba e teve a garotada fazendo grafite. Neste domingo (6), a Cozinha Solidária da Vila Jardim, em Porto Alegre, inaugurou a sede própria com a presença de convidados, de representantes de organizações parceiras e de moradores da comunidade. O espaço é fruto de um processo que começou em 2024, com a criação de uma horta, e que ganhou forma pelas mãos de quem vive ali.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>A Notícia</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.nsctotal.com.br/economia/el-nino-preocupa-governo-que-acelera-compra-de-alimentos-para-reforcar-estoques-e-evitar-desabastecimento">El Niño preocupa governo, que acelera compra de alimentos para reforçar estoques e evitar desabastecimento</a></h3>
-<p class="primeiro-paragrafo">O governo federal determinou que a Companhia Nacional de Abastecimento (Conab) acelere a compra de arroz e milho para reforçar os estoques públicos do país. A medida busca reduzir os riscos de desabastecimento e de aumento dos preços dos alimentos diante dos possíveis impactos do fenômeno climático El Niño sobre a safra 2026/2027.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Comércio</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://diariodocomercio.com.br/economia/governo-alimentos-el-nino/">Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño</a></h3>
-<p class="primeiro-paragrafo">A Presidência da República determinou que as compras federais de alimentos feitas pela Companhia Nacional de Abastecimento (Conab) priorizem produtos para reforçar os estoques públicos do país, diante da preocupação com o risco de desabastecimento e a alta de preços provocados pelos efeitos do El Niño.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Tribuna do Paraná</span><time datetime="2026-12-07">07/12/2026</time></div>
-      <h3><a class="" href="https://www.tribunapr.com.br/noticias/economia/governo-acelera-compra-de-arroz-e-milho-para-conter-alta-de-precos/">Governo acelera compra de arroz e milho para conter alta de preços</a></h3>
-<p class="primeiro-paragrafo">A Casa Civil determinou que a Companhia Nacional de Abastecimento (Conab) acelere a aquisição de arroz e milho até o fim de dezembro para evitar desabastecimento e novas altas nos preços dos alimentos em 2027. A medida responde ao risco de quebra na produção agrícola provocado pelo fortalecimento do El Niño, que pode causar seca prolongada no Norte e Nordeste e excesso de chuva no Sul do país. As…</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>Gazeta do Povo</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.gazetadopovo.com.br/economia/governo-corre-comprar-alimentos-evitar-disparada-precos-el-nino/">Governo corre para comprar alimentos e evitar disparada de preços com El Niño</a></h3>
 <p class="primeiro-paragrafo">O governo do presidente Luiz Inácio Lula da Silva (PT) corre para aumentar os estoques de arroz e milho diante do risco de quebra na produção agrícola e de novas altas nos preços dos alimentos em 2027 por causa do fortalecimento do fenômeno climático El Niño. A ordem da Casa Civil é acelerar as compras pela Companhia Nacional de Abastecimento (Conab), com prioridade para concluir as operações até…</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/forca-tarefa-contra-queimadas-governo-federal-define-envio-de-bombeiros-e-ajuda-humanitaria-para-o-oeste-do-para.ghtml">Queimadas no Pará: Governo envia bombeiros e ajuda humanitária</a></h3>
-<p class="primeiro-paragrafo">Representantes de ministérios do governo federal e de prefeituras do oeste do Pará se reúnem em Santarém para alinhar ações de combate aos incêndios florestais e ajuda humanitária na região. — Foto: Divulgação/Casa Civil</p>    </article>
+<p class="primeiro-paragrafo">Uma força-tarefa do governo federal definiu, nesta segunda-feira (7), em Santarém, no oeste do Pará, um pacote de ações emergenciais para conter a crise provocada pelas queimadas e pela seca histórica na região. Entre as principais medidas estão o envio de mais bombeiros, o reforço na investigação de incêndios criminosos e a facilitação para a liberação de recursos financeiros para as prefeituras…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>A Notícia · SC</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.nsctotal.com.br/economia/el-nino-preocupa-governo-que-acelera-compra-de-alimentos-para-reforcar-estoques-e-evitar-desabastecimento">El Niño preocupa governo, que acelera compra de alimentos para reforçar estoques e evitar desabastecimento</a></h3>
+<p class="primeiro-paragrafo">O governo federal determinou que a Companhia Nacional de Abastecimento (Conab) acelere a compra de arroz e milho para reforçar os estoques públicos do país. A medida busca reduzir os riscos de desabastecimento e de aumento dos preços dos alimentos diante dos possíveis impactos do fenômeno climático El Niño sobre a safra 2026/2027.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Comércio · MG</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://diariodocomercio.com.br/economia/governo-alimentos-el-nino/">Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño</a></h3>
+<p class="primeiro-paragrafo">A Presidência da República determinou que as compras federais de alimentos feitas pela Companhia Nacional de Abastecimento (Conab) priorizem produtos para reforçar os estoques públicos do país, diante da preocupação com o risco de desabastecimento e a alta de preços provocados pelos efeitos do El Niño.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Tribuna do Paraná · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <h3><a class="" href="https://www.tribunapr.com.br/noticias/economia/governo-acelera-compra-de-arroz-e-milho-para-conter-alta-de-precos/">Governo acelera compra de arroz e milho para conter alta de preços</a></h3>
+<p class="primeiro-paragrafo">A Casa Civil determinou que a Companhia Nacional de Abastecimento (Conab) acelere a aquisição de arroz e milho até o fim de dezembro para evitar desabastecimento e novas altas nos preços dos alimentos em 2027. A medida responde ao risco de quebra na produção agrícola provocado pelo fortalecimento do El Niño, que pode causar seca prolongada no Norte e Nordeste e excesso de chuva no Sul do país. As…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/restaurantes-comunitarios-do-df-servem-mais-de-1125-milhoes-de-refeicoes-em-2026/">Restaurantes comunitários do DF servem mais de 11,25 milhões de refeições em 2026</a></h3>
 <p class="primeiro-paragrafo">Os restaurantes comunitários do Distrito Federal serviram 11.254.037 refeições entre abril e 25 de novembro deste ano. Com 18 unidades em funcionamento, a política pública oferece café da manhã, almoço e jantar por preços reduzidos, que somam R$ 2 por dia para o público geral. Pessoas em situação de rua cadastradas no Sistema Integrado de Desenvolvimento Social (Sids) têm direito à gratuidade.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Maracanaú</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Maracanaú · CE</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.maracanau.ce.gov.br/ageis-completaram-um-ano-de-apoio-a-inclusao-produtiva-em-maracanau/">AGEIS completaram um ano de apoio à inclusão produtiva em Maracanaú</a></h3>
 <p class="primeiro-paragrafo">Quando entrou no Eu Quero Mais, em novembro de 2025, Larice Alcântara, moradora do Timbó, tinha dúvidas sobre como montar um currículo e se sentia insegura para participar de entrevistas de emprego. Com a orientação da agente Alrigeli Chaves, preparou o currículo e se organizou para os processos seletivos. “Ela me ajudou bastante a construir um currículo bom”, conta. Em abril de 2026, Larice…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Guaíra</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Guaíra · PR</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.guaira.pr.gov.br/noticias/noticia/7889">Guaíra participa de imersão nacional para o fortalecimento das políticas de Segurança Alimentar e Nutricional</a></h3>
-<p class="primeiro-paragrafo">Guaíra participa de imersão nacional para o fortalecimento das políticas de Segurança Alimentar e Nutricional</p>    </article>
+<p class="primeiro-paragrafo">O Município de Guaíra, por meio da Secretaria Municipal de Assistência Social (SEMAS), participou, entre 30 de novembro e 4 de dezembro, de uma imersão nacional sobre Sistemas Alimentares e Segurança Alimentar e Nutricional, realizada em Curitiba (PR).</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Penedo</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Penedo · AL</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://penedo.al.gov.br/2026/12/07/penedo-selecionado-6-edicao-luppa/">Penedo está entre as 13 cidades selecionadas para a 6ª edição do LUPPA</a></h3>
 <p class="primeiro-paragrafo">Município passa a integrar uma comunidade de 83 cidades que cooperam para fortalecer as políticas públicas alimentares</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista · BA</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://www.pmvc.ba.gov.br/prefeitura-amplia-o-apoio-aos-agricultores-de-hortas-comunitarias-com-curso-sobre-manejo-e-planejamento/">Prefeitura amplia o apoio aos agricultores de hortas comunitárias com curso sobre manejo e planejamento</a></h3>
-<p class="primeiro-paragrafo">Postado em 7 de dezembro de 2026 as 07:10:28</p>    </article>
+<p class="primeiro-paragrafo">Mais de 100 agricultores das quatro hortas comunitárias urbanas de Vitória da Conquista, localizadas nos bairros Jardim Valéria, Kadija, Recanto das Águas e Vila América, participaram da quinta edição do Curso de Manejo e Planejamento de Hortas Comunitárias.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Poço de José de Moura</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Poço de José de Moura · PB</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://pocodejosedemoura.pb.gov.br/prefeitura-de-poco-de-jose-de-moura-realiza-acao-de-seguranca-alimentar-e-nutricional/">Prefeitura de Poço de José de Moura realiza ação de segurança alimentar e nutricional</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Poço de José de Moura, através da Secretaria Municipal de Assistência Social, segue desenvolvendo ações voltadas à segurança alimentar e nutricional, proporcionando o acesso a alimentos de qualidade às famílias em situação de vulnerabilidade social.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Uberaba</span><time datetime="2026-12-07">07/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Uberaba · MG</span><time datetime="2026-12-07">07/12/2026</time></div>
       <h3><a class="" href="https://portal.uberaba.mg.gov.br/secretaria_noticias/uberaba-fortalece-acoes-de-seguranca-alimentar-e-nutricional-com-planejamento-para-2027">Uberaba fortalece ações de segurança alimentar e nutricional com planejamento para 2027</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Uberaba, por meio da Secretaria de Desenvolvimento Social (Seds), promoveu, nesta terça-feira, 8, no auditório da Receita Federal, uma reunião técnica para o alinhamento das ações de segurança alimentar e nutricional no Município. O encontro reuniu representantes das secretarias de Desenvolvimento Social, Saúde, Educação e Agronegócio, além do Conselho Municipal de Segurança…</p>    </article>
   </section>
 </div>
   </main>
-  <footer class="largura rodape"><a href="../arquivo/index.html">Arquivo de edições</a><span>Clipping de notícias Rede SUAS</span></footer>
-</body>
+<footer class="br-footer rodape">
+  <div class="largura">
+    <img class="rodape-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+    <nav class="rodape-links" aria-label="Navegação do rodapé">
+      <a href="../2026-12-07/index.html#snas">SNAS</a>
+<a href="../2026-12-07/index.html#suas">SUAS</a>
+<a href="../2026-12-07/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-07/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo de edições</a>
+
+    </nav>
+    <div class="rodape-meio">
+      <div>
+        <h2>Redes sociais</h2>
+        <div class="rodape-redes">
+          <!-- Ícones Font Awesome Free 5.15.4 (https://fontawesome.com/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). -->
+          <a class="instagram" href="https://www.instagram.com/snas_mds/" aria-label="Instagram da SNAS">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          </a>
+          <a class="youtube" href="https://www.youtube.com/channel/UC8YkP1rpSiNbyO0psEDB4CQ" aria-label="YouTube da SNAS">
+            <svg viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg>
+          </a>
+          <a class="blog" href="https://blog.mds.gov.br/redesuas/" aria-label="Blog da Rede SUAS">
+            <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M172.2 226.8c-14.6-2.9-28.2 8.9-28.2 23.8V301c0 10.2 7.1 18.4 16.7 22 18.2 6.8 31.3 24.4 31.3 45 0 26.5-21.5 48-48 48s-48-21.5-48-48V120c0-13.3-10.7-24-24-24H24c-13.3 0-24 10.7-24 24v248c0 89.5 82.1 160.2 175 140.7 54.4-11.4 98.3-55.4 109.7-109.7 17.4-82.9-37-157.2-112.5-172.2zM209 0c-9.2-.5-17 6.8-17 16v31.6c0 8.5 6.6 15.5 15 15.9 129.4 7 233.4 112 240.9 241.5.5 8.4 7.5 15 15.9 15h32.1c9.2 0 16.5-7.8 16-17C503.4 139.8 372.2 8.6 209 0zm.3 96c-9.3-.7-17.3 6.7-17.3 16.1v32.1c0 8.4 6.5 15.3 14.8 15.9 76.8 6.3 138 68.2 144.9 145.2.8 8.3 7.6 14.7 15.9 14.7h32.2c9.3 0 16.8-8 16.1-17.3-8.4-110.1-96.5-198.2-206.6-206.7z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="rodape-acesso" href="https://www.gov.br/acessoainformacao/pt-br">
+        <img src="../static/govbr/acesso-informacao.svg" alt="" width="40" height="40">
+        <span>Acesso à<br>informação</span>
+      </a>
+    </div>
+  </div>
+</footer></body>
 </html>

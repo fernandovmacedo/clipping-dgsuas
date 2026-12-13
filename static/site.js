@@ -97,9 +97,9 @@ function clipping(container) {
       const noticias = await indice;
       if (rodada !== revisao) return;
       let total = 0;
-      noticias.forEach(([t, f, s], i) => {
+      noticias.forEach(([t, f, s, , , rotuloFonte], i) => {
         const visivel = (!titulo || normalizar(t).includes(titulo))
-          && (!fonte || fonte === f) && (!secao || secao === s);
+          && (!fonte || fonte === f || fonte === rotuloFonte) && (!secao || secao === s);
         linhas[i].hidden = !visivel;
         if (visivel) total++;
       });
@@ -116,6 +116,46 @@ function clipping(container) {
   atualizar(busca);
 }
 
+function encaixarCards(grade) {
+  const cards = [...grade.querySelectorAll(".chamada")];
+  const [manchete, ...chamadas] = cards;
+  const invertida = grade.classList.contains("invertida");
+
+  function organizar() {
+    const estilos = getComputedStyle(grade);
+    const colunas = Number(estilos.getPropertyValue("--colunas-cards"));
+    grade.toggleAttribute("data-encaixe", colunas > 1);
+    if (colunas <= 1) return;
+
+    const intervalo = parseFloat(estilos.columnGap);
+    const [alturaManchete, ...alturas] = cards.map((card) => card.getBoundingClientRect().height);
+    const colunaManchete = invertida ? colunas - 2 : 0;
+    const topos = Array(colunas).fill(0);
+    topos.fill(alturaManchete + intervalo, colunaManchete, colunaManchete + 2);
+    manchete.style.setProperty("--coluna-card", colunaManchete);
+
+    chamadas.forEach((card, indice) => {
+      const topo = Math.min(...topos);
+      const coluna = topos.indexOf(topo);
+      card.style.setProperty("--coluna-card", coluna);
+      card.style.setProperty("--topo-card", `${topo}px`);
+      topos[coluna] += alturas[indice] + intervalo;
+    });
+    grade.style.setProperty("--altura-grade", `${Math.max(...topos) - intervalo}px`);
+  }
+
+  let quadro;
+  const observador = new ResizeObserver(() => {
+    if (quadro) return;
+    quadro = requestAnimationFrame(() => {
+      quadro = null;
+      organizar();
+    });
+  });
+  organizar();
+  for (const card of cards) observador.observe(card);
+}
+
 const seletor = document.querySelector("[data-data]");
 if (seletor) rotaData(seletor);
 const lista = document.querySelector("[data-clipping]");
@@ -125,4 +165,8 @@ for (const imagem of document.querySelectorAll(".foto-chamada img")) {
   const ocultar = () => { imagem.closest("figure").hidden = true; };
   if (imagem.complete && imagem.naturalWidth === 0) ocultar();
   else imagem.addEventListener("error", ocultar, { once: true });
+}
+
+if ("ResizeObserver" in window) {
+  document.querySelectorAll(".grade-secao:not(.compacta, .unica)").forEach(encaixarCards);
 }

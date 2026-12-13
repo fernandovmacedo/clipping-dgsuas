@@ -5,51 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Clipping de 02/12/2026 — Clipping de notícias Rede SUAS</title>
+  <script src="../static/tema.js"></script>
+  <link rel="stylesheet" href="../static/govbr/core-lite.min.css">
   <link rel="stylesheet" href="../static/site.css">
   <script type="module" src="../static/site.js"></script>
 </head>
 <body data-raiz="../" data-dia="2026-12-02">
-  <a class="pular" href="#conteudo">Ir ao conteúdo</a>
-  <header class="cabecalho">
-    <div class="faixa largura">
-      <a class="marca" href="../index.html">Clipping de notícias Rede SUAS</a>
-      <div class="ferramentas">
-        <form class="busca-cabecalho" action="../2026-12-02/clipping.html">
-          <label class="sr" for="busca-edicao">Buscar na edição</label>
-          <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
-          <button type="submit">Buscar</button>
-        </form>
-        <form data-data data-destino="index.html" hidden>
-          <label class="sr" for="data-edicao">Data da edição</label>
-          <input type="date" id="data-edicao" name="dia" value="2026-12-02" required>
-          <button type="submit">Abrir edição</button>
-          <span class="sr" role="status"></span>
+  <a class="br-button primary pular" href="#conteudo">Ir ao conteúdo</a>
+  <header class="br-header small cabecalho">
+    <div class="largura">
+      <div class="header-bottom faixa">
+        <div class="header-menu">
+          <img class="header-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+          <span class="br-divider vertical" aria-hidden="true"></span>
+          <a class="header-title marca" href="../index.html">Clipping de notícias Rede SUAS</a>
+        </div>
+        <button class="br-button circle small tema-botao" type="button" data-tema-botao
+                aria-label="Modo noturno" aria-pressed="false" hidden><span aria-hidden="true">☾</span></button>
+        <form class="busca-cabecalho" role="search" action="../2026-12-02/clipping.html">
+          <div class="br-input input-highlight small">
+            <label class="sr" for="busca-edicao">Buscar na edição</label>
+            <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
+          </div>
+          <button class="br-button primary small" type="submit">Buscar</button>
         </form>
       </div>
+      <nav class="menu" aria-label="Seções">
+        <a href="../2026-12-02/index.html#snas">SNAS</a>
+<a href="../2026-12-02/index.html#suas">SUAS</a>
+<a href="../2026-12-02/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-02/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo</a>
+
+      </nav>
     </div>
-    <nav class="menu largura" aria-label="Seções">
-      <a href="../2026-12-02/index.html#snas">SNAS</a>
-      <a href="../2026-12-02/index.html#suas">SUAS</a>
-      <a href="../2026-12-02/index.html#estendido">Cadastro Único e benefícios</a>
-      <a href="../2026-12-02/index.html#mds">MDS</a>
-      <a href="../arquivo/index.html">Arquivo</a>
-    </nav>
   </header>
-  <main class="largura" id="conteudo">
+  <main class="largura" id="conteudo" tabindex="-1">
     <div class="edicao">
       <div>
-        <time datetime="2026-12-02">02/12/2026</time>
-<span class="etiqueta">Histórica</span>      </div>
-      <nav aria-label="Edições vizinhas">
-<a rel="prev" href="../2026-12-01/index.html">← Anterior <span class="sr">01/12/2026</span></a><a rel="next" href="../2026-12-03/index.html">Seguinte → <span class="sr">03/12/2026</span></a>      </nav>
+<p class="data-atual">Edição de <time datetime="2026-12-02">02/12/2026</time></p><span class="br-tag small etiqueta">Histórica</span>      </div>
+      <div class="edicao-controles">
+        <form class="seletor-data" data-data data-destino="index.html" hidden>
+  <div class="br-input">
+    <label for="data-edicao">Data da edição</label>
+    <input type="date" id="data-edicao" name="dia" value="2026-12-02" required>
+  </div>
+  <button class="br-button secondary" type="submit">Abrir edição</button>
+  <p class="sr" role="status"></p>
+</form>
+
+        <nav class="edicoes-vizinhas" aria-label="Edições vizinhas">
+<a rel="prev" href="../2026-12-01/index.html"><span aria-hidden="true">←</span> Anterior <span class="sr">01/12/2026</span></a><a rel="next" href="../2026-12-03/index.html">Seguinte <span aria-hidden="true">→</span> <span class="sr">03/12/2026</span></a>        </nav>
+      </div>
     </div>
 <h1>Clipping da edição</h1>
 <div data-clipping data-index="../2026-12-02/indice.json">
-  <form class="filtros" data-filtros hidden>
-    <label>Título <input type="search" name="q"></label>
-    <label>Seção <select name="secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select></label>
-    <label>Veículo <select name="fonte"><option value="">Todos</option><option>ac24horas</option><option>Agência Goiás de Notícias</option><option>Brasil de Fato</option><option>Congresso em Foco</option><option>Correio do Povo</option><option>Diarinho</option><option>Diário do Comércio</option><option>Diário do Pará</option><option>Diário do Vale</option><option>Folha de Pernambuco</option><option>g1</option><option>Gazeta de S.Paulo</option><option>Gazeta do Sul</option><option>Jornal de Brasília</option><option>Jornal Opinião</option><option>Jornal Opção</option><option>Massa!</option><option>Midiamax</option><option>Notícias da Prefeitura de Anápolis</option><option>Notícias da Prefeitura de Aparecida de Goiânia</option><option>Notícias da Prefeitura de Arapiraca</option><option>Notícias da Prefeitura de Avaré</option><option>Notícias da Prefeitura de Baixa Grande do Ribeiro</option><option>Notícias da Prefeitura de Barreiras</option><option>Notícias da Prefeitura de Boa Vista</option><option>Notícias da Prefeitura de Boituva</option><option>Notícias da Prefeitura de Caicó</option><option>Notícias da Prefeitura de Camaragibe</option><option>Notícias da Prefeitura de Campina Grande</option><option>Notícias da Prefeitura de Campos dos Goytacazes</option><option>Notícias da Prefeitura de Castanhal</option><option>Notícias da Prefeitura de Caturaí</option><option>Notícias da Prefeitura de Correntina</option><option>Notícias da Prefeitura de Diadema</option><option>Notícias da Prefeitura de Dois Córregos</option><option>Notícias da Prefeitura de Entre Rios do Sul</option><option>Notícias da Prefeitura de Foz do Iguaçu</option><option>Notícias da Prefeitura de Giruá</option><option>Notícias da Prefeitura de Goiatuba</option><option>Notícias da Prefeitura de Guaíra</option><option>Notícias da Prefeitura de Indaiatuba</option><option>Notícias da Prefeitura de Independência</option><option>Notícias da Prefeitura de Ipiranga do Sul</option><option>Notícias da Prefeitura de Jales</option><option>Notícias da Prefeitura de Juazeiro</option><option>Notícias da Prefeitura de Maricá</option><option>Notícias da Prefeitura de Morungaba</option><option>Notícias da Prefeitura de Mossoró</option><option>Notícias da Prefeitura de Não-Me-Toque</option><option>Notícias da Prefeitura de Paramoti</option><option>Notícias da Prefeitura de Patrocínio</option><option>Notícias da Prefeitura de Paudalho</option><option>Notícias da Prefeitura de Paulista</option><option>Notícias da Prefeitura de Penedo</option><option>Notícias da Prefeitura de Pereira Barreto</option><option>Notícias da Prefeitura de Porto Alegre</option><option>Notícias da Prefeitura de Rio das Ostras</option><option>Notícias da Prefeitura de Salto do Jacuí</option><option>Notícias da Prefeitura de Santana</option><option>Notícias da Prefeitura de Santo André</option><option>Notícias da Prefeitura de Serra do Ramalho</option><option>Notícias da Prefeitura de Suzano</option><option>Notícias da Prefeitura de São Bento do Una</option><option>Notícias da Prefeitura de São José</option><option>Notícias da Prefeitura de São José do Herval</option><option>Notícias da Prefeitura de São José do Seridó</option><option>Notícias da Prefeitura de São José dos Pinhais</option><option>Notícias da Prefeitura de Vitória</option><option>Notícias da Prefeitura de Vitória da Conquista</option><option>Notícias da Prefeitura de Várzea</option><option>Notícias da Prefeitura de Várzea Grande</option><option>Notícias SC</option><option>Notícias – Governo do Piauí</option><option>Notícias – SECOM Bahia</option><option>O Correio do Povo</option><option>O Dia</option><option>O Estado de S. Paulo (Estadão)</option><option>O Rio Branco</option><option>O São Gonçalo</option><option>Opinião CE</option><option>Roraima em Tempo</option><option>Super Notícia</option><option>Só Notícias</option><option>TNH1</option><option>Tribuna de Minas</option><option>Valor Econômico</option></select></label>
-    <button type="reset">Limpar</button>
+  <form class="filtros" aria-label="Filtros do clipping" data-filtros hidden>
+    <div class="br-input">
+      <label for="filtro-titulo">Título</label>
+      <input type="search" name="q" id="filtro-titulo">
+    </div>
+    <div class="br-input">
+      <label for="filtro-secao">Seção</label>
+      <select name="secao" id="filtro-secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select>
+    </div>
+    <div class="br-input">
+      <label for="filtro-fonte">Veículo</label>
+      <select name="fonte" id="filtro-fonte"><option value="">Todos</option><option value="ac24horas">ac24horas · AC</option><option value="Agência Goiás de Notícias">Agência Goiás de Notícias · GO</option><option value="Brasil de Fato">Brasil de Fato</option><option value="Congresso em Foco">Congresso em Foco · DF</option><option value="Correio do Povo">Correio do Povo · RS</option><option value="Diarinho">Diarinho · SC</option><option value="Diário do Comércio">Diário do Comércio · MG</option><option value="Diário do Pará">Diário do Pará · PA</option><option value="Diário do Vale">Diário do Vale · RJ</option><option value="Folha de Pernambuco">Folha de Pernambuco · PE</option><option value="g1">g1</option><option value="Gazeta de S.Paulo">Gazeta de S.Paulo · SP</option><option value="Gazeta do Sul">Gazeta do Sul · RS</option><option value="Jornal de Brasília">Jornal de Brasília · DF</option><option value="Jornal Opinião">Jornal Opinião · AC</option><option value="Jornal Opção">Jornal Opção · GO</option><option value="Massa!">Massa! · BA</option><option value="Midiamax">Midiamax · MS</option><option value="Notícias da Prefeitura de Anápolis">Notícias da Prefeitura de Anápolis · GO</option><option value="Notícias da Prefeitura de Aparecida de Goiânia">Notícias da Prefeitura de Aparecida de Goiânia · GO</option><option value="Notícias da Prefeitura de Arapiraca">Notícias da Prefeitura de Arapiraca · AL</option><option value="Notícias da Prefeitura de Avaré">Notícias da Prefeitura de Avaré · SP</option><option value="Notícias da Prefeitura de Baixa Grande do Ribeiro">Notícias da Prefeitura de Baixa Grande do Ribeiro · PI</option><option value="Notícias da Prefeitura de Barreiras">Notícias da Prefeitura de Barreiras · BA</option><option value="Notícias da Prefeitura de Boa Vista">Notícias da Prefeitura de Boa Vista · RR</option><option value="Notícias da Prefeitura de Boituva">Notícias da Prefeitura de Boituva · SP</option><option value="Notícias da Prefeitura de Caicó">Notícias da Prefeitura de Caicó · RN</option><option value="Notícias da Prefeitura de Camaragibe">Notícias da Prefeitura de Camaragibe · PE</option><option value="Notícias da Prefeitura de Campina Grande">Notícias da Prefeitura de Campina Grande · PB</option><option value="Notícias da Prefeitura de Campos dos Goytacazes">Notícias da Prefeitura de Campos dos Goytacazes · RJ</option><option value="Notícias da Prefeitura de Castanhal">Notícias da Prefeitura de Castanhal · PA</option><option value="Notícias da Prefeitura de Caturaí">Notícias da Prefeitura de Caturaí · GO</option><option value="Notícias da Prefeitura de Correntina">Notícias da Prefeitura de Correntina · BA</option><option value="Notícias da Prefeitura de Diadema">Notícias da Prefeitura de Diadema · SP</option><option value="Notícias da Prefeitura de Dois Córregos">Notícias da Prefeitura de Dois Córregos · SP</option><option value="Notícias da Prefeitura de Entre Rios do Sul">Notícias da Prefeitura de Entre Rios do Sul · RS</option><option value="Notícias da Prefeitura de Foz do Iguaçu">Notícias da Prefeitura de Foz do Iguaçu · PR</option><option value="Notícias da Prefeitura de Giruá">Notícias da Prefeitura de Giruá · RS</option><option value="Notícias da Prefeitura de Goiatuba">Notícias da Prefeitura de Goiatuba · GO</option><option value="Notícias da Prefeitura de Guaíra">Notícias da Prefeitura de Guaíra · PR</option><option value="Notícias da Prefeitura de Indaiatuba">Notícias da Prefeitura de Indaiatuba · SP</option><option value="Notícias da Prefeitura de Independência">Notícias da Prefeitura de Independência · RS</option><option value="Notícias da Prefeitura de Ipiranga do Sul">Notícias da Prefeitura de Ipiranga do Sul · RS</option><option value="Notícias da Prefeitura de Jales">Notícias da Prefeitura de Jales · SP</option><option value="Notícias da Prefeitura de Juazeiro">Notícias da Prefeitura de Juazeiro · BA</option><option value="Notícias da Prefeitura de Maricá">Notícias da Prefeitura de Maricá · RJ</option><option value="Notícias da Prefeitura de Morungaba">Notícias da Prefeitura de Morungaba · SP</option><option value="Notícias da Prefeitura de Mossoró">Notícias da Prefeitura de Mossoró · RN</option><option value="Notícias da Prefeitura de Não-Me-Toque">Notícias da Prefeitura de Não-Me-Toque · RS</option><option value="Notícias da Prefeitura de Paramoti">Notícias da Prefeitura de Paramoti · CE</option><option value="Notícias da Prefeitura de Patrocínio">Notícias da Prefeitura de Patrocínio · MG</option><option value="Notícias da Prefeitura de Paudalho">Notícias da Prefeitura de Paudalho · PE</option><option value="Notícias da Prefeitura de Paulista">Notícias da Prefeitura de Paulista · PE</option><option value="Notícias da Prefeitura de Penedo">Notícias da Prefeitura de Penedo · AL</option><option value="Notícias da Prefeitura de Pereira Barreto">Notícias da Prefeitura de Pereira Barreto · SP</option><option value="Notícias da Prefeitura de Porto Alegre">Notícias da Prefeitura de Porto Alegre · RS</option><option value="Notícias da Prefeitura de Rio das Ostras">Notícias da Prefeitura de Rio das Ostras · RJ</option><option value="Notícias da Prefeitura de Salto do Jacuí">Notícias da Prefeitura de Salto do Jacuí · RS</option><option value="Notícias da Prefeitura de Santana">Notícias da Prefeitura de Santana · AP</option><option value="Notícias da Prefeitura de Santo André">Notícias da Prefeitura de Santo André · PB</option><option value="Notícias da Prefeitura de Serra do Ramalho">Notícias da Prefeitura de Serra do Ramalho · BA</option><option value="Notícias da Prefeitura de Suzano">Notícias da Prefeitura de Suzano · SP</option><option value="Notícias da Prefeitura de São Bento do Una">Notícias da Prefeitura de São Bento do Una · PE</option><option value="Notícias da Prefeitura de São José do Herval">Notícias da Prefeitura de São José do Herval · RS</option><option value="Notícias da Prefeitura de São José do Seridó">Notícias da Prefeitura de São José do Seridó · RN</option><option value="Notícias da Prefeitura de São José dos Pinhais">Notícias da Prefeitura de São José dos Pinhais · PR</option><option value="Notícias da Prefeitura de São José">Notícias da Prefeitura de São José · SC</option><option value="Notícias da Prefeitura de Vitória da Conquista">Notícias da Prefeitura de Vitória da Conquista · BA</option><option value="Notícias da Prefeitura de Vitória">Notícias da Prefeitura de Vitória · ES</option><option value="Notícias da Prefeitura de Várzea Grande">Notícias da Prefeitura de Várzea Grande · MT</option><option value="Notícias da Prefeitura de Várzea">Notícias da Prefeitura de Várzea · RN</option><option value="Notícias SC">Notícias SC · SC</option><option value="Notícias – Governo do Piauí">Notícias – Governo do Piauí · PI</option><option value="Notícias – SECOM Bahia">Notícias – SECOM Bahia · BA</option><option value="O Correio do Povo">O Correio do Povo · SC</option><option value="O Dia">O Dia · PI</option><option value="O Estado de S. Paulo (Estadão)">O Estado de S. Paulo (Estadão)</option><option value="O Rio Branco">O Rio Branco · AC</option><option value="O São Gonçalo">O São Gonçalo · RJ</option><option value="Opinião CE">Opinião CE · CE</option><option value="Roraima em Tempo">Roraima em Tempo · RR</option><option value="Super Notícia">Super Notícia · MG</option><option value="Só Notícias">Só Notícias · MT</option><option value="TNH1">TNH1 · AL</option><option value="Tribuna de Minas">Tribuna de Minas · MG</option><option value="Valor Econômico">Valor Econômico</option></select>
+    </div>
+    <button class="br-button secondary" type="reset">Limpar</button>
   </form>
   <p role="status" data-status></p>
   <section class="secao" id="snas" data-secao>
@@ -59,323 +83,323 @@
   <section class="secao" id="suas" data-secao>
     <h2>SUAS</h2>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Vale</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://diariodovale.com.br/cidade/angra-inicia-entrega-do-cartao-natal-amigo/">Angra inicia entrega do Cartão Natal Amigo</a></h3>
-<p class="primeiro-paragrafo">Angra dos Reis – A Prefeitura iniciou, na tarde desta terça-feira (1º), a entrega do Cartão Natal Amigo. A cerimônia ocorreu na Vila do Noel e foi promovida pela Secretaria de Desenvolvimento Social e Promoção da Cidadania.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Super Notícia</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.otempo.com.br/politica/2026/12/2/apos-emendas-da-oposicao-votacao-de-pl-que-prorroga-icms-extra-de-superfluos-e-adiada">Após emendas da oposição, votação de PL que prorroga ICMS extra de supérfluos é adiada</a></h3>
-<p class="primeiro-paragrafo">Após a apresentação de emendas pela oposição, o projeto de lei (PL) 6.209/26, que prorroga até o fim de 2030 a cobrança adicional de 2% no ICMS sobre produtos considerados supérfluos, teve votação adiada nesta quarta-feira (02/12) e devolvido à Comissão de Fiscalização Financeira e Orçamentário (FFO) antes e voltar ao plenário.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Vale</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://diariodovale.com.br/cidade/barra-do-pirai-reduz-riscos-mas-mantem-vigilancia-apos-chuvas/">Barra do Piraí reduz riscos, mas mantém vigilância após chuvas</a></h3>
-<p class="primeiro-paragrafo">Barra do Piraí – O município amanheceu nesta quarta-feira (2) com redução dos riscos hidrológicos e de deslizamentos após as fortes chuvas registradas entre a noite de segunda-feira (30) e a madrugada de terça-feira (1º). As vazões dos rios e cursos d’água monitorados também diminuíram, mas a Defesa Civil e as secretarias municipais seguem mobilizadas para acompanhar as áreas afetadas e atender a…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Roraima em Tempo</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://roraimaemtempo.com.br/cidades/boa-vista-recebe-6o-popruajud-com-servicos-gratuitos-de-14-instituicoes/">Boa Vista recebe 6º PopRuaJud com serviços gratuitos de 14 instituições</a></h3>
-<p class="primeiro-paragrafo">O acesso a serviços públicos e à orientação sobre direitos estará no centro do 6º Mutirão PopRuaJud, iniciativa voltada à população em situação de vulnerabilidade social. A programação acontece nesta quinta-feira (3), das 8h às 16h, no pátio da Igreja Nossa Senhora da Consolata, em Boa Vista.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Gazeta do Sul</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.gaz.com.br/candelaria-conquista-4o-lugar-no-desempenho-geral-do-programa-familia-gaucha/">Candelária conquista 4º lugar no desempenho geral do Programa Família Gaúcha</a></h3>
-<p class="primeiro-paragrafo">A solenidade ocorreu no Teatro do CIEE/RS, em Porto Alegre, e reuniu gestores municipais e representantes do Governo do Estado. O encontro teve como objetivo reconhecer o trabalho desenvolvido pelas cidades parceiras na implementação do programa.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Super Notícia</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.otempo.com.br/cidades/2026/12/2/casas-atingidas-por-caminhao-na-vila-da-luz-em-bh-serao-interditadas">Casas atingidas por caminhão na Vila da Luz, em BH, serão interditadas</a></h3>
-<p class="primeiro-paragrafo">As três casas atingidas por um caminhão carregado de tijolos na Vila da Luz, à margem da BR-381, na altura do bairro Goiânia, região Nordeste de Belo Horizonte, serão interditadas pela Defesa Civil municipal. A informação foi confirmada pelo órgão durante as diligências no local, nesta quarta-feira (2/12). Ninguém ficou ferido no acidente.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/camara-de-sp-aprova-em-primeiro-turno-orcamento-de-r-1465-bilhoes-para-2027.ghtml">Câmara de SP aprova em primeiro turno orçamento de R$ 146,5 bilhões para 2027</a></h3>
-<p class="primeiro-paragrafo">Câmara Municipal de SP — Foto: Reprodução</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Só Notícias</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.sonoticias.com.br/geral/definido-recesso-de-prefeitura-no-nortao-a-partir-do-dia-21-servicos-de-saude-com-escalas-especiais/">Definido recesso de prefeitura no Nortão a partir do dia 21; serviços de saúde com escalas especiais </a></h3>
-<p class="primeiro-paragrafo">A prefeitura de Ipiranga do Norte (113 km de Sinop) terá recesso administrativo de fim de ano entre os dias 21 de dezembro e 3 de janeiro de 2027. O funcionamento das secretarias e dos órgãos municipais seguirá escalas específicas, definidas por decreto, assinado pelo prefeito Juliano Berticelli (PL).</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diarinho</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://diarinho.net/coluna/632287/Fundacao-de-Esportes-sob-novo-comando">Fundação de Esportes sob novo comando</a></h3>
-<p class="primeiro-paragrafo">JotaCê</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/gdf-oferece-assistencia-social-a-pessoas-em-situacao-de-rua-em-quatro-pontos-do-plano-piloto/">GDF oferece assistência social a pessoas em situação de rua em quatro pontos do Plano Piloto</a></h3>
-<p class="primeiro-paragrafo">O Governo do Distrito Federal (GDF) realizará, nesta quinta-feira (3), uma ação de acolhimento e assistência social a pessoas em situação de rua instaladas em quatro pontos do Plano Piloto. Os trabalhos começam às 9h e serão coordenados pela Casa Civil, com a participação de órgãos do governo e forças de segurança.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias SC</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://noticias.sc.gov.br/governo-do-estado-e-municipios-se-reunem-para-debater-politicas-de-assistencia-social-em-florianopolis/">Governo do Estado e municípios se reúnem para debater Políticas de Assistência Social em Florianópolis</a></h3>
-<p class="primeiro-paragrafo">Os representantes do Governo do Estado e dos municípios se reuniram nesta quarta-feira, 2 de dezembro, para mais uma reunião plenária ordinária da Comissão Intergestores Bipartite (CIB) para tratar das Políticas de Assistência Social em Santa Catarina. O encontro foi realizado em Florianópolis, no Clube 12 de Agosto.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/iapen-e-policia-penal-disponibilizam-atendimento-de-assistencia-social-de-saude-e-direitos-humanos-a-monitorados-e-a-egressos-em-situacao-de-rua/">Iapen e Polícia Penal disponibilizam atendimento de assistência social, de saúde e direitos humanos a monitorados e a egressos em situação de rua</a></h3>
-<p class="primeiro-paragrafo">O governo do Acre, por meio do Escritório Social e da Divisão de Monitoramento Eletrônico (DME) do Instituto de Administração Penitenciária (Iapen) e da Polícia Penal, participou, nesta terça-feira, 1º, da ação “Identidade para a Dignidade”, promovida pela prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos (SEASDH), e também em parceria com órgãos…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diarinho</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://diarinho.net/materia/677479/Itajai-anuncia-rede-com-600-cameras-e-abordagem-social-terceirizada">Itajaí anuncia rede com 600 câmeras e abordagem social terceirizada</a></h3>
-<p class="primeiro-paragrafo">Itajaí anuncia rede com 600 câmeras e abordagem social terceirizada</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opção</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.jornalopcao.com.br/bastidores/mabel-avalia-reforma-no-secretariado-e-erizania-freitas-pode-deixar-assistencia-social-de-goiania-901763/">Mabel avalia reforma no secretariado, e Erizânia Freitas pode deixar Assistência Social de Goiânia</a></h3>
-<p class="primeiro-paragrafo">Mabel avalia reforma no secretariado, e Erizânia Freitas pode deixar Assistência Social de Goiânia</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Gazeta do Sul</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.gaz.com.br/municipios-da-regiao-sao-destaque-em-programa-estadual-de-combate-a-pobreza/">Municípios da região são destaque em programa estadual de combate à pobreza</a></h3>
-<p class="primeiro-paragrafo">Santa Cruz do Sul e outros municípios do Vale do Rio Pardo foram reconhecidos pelos resultados alcançados no primeiro ano do Programa Família Gaúcha, iniciativa do governo estadual voltada ao atendimento de famílias em situação de vulnerabilidade social. O reconhecimento ocorreu nessa terça-feira, 1º, durante cerimônia em Porto Alegre, que reuniu representantes dos 92 municípios participantes.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/prefeitura-de-rio-branco-amplia-estrutura-de-atendimento-a-pessoa-idosa-no-bairro-calafate/">Prefeitura de Rio Branco amplia estrutura de atendimento à pessoa idosa no bairro Calafate</a></h3>
-<p class="primeiro-paragrafo">O prefeito de Rio Branco, Alysson Bestene, realizou, nesta terça-feira (1º), uma visita técnica ao Centro de Convivência para Pessoa Idosa Cosme Morais, localizado no bairro Calafate. A agenda contou com a participação da primeira-dama do município, Roberta Lins, vereadores, secretários municipais e lideranças comunitárias.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://jornalopiniao.net/prefeitura-de-rio-branco-certifica-86-participantes-de-cursos-profissionalizantes-em-parceria-com-o-senai/">Prefeitura de Rio Branco certifica 86 participantes de cursos profissionalizantes em parceria com o SENAI</a></h3>
-<p class="primeiro-paragrafo">A Prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, certificou, nesta segunda-feira (30), 86 participantes de quatro cursos profissionalizantes realizados em parceria com o Serviço Nacional de Aprendizagem Industrial (SENAI). A iniciativa busca ampliar as oportunidades de qualificação, incentivar o empreendedorismo e promover a autonomia…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>ac24horas</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://ac24horas.com/2026/12/02/programa-crianca-feliz-amplia-atendimento-e-chegara-aos-oito-cras-de-rio-branco/">Programa Criança Feliz amplia atendimento e chegará aos oito CRAS de Rio Branco</a></h3>
-<p class="primeiro-paragrafo">O programa Criança Feliz, desenvolvido pela assistência social, acompanha famílias e promove o desenvolvimento integral de crianças na primeira infância. Atualmente, a iniciativa atende cerca de 800 crianças e gestantes em cinco unidades de CRAS de Rio Branco. Com a mudança de programa para serviço, o atendimento será ampliado para os oito CRAS do município, contemplando crianças de zero a seis…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Comércio</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://diariodocomercio.com.br/legislacao/projeto-prorroga-adicional-icms-minas/">Projeto que prorroga adicional de ICMS em Minas recebe emendas e volta a comissão na ALMG</a></h3>
-<p class="primeiro-paragrafo">O Projeto de Lei nº 6.209/2026, que prorroga até 31 de dezembro de 2030 o adicional de dois pontos percentuais de ICMS sobre produtos considerados supérfluos, destinado ao Fundo de Erradicação da Miséria (FEM) e ao pagamento integral do Piso Mineiro de Assistência Social, não avançou como previsto na Assembleia Legislativa de Minas Gerais (ALMG). Na pauta do Plenário para votação em primeiro…</p>    </article>
+<p class="primeiro-paragrafo">A Câmara Municipal de São Paulo aprovou nesta quarta-feira (2), em primeiro turno, o projeto de lei que prevê um orçamento de R$ 146,5 bilhões para a capital paulista em 2027.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Brasil de Fato</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.brasildefato.com.br/2026/12/02/redes-que-cuidam-pesquisadoras-debatem-falhas-na-protecao-as-mulheres-no-distrito-federal/">Redes que cuidam: pesquisadoras debatem falhas na proteção às mulheres no Distrito Federal</a></h3>
 <p class="primeiro-paragrafo">A dificuldade de articulação entre os serviços públicos e o desconhecimento sobre o funcionamento da rede de proteção ainda são obstáculos para mulheres em situação de violência no Distrito Federal. O tema esteve no centro das discussões de um encontro do Colaboratório com Elas, que reuniu pesquisadoras e profissionais das áreas de saúde e assistência social para debater os desafios do…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Agência Goiás de Notícias</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://agencia.go.gov.br/seds-capacita-servidores-de-quatro-municipios-sobre-protecao-social-basica/">Seds capacita servidores de quatro municípios sobre Proteção Social Básica</a></h3>
-<p class="primeiro-paragrafo">A Secretaria de Estado de Desenvolvimento Social (Seds) realiza, nesta terça (1º/12) e quarta-feira (02/12), o apoio técnico regionalizado com os municípios de:</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>O Rio Branco</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://oriobranco.net/tjac-integra-mutirao-de-servicos-voltado-a-populacao-em-situacao-de-rua-na-capital-acreana/">TJAC integra mutirão de serviços voltado à população em situação de rua na capital acreana</a></h3>
-<p class="primeiro-paragrafo">O Tribunal de Justiça do Acre (TJAC) integrou a ação social “Identidade para Dignidade – Pop Rua” voltada à população em situação de rua. O mutirão ocorreu na manhã desta terça-feira, 1º, na Rua Benjamin Constant, em frente ao antigo Fórum Barão do Rio Branco, no centro da capital acreana.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/02/forca-tarefa-resgata-trabalhadores-em-condicoes-analogas-a-escravidao-em-martinopolis.ghtml">Trabalho escravo em Martinópolis: 28 vigilantes são resgatados</a></h3>
-<p class="primeiro-paragrafo">Força-tarefa resgata 28 trabalhadores em condições análogas à escravidão em Martinópolis — Foto: Divulgação</p>    </article>
+<p class="primeiro-paragrafo">Uma força-tarefa formada pelo Ministério Público do Trabalho (MPT) e pelo Ministério do Trabalho e Emprego (MTE), com apoio da Polícia Federal (PF), resgatou 28 trabalhadores submetidos a condições análogas à escravidão em Martinópolis (SP), nesta segunda-feira (30).</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/02/chuvas-no-sul-de-minas-veja-onde-e-o-que-doar-para-ajudar-familias.ghtml">Veja como ajudar famílias atingidas pelas chuvas no Sul de Minas</a></h3>
 <p class="primeiro-paragrafo">Após os temporais que provocaram alagamentos, deslizamentos e danos em imóveis no Sul de Minas, prefeituras e paróquias organizam campanhas para ajudar as famílias atingidas. As doações incluem alimentos, água potável, produtos de limpeza, itens de higiene, roupas, móveis e eletrodomésticos.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Gazeta do Sul</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Diário do Vale · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://diariodovale.com.br/cidade/angra-inicia-entrega-do-cartao-natal-amigo/">Angra inicia entrega do Cartão Natal Amigo</a></h3>
+<p class="primeiro-paragrafo">Angra dos Reis – A Prefeitura iniciou, na tarde desta terça-feira (1º), a entrega do Cartão Natal Amigo. A cerimônia ocorreu na Vila do Noel e foi promovida pela Secretaria de Desenvolvimento Social e Promoção da Cidadania.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Super Notícia · MG</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.otempo.com.br/politica/2026/12/2/apos-emendas-da-oposicao-votacao-de-pl-que-prorroga-icms-extra-de-superfluos-e-adiada">Após emendas da oposição, votação de PL que prorroga ICMS extra de supérfluos é adiada</a></h3>
+<p class="primeiro-paragrafo">Após a apresentação de emendas pela oposição, o projeto de lei (PL) 6.209/26, que prorroga até o fim de 2030 a cobrança adicional de 2% no ICMS sobre produtos considerados supérfluos, teve votação adiada nesta quarta-feira (02/12) e devolvido à Comissão de Fiscalização Financeira e Orçamentário (FFO) antes e voltar ao plenário.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Vale · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://diariodovale.com.br/cidade/barra-do-pirai-reduz-riscos-mas-mantem-vigilancia-apos-chuvas/">Barra do Piraí reduz riscos, mas mantém vigilância após chuvas</a></h3>
+<p class="primeiro-paragrafo">Barra do Piraí – O município amanheceu nesta quarta-feira (2) com redução dos riscos hidrológicos e de deslizamentos após as fortes chuvas registradas entre a noite de segunda-feira (30) e a madrugada de terça-feira (1º). As vazões dos rios e cursos d’água monitorados também diminuíram, mas a Defesa Civil e as secretarias municipais seguem mobilizadas para acompanhar as áreas afetadas e atender a…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Roraima em Tempo · RR</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://roraimaemtempo.com.br/cidades/boa-vista-recebe-6o-popruajud-com-servicos-gratuitos-de-14-instituicoes/">Boa Vista recebe 6º PopRuaJud com serviços gratuitos de 14 instituições</a></h3>
+<p class="primeiro-paragrafo">O acesso a serviços públicos e à orientação sobre direitos estará no centro do 6º Mutirão PopRuaJud, iniciativa voltada à população em situação de vulnerabilidade social. A programação acontece nesta quinta-feira (3), das 8h às 16h, no pátio da Igreja Nossa Senhora da Consolata, em Boa Vista.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Gazeta do Sul · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.gaz.com.br/candelaria-conquista-4o-lugar-no-desempenho-geral-do-programa-familia-gaucha/">Candelária conquista 4º lugar no desempenho geral do Programa Família Gaúcha</a></h3>
+<p class="primeiro-paragrafo">A solenidade ocorreu no Teatro do CIEE/RS, em Porto Alegre, e reuniu gestores municipais e representantes do Governo do Estado. O encontro teve como objetivo reconhecer o trabalho desenvolvido pelas cidades parceiras na implementação do programa.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Super Notícia · MG</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.otempo.com.br/cidades/2026/12/2/casas-atingidas-por-caminhao-na-vila-da-luz-em-bh-serao-interditadas">Casas atingidas por caminhão na Vila da Luz, em BH, serão interditadas</a></h3>
+<p class="primeiro-paragrafo">As três casas atingidas por um caminhão carregado de tijolos na Vila da Luz, à margem da BR-381, na altura do bairro Goiânia, região Nordeste de Belo Horizonte, serão interditadas pela Defesa Civil municipal. A informação foi confirmada pelo órgão durante as diligências no local, nesta quarta-feira (2/12). Ninguém ficou ferido no acidente.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Só Notícias · MT</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.sonoticias.com.br/geral/definido-recesso-de-prefeitura-no-nortao-a-partir-do-dia-21-servicos-de-saude-com-escalas-especiais/">Definido recesso de prefeitura no Nortão a partir do dia 21; serviços de saúde com escalas especiais </a></h3>
+<p class="primeiro-paragrafo">A prefeitura de Ipiranga do Norte (113 km de Sinop) terá recesso administrativo de fim de ano entre os dias 21 de dezembro e 3 de janeiro de 2027. O funcionamento das secretarias e dos órgãos municipais seguirá escalas específicas, definidas por decreto, assinado pelo prefeito Juliano Berticelli (PL).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diarinho · SC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://diarinho.net/coluna/632287/Fundacao-de-Esportes-sob-novo-comando">Fundação de Esportes sob novo comando</a></h3>
+<p class="primeiro-paragrafo">JotaCê</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/gdf-oferece-assistencia-social-a-pessoas-em-situacao-de-rua-em-quatro-pontos-do-plano-piloto/">GDF oferece assistência social a pessoas em situação de rua em quatro pontos do Plano Piloto</a></h3>
+<p class="primeiro-paragrafo">O Governo do Distrito Federal (GDF) realizará, nesta quinta-feira (3), uma ação de acolhimento e assistência social a pessoas em situação de rua instaladas em quatro pontos do Plano Piloto. Os trabalhos começam às 9h e serão coordenados pela Casa Civil, com a participação de órgãos do governo e forças de segurança.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Notícias SC · SC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://noticias.sc.gov.br/governo-do-estado-e-municipios-se-reunem-para-debater-politicas-de-assistencia-social-em-florianopolis/">Governo do Estado e municípios se reúnem para debater Políticas de Assistência Social em Florianópolis</a></h3>
+<p class="primeiro-paragrafo">Os representantes do Governo do Estado e dos municípios se reuniram nesta quarta-feira, 2 de dezembro, para mais uma reunião plenária ordinária da Comissão Intergestores Bipartite (CIB) para tratar das Políticas de Assistência Social em Santa Catarina. O encontro foi realizado em Florianópolis, no Clube 12 de Agosto.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/iapen-e-policia-penal-disponibilizam-atendimento-de-assistencia-social-de-saude-e-direitos-humanos-a-monitorados-e-a-egressos-em-situacao-de-rua/">Iapen e Polícia Penal disponibilizam atendimento de assistência social, de saúde e direitos humanos a monitorados e a egressos em situação de rua</a></h3>
+<p class="primeiro-paragrafo">O governo do Acre, por meio do Escritório Social e da Divisão de Monitoramento Eletrônico (DME) do Instituto de Administração Penitenciária (Iapen) e da Polícia Penal, participou, nesta terça-feira, 1º, da ação “Identidade para a Dignidade”, promovida pela prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos (SEASDH), e também em parceria com órgãos…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diarinho · SC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://diarinho.net/materia/677479/Itajai-anuncia-rede-com-600-cameras-e-abordagem-social-terceirizada">Itajaí anuncia rede com 600 câmeras e abordagem social terceirizada</a></h3>
+<p class="primeiro-paragrafo">Medidas prometem reforçar a segurança pública e abordagem a moradores de rua</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opção · GO</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.jornalopcao.com.br/bastidores/mabel-avalia-reforma-no-secretariado-e-erizania-freitas-pode-deixar-assistencia-social-de-goiania-901763/">Mabel avalia reforma no secretariado, e Erizânia Freitas pode deixar Assistência Social de Goiânia</a></h3>
+<p class="primeiro-paragrafo">Os ventos do fim de ano trazem, além das chuvas, mudanças na administração de Goiânia. Nos bastidores da política municipal, circula a informação de que o prefeito Sandro Mabel (União Brasil) prepara uma reforma no secretariado, seguindo o movimento iniciado pelo governo estadual. Uma das principais mudanças teria como foco a Secretaria Municipal de Políticas para as Mulheres, Assistência Social…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Gazeta do Sul · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.gaz.com.br/municipios-da-regiao-sao-destaque-em-programa-estadual-de-combate-a-pobreza/">Municípios da região são destaque em programa estadual de combate à pobreza</a></h3>
+<p class="primeiro-paragrafo">Santa Cruz do Sul e outros municípios do Vale do Rio Pardo foram reconhecidos pelos resultados alcançados no primeiro ano do Programa Família Gaúcha, iniciativa do governo estadual voltada ao atendimento de famílias em situação de vulnerabilidade social. O reconhecimento ocorreu nessa terça-feira, 1º, durante cerimônia em Porto Alegre, que reuniu representantes dos 92 municípios participantes.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/prefeitura-de-rio-branco-amplia-estrutura-de-atendimento-a-pessoa-idosa-no-bairro-calafate/">Prefeitura de Rio Branco amplia estrutura de atendimento à pessoa idosa no bairro Calafate</a></h3>
+<p class="primeiro-paragrafo">O prefeito de Rio Branco, Alysson Bestene, realizou, nesta terça-feira (1º), uma visita técnica ao Centro de Convivência para Pessoa Idosa Cosme Morais, localizado no bairro Calafate. A agenda contou com a participação da primeira-dama do município, Roberta Lins, vereadores, secretários municipais e lideranças comunitárias.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://jornalopiniao.net/prefeitura-de-rio-branco-certifica-86-participantes-de-cursos-profissionalizantes-em-parceria-com-o-senai/">Prefeitura de Rio Branco certifica 86 participantes de cursos profissionalizantes em parceria com o SENAI</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, certificou, nesta segunda-feira (30), 86 participantes de quatro cursos profissionalizantes realizados em parceria com o Serviço Nacional de Aprendizagem Industrial (SENAI). A iniciativa busca ampliar as oportunidades de qualificação, incentivar o empreendedorismo e promover a autonomia…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>ac24horas · AC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://ac24horas.com/2026/12/02/programa-crianca-feliz-amplia-atendimento-e-chegara-aos-oito-cras-de-rio-branco/">Programa Criança Feliz amplia atendimento e chegará aos oito CRAS de Rio Branco</a></h3>
+<p class="primeiro-paragrafo">O programa Criança Feliz, desenvolvido pela assistência social, acompanha famílias e promove o desenvolvimento integral de crianças na primeira infância. Atualmente, a iniciativa atende cerca de 800 crianças e gestantes em cinco unidades de CRAS de Rio Branco. Com a mudança de programa para serviço, o atendimento será ampliado para os oito CRAS do município, contemplando crianças de zero a seis…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Comércio · MG</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://diariodocomercio.com.br/legislacao/projeto-prorroga-adicional-icms-minas/">Projeto que prorroga adicional de ICMS em Minas recebe emendas e volta a comissão na ALMG</a></h3>
+<p class="primeiro-paragrafo">O Projeto de Lei nº 6.209/2026, que prorroga até 31 de dezembro de 2030 o adicional de dois pontos percentuais de ICMS sobre produtos considerados supérfluos, destinado ao Fundo de Erradicação da Miséria (FEM) e ao pagamento integral do Piso Mineiro de Assistência Social, não avançou como previsto na Assembleia Legislativa de Minas Gerais (ALMG). Na pauta do Plenário para votação em primeiro…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agência Goiás de Notícias · GO</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://agencia.go.gov.br/seds-capacita-servidores-de-quatro-municipios-sobre-protecao-social-basica/">Seds capacita servidores de quatro municípios sobre Proteção Social Básica</a></h3>
+<p class="primeiro-paragrafo">A Secretaria de Estado de Desenvolvimento Social (Seds) realiza, nesta terça (1º/12) e quarta-feira (02/12), o apoio técnico regionalizado com os municípios de:</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Rio Branco · AC</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://oriobranco.net/tjac-integra-mutirao-de-servicos-voltado-a-populacao-em-situacao-de-rua-na-capital-acreana/">TJAC integra mutirão de serviços voltado à população em situação de rua na capital acreana</a></h3>
+<p class="primeiro-paragrafo">O Tribunal de Justiça do Acre (TJAC) integrou a ação social “Identidade para Dignidade – Pop Rua” voltada à população em situação de rua. O mutirão ocorreu na manhã desta terça-feira, 1º, na Rua Benjamin Constant, em frente ao antigo Fórum Barão do Rio Branco, no centro da capital acreana.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Gazeta do Sul · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.gaz.com.br/vera-cruz-conquista-selo-ouro-no-programa-familia-gaucha/">Vera Cruz conquista Selo Ouro no Programa Família Gaúcha</a></h3>
 <p class="primeiro-paragrafo">O Município de Vera Cruz recebeu o Selo Ouro pelo primeiro lugar no critério Acesso e Permanência na Educação do Programa Família Gaúcha. A premiação foi entregue na tarde dessa terça-feira, 1º, no Teatro CIEE/RS, em Porto Alegre, durante a cerimônia que destacou os resultados do primeiro ano da iniciativa. O evento foi promovido pelo governo do Estado, por meio da Secretaria de Desenvolvimento…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Boa Vista</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Boa Vista · RR</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://boavista.rr.gov.br/noticias/2026/12/splish-splash-integrantes-do-cabelos-de-prata-revivem-sucessos-dos-anos-60-em-baile-tematico">&#34;SPLISH SPLASH!&#34; - Integrantes do Cabelos de Prata revivem sucessos dos Anos 60 em baile temático</a></h3>
-<p class="primeiro-paragrafo">&#34;SPLISH SPLASH!&#34; - Integrantes do Cabelos de Prata revivem sucessos dos Anos 60 em baile temático</p>    </article>
+<p class="primeiro-paragrafo">Grupo do CRAS São Francisco se reuniu na Praça da Bandeira para uma manhã de dança e alegria</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Santo André</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Santo André · PB</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://santoandre.pb.gov.br/noticias/1-show-de-talentos-do-scfv-marca-encerramento-das-atividades-em-2026">1º Show de Talentos do SCFV marca encerramento das atividades em 2026</a></h3>
-<p class="primeiro-paragrafo">1º Show de Talentos do SCFV marca encerramento das atividades em 2026</p>    </article>
+<p class="primeiro-paragrafo">O 1º Show de Talentos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV) foi realizado na quarta-feira (02), com apresentações de balé, Muay Thai, dança, música, poesia e canto.O evento tam</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Giruá</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Giruá · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.girua.rs.gov.br/site/Noticias/financas/915541-pcmas-realiza-visitas-de-acompanhamento-e-fiscalizaccedilatildeo-a-entidades-socioassistenciais-de-giruaacutep">&lt;p&gt;CMAS realiza visitas de acompanhamento e fiscalização a entidades socioassistenciais de Giruá&lt;/p&gt;</a></h3>
 <p class="primeiro-paragrafo">CMAS realiza visitas de acompanhamento e fiscalização a entidades socioassistenciais de Giruá</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Independência</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Independência · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.independencia.rs.gov.br/site/noticias/assistencia-social/915829-pcras-promove-nova-ediccedilatildeo-do-brechoacute-solidaacuteriop">&lt;p&gt;CRAS PROMOVE NOVA EDIÇÃO DO BRECHÓ SOLIDÁRIO&lt;/p&gt;</a></h3>
 <p class="primeiro-paragrafo">CRAS PROMOVE NOVA EDIÇÃO DO BRECHÓ SOLIDÁRIO</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Várzea Grande</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Várzea Grande · MT</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.varzeagrande.mt.gov.br/conteudo/26244/acelera-vg-servi%C3%A7os-leva-negocia%C3%A7%C3%A3o-de-d%C3%ADvidas-e-atendimentos-gratuitos-ao-chap%C3%A9u-do-sol">Acelera VG + Serviços leva negociação de dívidas e atendimentos gratuitos ao Chapéu do Sol</a></h3>
 <p class="primeiro-paragrafo">Atendimentos serão realizados das 8h às 11h30, na EMEB Ednilson F. Kolling, no bairro Chapéu do Sol; moradores poderão negociar débitos, buscar vagas de emprego e acessar serviços de saúde</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Santana</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Santana · AP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://santana.ap.gov.br/audiencia-concentrada-fortalece-acompanhamento-de-criancas-e-adolescentes-acolhidos-em-santana/">Audiência Concentrada fortalece acompanhamento de crianças e adolescentes acolhidos em Santana</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Santana, por meio da Secretaria Municipal de Assistência Social e Cidadania (SEMASC) e do Abrigo Municipal, realizou nesta quarta-feira (2) a Audiência Concentrada, em articulação com a Vara da Infância e Juventude e o Ministério Público de Santana. A iniciativa teve como objetivo reavaliar as medidas protetivas e as condições de acolhimento institucional de crianças e…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Correntina</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Correntina · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.correntina.ba.gov.br/bazar-solidario-do-cras-beneficia-cerca-de-700-pessoas-em-correntina/">Bazar Solidário do CRAS beneficia cerca de 700 pessoas em Correntina</a></h3>
 <p class="primeiro-paragrafo">[et_pb_section fb_built=”1″ fullwidth=”on” _builder_version=”4.27.4″ _module_preset=”default” global_colors_info=”{}” theme_builder_area=”post_content”][et_pb_fullwidth_post_title date_format=”j %92d%92e M %92d%92e Y” comments=”off” featured_placement=”background” text_background=”on” text_bg_color=”rgba(15,15,15,0.46)” _builder_version=”4.27.4″ _module_preset=”default” title_text_align=”center”…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São José do Seridó</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São José do Seridó · RN</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.saojosedoserido.rn.gov.br/informa/2173/benefici-rios-do-scfv-recebem-apresenta-o-musical-">Beneficiários do SCFV recebem apresentação musical da Escolinha de Sanfona em São José do Seridó</a></h3>
 <p class="primeiro-paragrafo">O mês de dezembro começou em clima de forró, alegria e confraternização para os beneficiários do Serviço de Convivência e Fortalecimento de Vínculos (SCFV) de São José do Seridó. Nesta terça-feira, 1º de dezembro, os participantes foram contemplados com uma apresentação musical da Escolinha de Sanfona Raimundo Florentino.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Santana</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Santana · AP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://santana.ap.gov.br/creas-de-santana-recebe-visita-institucional-da-vara-da-infancia-e-juventude/">CREAS de Santana recebe visita institucional da Vara da Infância e Juventude</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Santana, por meio da Secretaria Municipal de Assistência Social e Cidadania (SEMASC), recebeu, nesta quarta-feira (2), a visita da Vara da Infância e Juventude da Comarca de Santana ao Centro de Referência Especializado de Assistência Social (CREAS). A visita foi conduzida pela juíza Larissa Antunes, titular da unidade judiciária, com o objetivo de conhecer os serviços oferecidos…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Campos dos Goytacazes</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Campos dos Goytacazes · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://campos.rj.gov.br/2026/12/02/com-a-participacao-do-ator-marcello-melo-jr-baile-de-debutantes-encanta-41-meninas/">Caravana de Natal dos Grupos Solidários vai percorrer ruas de Campos; motoristas devem redobrar a atenção</a></h3>
 <p class="primeiro-paragrafo">A terceira edição do Baile de Debutantes, que aconteceu na noite dessa terça-feira (1°), no Automóvel Clube, transformou o sonho de 41 meninas em realidade. As debutantes tiveram uma festa com decoração, DJ, jantar, doces, anel de 15 anos e, claro, muita diversão. As meninas ainda foram presenteadas com a participação do ator e cantor Marcello Melo Jr. na tradicional valsa, ponto alto da noite. O…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Campos dos Goytacazes</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Campos dos Goytacazes · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://campos.rj.gov.br/2026/12/02/baile-de-debutantes-41-meninas-realizam-o-sonho-da-festa-de-15-anos/">Caravana de Natal dos Grupos Solidários vai percorrer ruas de Campos; motoristas devem redobrar a atenção</a></h3>
 <p class="primeiro-paragrafo">Uma noite repleta de emoção, diversão e realização de sonhos. Assim foi a terceira edição do Baile de Debutantes, que aconteceu na noite dessa terça-feira (1°) no Automóvel Clube. A festa, organizada pela Prefeitura, por meio da Secretaria Municipal de Assistência Social e Cidadania (SMASC), foi para 41 meninas em situação de vulnerabilidade social. Cerca de 600 pessoas participaram do evento.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Campos dos Goytacazes</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Campos dos Goytacazes · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://campos.rj.gov.br/2026/12/02/cadunico-vagas-ainda-estao-disponiveis-para-atualizacao-cadastral/">Caravana de Natal dos Grupos Solidários vai percorrer ruas de Campos; motoristas devem redobrar a atenção</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Assistência Social e Cidadania (SMASC) ainda está com vagas de agendamento on-line para atualização do Cadastro Único. O procedimento deve ser feito na Central de Agendamento do CadÚnico na internet para o atendimento ao longo do mês de dezembro em todas as unidades dos Centros de Referência de Assistência Social (Cras) do município.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Barreiras</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Barreiras · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://barreiras.ba.gov.br/casa-de-passagem-municipal-acolher-completa-um-ano-com-historias-de-superacao-e-novos-recomecos-em-barreiras/">Casa de Passagem Municipal Acolher completa um ano com histórias de superação e novos recomeços em Barreiras</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Barreiras celebra, nesta quarta-feira (2), o primeiro ano de funcionamento da Casa de Passagem Municipal Acolher, o primeiro equipamento público do município nessa modalidade, destinado ao acolhimento temporário de pessoas e famílias em situação de rua, desabrigamento, trânsito, migração e outras condições de vulnerabilidade social.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34908/">Centro Dia e Instituto de Longa Permanência para Idosos recebe obra de ampliação e reforma</a></h3>
 <p class="primeiro-paragrafo">Entre as novidades estão a construção de oficina para confecção de fraldas e sala de atividades</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória · ES</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.vitoria.es.gov.br/noticia/centro-de-convivencia-bela-vista-homenageia-morador-com-pintura-de-mural-57886">Centro de Convivência Bela Vista homenageia morador com pintura de mural</a></h3>
 <p class="primeiro-paragrafo">A história de um bairro também é construída pelas pessoas que acompanharam seu crescimento, participaram de sua transformação e ajudaram a criar laços entre os moradores. Em Bela Vista, essa memória ganhou um registro especial: um mural em homenagem a Sebastião Modesto dos Reis, pintado no Centro de Convivência Bela Vista pelos artistas Rodolfo Tales Pinheiro Birker e Samuel Barbosa.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São José</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São José · SC</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://saojose.sc.gov.br/conselho-municipal-de-assistencia-social-de-sao-jose-empossa-novos-conselheiros-para-o-bienio-2026-2028/115276/">Conselho Municipal de Assistência Social de São José empossa novos conselheiros para o biênio 2026–2028</a></h3>
 <p class="primeiro-paragrafo">O Conselho Municipal de Assistência Social de São José (CMAS/SJ) realiza, nesta quinta-feira (3), às 9h, no auditório da Prefeitura, a solenidade de posse dos novos conselheiros que irão integrar o colegiado no biênio 2026–2028. A cerimônia marca a renovação da composição do Conselho e a continuidade dos trabalhos voltados ao fortalecimento das políticas públicas de assistência social no…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Avaré</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Avaré · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://avare.sp.gov.br/defensoria-publica-realiza-acao-itinerante-em-avare-com-atendimento-gratuito/">Defensoria Pública realiza ação itinerante em Avaré com atendimento gratuito</a></h3>
 <p class="primeiro-paragrafo">Atendimentos serão realizados entre os dias 14 e 17 de dezembro, em quatro unidades do CRAS</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Diadema</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Diadema · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://portal.diadema.sp.gov.br/diadema-inicia-calendario-de-aniversario-com-inauguracao-do-centro-de-acolhida/">Diadema inicia calendário de aniversário com inauguração do Centro de Acolhida</a></h3>
 <p class="primeiro-paragrafo">Prefeito Taka Yamauchi entregou novo espaço que amplia a rede de Assistência Social no município e oferece atendimento a pessoas em situação de rua</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São José do Herval</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São José do Herval · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.saojosedoherval.rs.gov.br/noticias/eforco-na-saude-e-assistencia-social-adminstracao-municipal-adquire-02-geradores-de-energia-eletrica/">ESFORÇO NA SAÚDE E ASSISTÊNCIA SOCIAL: Adminstração Municipal adquire 02 Geradores de Energia Elétrica.</a></h3>
 <p class="primeiro-paragrafo">A Administração Municipal de São José do Herval ampliou sua estrutura de atendimento e prevenção para enfrentar situações de falta de energia elétrica e eventos climáticos. O município passa a contar com dois geradores de energia elétrica, sendo um equipamento recebido por meio da Defesa Civil e outro adquirido com recursos próprios do município.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.pmvc.ba.gov.br/eleicao-do-conselho-municipal-de-assistencia-social-tem-nova-data-e-lista-preliminar-de-habilitados/">Eleição do Conselho Municipal de Assistência Social tem nova data e lista preliminar de habilitados</a></h3>
-<p class="primeiro-paragrafo">Postado em 2 de dezembro de 2026 as 16:49:45</p>    </article>
+<p class="primeiro-paragrafo">Nesta quarta-feira (2), o Conselho Municipal de Assistência Social (CMAS) divulgou o resultado preliminar de inscrições habilitadas para votação na eleição de representantes da sociedade civil para as funções de titular e suplente no biênio 2027/2028.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Foz do Iguaçu</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Foz do Iguaçu · PR</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.foz.pr.gov.br/em-reuniao-de-alinhamento-operacao-nossa-casa-apresenta-resultado-do-mes-de-novembro-e-planeja-proximas-acoes/">Em reunião de alinhamento, Operação Nossa Casa apresenta resultado do mês de novembro e planeja próximas ações</a></h3>
 <p class="primeiro-paragrafo">Encontro é realizado a cada quatro ações para avaliar o trabalho conjunto.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São José dos Pinhais</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São José dos Pinhais · PR</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.sjp.pr.gov.br/empresas-tem-ate-18-de-dezembro-para-participar-do-natal-social-2026-de-sao-jose-dos-pinhais/">Empresas têm até 18 de dezembro para participar do Natal Social 2026 de São José dos Pinhais</a></h3>
 <p class="primeiro-paragrafo">Iniciativa mobiliza setor empresarial para beneficiar pessoas atendidas pela rede socioassistencial (Foto: Semas SJP)</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Entre Rios do Sul</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Entre Rios do Sul · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://entreriosdosul.rs.gov.br/2026/12/02/encerramento-do-curso-de-gestantes-do-cras-marca-ano-de-acolhimento-aprendizado-e-preparacao-para-a-maternidade-em-entre-rios-do-sul/">Encerramento do Curso de Gestantes do CRAS marca ano de acolhimento, aprendizado e preparação para a maternidade em Entre Rios do Sul</a></h3>
 <p class="primeiro-paragrafo">Atividade realizada em 1º de dezembro celebrou o encerramento das ações de 2026, com entrega de enxovais às gestantes e orientações de profissionais da saúde.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória · ES</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.vitoria.es.gov.br/noticia/equipe-da-assistencia-social-participa-de-encontro-nacional-sobre-bolsa-familia-e-cadastro-unico-57887">Equipe da Assistência Social participa de encontro nacional sobre Bolsa Família e Cadastro Único</a></h3>
 <p class="primeiro-paragrafo">Fortalecer a proteção social, aprimorar a gestão dos benefícios e ampliar a integração entre os governos são alguns dos objetivos do 18º Encontro das Coordenações do Cadastro Único, da Vigilância Socioassistencial e do Programa Bolsa Família. Realizado em Brasília, no Centro de Convenções e Eventos Brasil 21, o evento reúne gestores de todo o país até esta quinta-feira (3), em uma programação…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Não-Me-Toque</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Não-Me-Toque · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://naometoque.rs.gov.br/2026/12/02/especial-de-natal-do-cras-marisa-schmitt-roos-celebra-vinculos-e-momentos-de-convivencia/">Especial de Natal do CRAS Marisa Schmitt Roos celebra vínculos e momentos de convivência</a></h3>
 <p class="primeiro-paragrafo">O dia 1º de dezembro foi marcado por uma noite especial de celebração, que reuniu o espírito natalino e a oportunidade de recordar tudo o que foi construído ao longo de 2026: aprendizagens, trocas, vínculos, cuidado e acolhimento que fizeram parte da caminhada dos grupos durante o ano.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Boa Vista</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Boa Vista · RR</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://boavista.rr.gov.br/noticias/2026/12/familia-que-acolhe-onde-a-vida-comeca-com-cuidado-amor-e-afeto">Família Que Acolhe: onde a vida começa com cuidado, amor e afeto</a></h3>
-<p class="primeiro-paragrafo">Família Que Acolhe: onde a vida começa com cuidado, amor e afeto</p>    </article>
+<p class="primeiro-paragrafo">Em 2026, o programa atendeu 1.861 beneficiárias em odontologia, psicologia, enfermagem e serviço social</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Pereira Barreto</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Pereira Barreto · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://pereirabarreto.sp.gov.br/noticias/fundo-municipal-de-solidariedade-recebe-mais-de-200-kits-de-alimento-solidario-do-governo-do-estado-para-familias-de-pereira-barreto">Fundo Municipal de Solidariedade recebe mais de 200 kits de alimento solidário do Governo do Estado para famílias de Pereira Barreto</a></h3>
 <p class="primeiro-paragrafo">O Fundo Municipal de Solidariedade da Estância Turística de Pereira Barreto, presidido pela primeira-dama Sra. Rosana Peixoto Barbosa Komatsu, recebeu uma remessa de 206 kits de alimento solidário enviados pelo Fundo Social de Solidariedade do Estado de São Paulo. A iniciativa integra as ações contínuas de apoio nutricional e proteção social voltadas ao atendimento das demandas da população em…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Patrocínio</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Patrocínio · MG</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://pmp.patrocinio.mg.gov.br/portal/governo-municipal-anuncia-implantacao-do-programa-patrocinio-sem-fome-para-2027/">Governo Municipal anuncia implantação do Programa Patrocínio Sem Fome para 2027</a></h3>
 <p class="primeiro-paragrafo">O Governo Municipal, por meio da Secretaria Municipal de Assistência Social, prepara a implantação do Programa Patrocínio Sem Fome, iniciativa prevista para começar em 2027 e que tem como objetivo ampliar a proteção social, fortalecer a segurança alimentar e garantir apoio financeiro a famílias em situação de extrema pobreza no município.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Ipiranga do Sul</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Ipiranga do Sul · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://ipirangadosul.rs.gov.br/grupo-viver-e-amar-de-ipiranga-do-sul-encerra-atividades-de-2026-com-momentos-de-fe-e-confraternizacao/">Grupo Viver e Amar de Ipiranga do Sul encerra atividades de 2026 com momentos de fé e confraternização</a></h3>
 <p class="primeiro-paragrafo">O Grupo Viver e Amar, que reúne integrantes da terceira idade de Ipiranga do Sul, realizou na terça-feira, 1º de dezembro, o encerramento das atividades de 2026. A programação aconteceu em Erechim, na Vila Trentin, e reuniu 140 idosos em um dia especial de espiritualidade, alegria e integração.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Jales</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Jales · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.jales.sp.gov.br/noticias/destaques/jales-participa-do-conseassp-em-movimento-e-fortalece-o-controle-social-no-suas">Jales participa do CONSEAS/SP em Movimento e fortalece o controle social no SUAS</a></h3>
-<p class="primeiro-paragrafo">Jales participa do CONSEAS/SP em Movimento e fortalece o controle social no SUAS</p>    </article>
+<p class="primeiro-paragrafo">O município de Jales participou, em Penápolis, do encontro “CONSEAS/SP em Movimento – Macro II: Aproximar para Fortalecer o Controle Social no SUAS”, promovido pelo Conselho Estadual de Assistência Social (CONSEAS/SP), por meio da Secretaria de Desenvolvimento Social do Estado de São Paulo (SEDS), com o apoio da Escola de Desenvolvimento Social (EDESP).</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Várzea</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Várzea · RN</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://site.varzea.rn.gov.br/mais-um-ciclo-cheio-de-vida-e-alegria/">Mais um ciclo cheio de vida e alegria!</a></h3>
 <p class="primeiro-paragrafo">Mais um ciclo cheio de vida e alegria! ☕️🌹</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Maricá</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Maricá · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.marica.rj.gov.br/noticia/marica-realiza-oficina-sustentavel-de-enfeites-de-natal-no-cras-santa-paula/">Maricá realiza oficina sustentável de enfeites de Natal no CRAS Santa Paula</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Maricá realizou, nesta quarta-feira (2/12), a atividade da Oficina de Jardinagem e Reaproveitamento Alimentar do Serviço de Convivência e Fortalecimento de Vínculos (SCFV), no CRAS Santa Paula. A iniciativa da Secretaria de Assistência Social e Cidadania reuniu alunas que colocaram a criatividade em prática na confecção de arranjos de flores e guirlandas natalinas.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Rio das Ostras</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Rio das Ostras · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.riodasostras.rj.gov.br/municipio-realiza-blitz-de-conscientizacao-pelo-fim-da-violencia-contra-as-mulheres/">Município realiza blitz pelo fim da violência contra as mulheres</a></h3>
 <p class="primeiro-paragrafo">Mobilização integra a campanha 21 Dias de Ativismo e divulga serviços da Rede Municipal de proteção às mulheres</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Goiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Goiatuba · GO</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://goiatuba.go.gov.br/praca-lotada-familias-emocionadas-e-um-natal-que-ficou-na-historia-goiatuba-acende-as-luzes-e-celebra-a-cidade-que-cuida/">PRAÇA LOTADA, FAMÍLIAS EMOCIONADAS E UM NATAL QUE FICOU NA HISTÓRIA: GOIATUBA ACENDE AS LUZES E CELEBRA A CIDADE QUE CUIDA</a></h3>
 <p class="primeiro-paragrafo">Goiatuba viveu uma das noites mais bonitas do ano. Com a praça lotada, famílias ocupando cada espaço, crianças olhando para o céu e muita emoção, a Prefeitura de Goiatuba realizou o acender das luzes de Natal, marcando oficialmente o início das celebrações natalinas no município com o tema “Eu Amo Goiatuba — Cidade que Cuida”.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34929/">Prefeito emite Ordem de Serviços para construção de nova Creche do Idoso</a></h3>
 <p class="primeiro-paragrafo">Serviço terá capacidade para atendimento de 50 idosos</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Arapiraca</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Arapiraca · AL</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://web.arapiraca.al.gov.br/2026/12/prefeitura-convoca-candidatos-aprovados-no-pss-da-assistencia-social/">Prefeitura convoca candidatos aprovados no PSS da Assistência Social</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Arapiraca, por meio da Secretaria Municipal de Desenvolvimento Social, anunciou, nesta quarta-feira (2), a 1ª convocação dos candidatos(as) aprovados no Processo Seletivo Simplificado (PSS) edital nº 01/2026.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Paudalho</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Paudalho · PE</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.paudalho.pe.gov.br/portal/prefeitura-de-paudalho-aprova-adesao-a-servico-de-protecao-social-para-gestantes-e-criancas-na-primeira-infancia/">Prefeitura de Paudalho aprova adesão a serviço de proteção social para gestantes e crianças na primeira infância</a></h3>
 <p class="primeiro-paragrafo">O Conselho Municipal de Assistência Social de Paudalho (CMAS) aprovou a adesão da Secretaria de Desenvolvimento e Assistência Social ao Serviço de Proteção Social Básica no Domicílio para Gestantes e Crianças de 0 a 6 anos (SPSBD). A decisão foi oficializada por meio da Resolução nº 201/2026, aprovada em reunião ordinária do Pleno do Conselho, realizada no dia 24 de novembro de 2026.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34711/">Prefeitura emite Ordem de Serviços para obra de ampliação do Cras III no Jardim Morada do Sol</a></h3>
 <p class="primeiro-paragrafo">Construção de salão para área de convivência é uma das novidades do projeto</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33004/">Prefeitura inicia ampliação do Centro de Cuidado da Pessoa com Transtorno do Espectro Autista</a></h3>
 <p class="primeiro-paragrafo">Novidades incluem um depósito e uma área de convivência e recreação coberta</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33925/">Prefeitura inicia obra de ampliação e reforma do Creas localizado no bairro Santa Cruz</a></h3>
 <p class="primeiro-paragrafo">Sede do serviço ganhará um refeitório, vestiários e área de convivência</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória da Conquista · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.pmvc.ba.gov.br/prefeitura-promove-11a-semana-do-bebe-com-foco-no-nascimento-saudavel-e-na-protecao-a-primeira-infancia/">Prefeitura promove 11ª Semana do Bebê com foco no nascimento saudável e na proteção à primeira infância</a></h3>
-<p class="primeiro-paragrafo">Postado em 2 de dezembro de 2026 as 18:30:52</p>    </article>
+<p class="primeiro-paragrafo">A Prefeitura de Vitória da Conquista realiza, nesta quinta-feira (3), às 16h30, a abertura da 11ª Semana do Bebê, no Auditório do Hospital Municipal Esaú Matos. O evento marca o início de uma programação intersetorial voltada à atenção integral de crianças de até 6 anos.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Guaíra</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Guaíra · PR</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.guaira.pr.gov.br/noticias/noticia/7852">Programa Recomeçar: oficina de cuidados com a pessoa idosa alia qualificação profissional e cuidado humanizado</a></h3>
-<p class="primeiro-paragrafo">Programa Recomeçar: oficina de cuidados com a pessoa idosa alia qualificação profissional e cuidado humanizado</p>    </article>
+<p class="primeiro-paragrafo">Cuidar de uma pessoa idosa exige mais do que atenção e carinho. É uma atividade que requer conhecimento, responsabilidade, sensibilidade e respeito à autonomia, à dignidade e às particularidades de cada indivíduo.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/31068/">Prédio da Residência Inclusiva - Serviço de Acolhimento Institucional para Jovens e Adultos com Deficiência será ampliado</a></h3>
 <p class="primeiro-paragrafo">Entre novidades estão recepção e uma sala para plantonistas</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Caturaí</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Caturaí · GO</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://caturai.go.gov.br/recital-sinfonia-de-natal-reune-talentos-e-encanta-familias-em-caturai/">RECITAL “SINFONIA DE NATAL” REÚNE TALENTOS E ENCANTA FAMÍLIAS EM CATURAÍ</a></h3>
 <p class="primeiro-paragrafo">Na noite de terça-feira, 1º de dezembro, a Prefeitura de Caturaí, por meio da Secretaria Municipal de Assistência Social, do Centro de Referência de Assistência Social (CRAS) e da Secretaria Municipal de Cultura, realizou o recital “Sinfonia de Natal: Clara e o Quebra-Nozes”.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Campina Grande</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Campina Grande · PB</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://campinagrande.pb.gov.br/receitas-que-transformam-prefeitura-de-campina-grande-encerra-4a-edicao-do-projeto-idealizado-pelo-cras-jeremias-e-anuncia-novidades-para-2027/">Receitas que Transformam: Prefeitura de Campina Grande encerra 4ª Edição do Projeto idealizado pelo Cras Jeremias e anuncia novidades para 2027</a></h3>
 <p class="primeiro-paragrafo">Na manhã desta quarta-feira (02), a coordenação do Cras Jeremias, realizou o encerramento da 4ª Edição da oficina ‘Receitas que Transformam”, que contou nessa última etapa com a participação de 22 mulheres. O local escolhido para a culminância foi o Cras Pedregal. A programação cuidadosamente trabalhada, iniciou com a apresentação de um sociodrama (método que usa a ação dramática para explorar…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Indaiatuba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34850/">Região do Mato Dentro ganhará unidade escolar e um Cras em construção no Veredas da Conquista</a></h3>
 <p class="primeiro-paragrafo">Prédios são construídos em parceria com empreendedor da região</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Dois Córregos</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Dois Córregos · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.doiscorregos.sp.gov.br/noticias/geral/saude-mais-perto-levara-atendimentos-aos-condominios-baixao-de-serra-1">SAÚDE MAIS PERTO LEVARÁ ATENDIMENTOS AOS CONDOMÍNIOS BAIXÃO DE SERRA!</a></h3>
-<p class="primeiro-paragrafo">SAÚDE MAIS PERTO LEVARÁ ATENDIMENTOS AOS CONDOMÍNIOS BAIXÃO DE SERRA!</p>    </article>
+<p class="primeiro-paragrafo">A Secretaria Municipal de Saúde realizará, no dia 4 de dezembro, mais uma ação do programa Saúde Mais Perto, desta vez nos Condomínios Baixão de Serra, no Salão da Capela São Pedro, das 9h às 13h.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Caicó</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Caicó · RN</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.caico.rn.gov.br/informa/2691/semthas-promove-encerramento-anual-dos-grupos-infa">SEMTHAS promove encerramento anual dos grupos infantis do SCFV em Laginhas</a></h3>
 <p class="primeiro-paragrafo">O evento celebrou as ações desenvolvidas ao longo do ano com os participantes e suas famílias na zona rural</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Serra do Ramalho</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Serra do Ramalho · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://serradoramalho.ba.gov.br/noticias/serra-do-ramalho-participa-de-formacao-em-escuta-especializada-em-bom-jesus-da-l-32042/">Serra do Ramalho participa de formação em Escuta Especializada em Bom Jesus da Lapa</a></h3>
 <p class="primeiro-paragrafo">O município de Serra do Ramalho participou de uma formação em Escuta Especializada, realizada durante dois dias em Bom Jesus da Lapa. O encontro reuniu profissionais para um importante momento de aprendizado, troca de experiências e aprimoramento das práticas de atendimento.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Avaré</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Avaré · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://avare.sp.gov.br/servidores-participam-de-capacitacao-sobre-relacoes-no-ambiente-do-trabalho/">Servidores participam de capacitação sobre relações no ambiente do trabalho</a></h3>
 <p class="primeiro-paragrafo">Vivência, que discutiu comunicação não violenta, entre outros temas, reuniu profissionais da rede socioassistencial do município</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Suzano</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Suzano · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://suzano.sp.gov.br/suzano-celebra-avanco-de-politicas-inclusivas-em-dia-internacional-das-pessoas-com-deficiencia/">Suzano celebra avanço de políticas inclusivas em Dia Internacional das Pessoas com Deficiência</a></h3>
 <p class="primeiro-paragrafo">Cidade se destaca pelo trabalho voltado à acessibilidade e à universalização de serviços que têm garantido atendimento especializado a diferentes públicos</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Boituva</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Boituva · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.boituva.sp.gov.br/imprensa/noticias/ta-sobrando-roupa-no-guarda-roupa-bora-fazer-o-bem-">TÁ SOBRANDO ROUPA NO GUARDA-ROUPA? BORA FAZER O BEM!</a></h3>
-<p class="primeiro-paragrafo">TÁ SOBRANDO ROUPA NO GUARDA-ROUPA? BORA FAZER O BEM!</p>    </article>
+<p class="primeiro-paragrafo">Sabe aquela camiseta, calça ou par de tênis masculinos que tá lá encostado, sem uso, mas ainda tá inteirão? Para você pode estar só ocupando espaço, mas para outra pessoa faz toda a diferença!</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Salto do Jacuí</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Salto do Jacuí · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.saltodojacui.rs.gov.br/viagem-dos-grupos-que-fazem-parte-do-servico-de-convivencia-e-fortalecimento-de-vinculos-do-cras/">Viagem dos grupos que fazem parte do Serviço de Convivência e Fortalecimento de Vínculos do CRAS</a></h3>
 <p class="primeiro-paragrafo">A tradicional viagem dos grupos que fazem parte do Serviço de Convivência e Fortalecimento de Vínculos do CRAS foi realizada na última sexta-feira, 27 de novembro, e reuniu cerca de 94 integrantes dos grupos da terceira idade, do coral, horta comunitária e integrantes dos grupos do SCFV das localidades do interior.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Anápolis</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Anápolis · GO</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.anapolis.go.gov.br/ultima-edicao-do-elo-itinerante-2026-esta-recheada-de-novidades-veja-lista-de-servicos/">Última edição do Elo Itinerante 2026 está recheada de novidades; veja lista de serviços</a></h3>
 <p class="primeiro-paragrafo">O bairro Vila Jaiara receberá, nesta quinta-feira (03), das 8h às 16h, a última edição do Elo Itinerante de 2026. A ação será realizada no estacionamento do Centro Universitário FAMA, localizado na Avenida Fernando Costa, e oferecerá serviços nas áreas de assistência social, saúde, educação, cidadania, emprego e lazer, por meio de parcerias com o Banco de Alimentos, Pastoral da Criança, SINE…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Porto Alegre</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Porto Alegre · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://prefeitura.poa.br/smas/noticias/artigo-familia-acolhedora-o-cuidado-que-fica">Últimas notícias</a></h3>
 <p class="primeiro-paragrafo">Artigo: Família Acolhedora: o cuidado que fica</p>    </article>
   </section>
@@ -390,143 +414,175 @@
       <h3><a class="" href="https://g1.globo.com/economia/noticia/2026/12/02/bolsa-familia-2026-pagamentos-de-dezembro-sao-antecipados-para-o-dia-10.ghtml">Bolsa Família 2026: pagamentos de dezembro são antecipados para dia 10</a></h3>
 <p class="primeiro-paragrafo">A Caixa Econômica Federal realiza todos os pagamentos de dezembro do Bolsa Família 2026 no dia 10 de dezembro, independentemente do final do Número de Identificação Social (NIS).</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Congresso em Foco</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.congressoemfoco.com.br/noticia/132096/bolsa-familia-demanda-reforco-de-r-22-7-bi-no-orcamento-de-2027">Bolsa Família demanda reforço de R$ 22,7 bi no Orçamento de 2027</a></h3>
-<p class="primeiro-paragrafo">CONTA DO REAJUSTE</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Midiamax</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://midiamax.com.br/cotidiano/2026/bolsa-familia-tera-calendario-antecipado-dezembro-confira-datas/">Bolsa Família terá calendário antecipado em dezembro; confira as datas</a></h3>
-<p class="primeiro-paragrafo">É beneficiário do Bolsa Família? Os pagamentos de dezembro de 2026 serão concentrados em três dias úteis, em vez do calendário escalonado de dez dias normalmente adotado pelo Governo Federal. A mudança também foi aplicada em novembro.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>TNH1</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.tnh1.com.br/noticia/nid/bolsa-familia-e-antecipado-em-dezembro-veja-a-nova-data-de-pagamento/">Bolsa Família é antecipado em dezembro; veja a nova data de pagamento</a></h3>
-<p class="primeiro-paragrafo">O governo federal antecipou o pagamento do Bolsa Família para o dia 10 de dezembro, unificando a data de repasse para todos os beneficiários, em resposta ao fenômeno climático El Niño e visando mitigar impactos sociais. A medida foi anunciada pelo Ministério do Desenvolvimento e Assistência Social em parceria com a Caixa Econômica Federal.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/economia/noticia/2026/12/02/calendario-de-dezembro-2026.ghtml">Calendário de dezembro 2026: veja datas do INSS, Bolsa Família e mais</a></h3>
-<p class="primeiro-paragrafo">Calendário de dezembro 2026 — Foto: Governo Federal</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>O Dia</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://portalodia.com/noticias/economia/calendario-do-bolsa-familia-de-dezembro-tera-pagamentos-antecipados-confira-600002808.html">Calendário do Bolsa Família de dezembro terá pagamentos antecipados; confira</a></h3>
-<p class="primeiro-paragrafo">Calendário do Bolsa Família de dezembro terá pagamentos antecipados; confira</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Pará</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://diariodopara.com.br/noticias/brasil/fim-das-bets-e-bolsa-familia-impulsionam-vendas-de-bares-e-restaurantes-no-norte/">Fim das bets e Bolsa Família impulsionam vendas de bares e restaurantes no Norte</a></h3>
-<p class="primeiro-paragrafo">O dinheiro que antes era destinado às apostas on-line pode estar voltando ao consumo das famílias brasileiras. Com a redução dos gastos com as chamadas bets e o reforço na renda proporcionado pelo Bolsa Família, bares e restaurantes registraram crescimento nas vendas, especialmente nas regiões Norte e Nordeste.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Folha de Pernambuco</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://www.folhape.com.br/economia/governo-concentra-pagamento-do-bolsa-familia-de-dezembro-no-dia-10/527478/">Governo concentra pagamento do Bolsa Família de dezembro no dia 10</a></h3>
-<p class="primeiro-paragrafo">Governo concentra pagamento do Bolsa Família de dezembro no dia 10</p>    </article>
+<p class="primeiro-paragrafo">O mês de dezembro de 2026 já começou, e com ele chegam os pagamentos de programas e benefícios como INSS, Pé-de-Meia e Bolsa Família, entre outros. Alguns dos depósitos começam já nos primeiros dias do mês, enquanto outros ficam para a segunda quinzena.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Valor Econômico</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://valor.globo.com/brasil/noticia/2026/12/02/governo-discute-criar-gatilhos-de-reducao-de-gastos-em-pacote-fiscal-com-impacto-de-ate-r-80-bi.ghtml">Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi</a></h3>
-<p class="primeiro-paragrafo">Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi</p>    </article>
+<p class="primeiro-paragrafo">O pacote ainda está sendo debatido com o chefe do Executivo, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, está a par das discussões</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Correio do Povo</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Congresso em Foco · DF</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.congressoemfoco.com.br/noticia/132096/bolsa-familia-demanda-reforco-de-r-22-7-bi-no-orcamento-de-2027">Bolsa Família demanda reforço de R$ 22,7 bi no Orçamento de 2027</a></h3>
+<p class="primeiro-paragrafo">CONTA DO REAJUSTE</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Midiamax · MS</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://midiamax.com.br/cotidiano/2026/bolsa-familia-tera-calendario-antecipado-dezembro-confira-datas/">Bolsa Família terá calendário antecipado em dezembro; confira as datas</a></h3>
+<p class="primeiro-paragrafo">É beneficiário do Bolsa Família? Os pagamentos de dezembro de 2026 serão concentrados em três dias úteis, em vez do calendário escalonado de dez dias normalmente adotado pelo Governo Federal. A mudança também foi aplicada em novembro.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>TNH1 · AL</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.tnh1.com.br/noticia/nid/bolsa-familia-e-antecipado-em-dezembro-veja-a-nova-data-de-pagamento/">Bolsa Família é antecipado em dezembro; veja a nova data de pagamento</a></h3>
+<p class="primeiro-paragrafo">O governo federal antecipou o pagamento do Bolsa Família para o dia 10 de dezembro, unificando a data de repasse para todos os beneficiários, em resposta ao fenômeno climático El Niño e visando mitigar impactos sociais. A medida foi anunciada pelo Ministério do Desenvolvimento e Assistência Social em parceria com a Caixa Econômica Federal.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Dia · PI</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://portalodia.com/noticias/economia/calendario-do-bolsa-familia-de-dezembro-tera-pagamentos-antecipados-confira-600002808.html">Calendário do Bolsa Família de dezembro terá pagamentos antecipados; confira</a></h3>
+<p class="primeiro-paragrafo">Mudança no calendário do Bolsa Família foi anunciada nesta quarta-feira (2) e integra estratégia preventiva do governo federal diante dos efeitos do El Niño.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Pará · PA</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://diariodopara.com.br/noticias/brasil/fim-das-bets-e-bolsa-familia-impulsionam-vendas-de-bares-e-restaurantes-no-norte/">Fim das bets e Bolsa Família impulsionam vendas de bares e restaurantes no Norte</a></h3>
+<p class="primeiro-paragrafo">O dinheiro que antes era destinado às apostas on-line pode estar voltando ao consumo das famílias brasileiras. Com a redução dos gastos com as chamadas bets e o reforço na renda proporcionado pelo Bolsa Família, bares e restaurantes registraram crescimento nas vendas, especialmente nas regiões Norte e Nordeste.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Folha de Pernambuco · PE</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://www.folhape.com.br/economia/governo-concentra-pagamento-do-bolsa-familia-de-dezembro-no-dia-10/527478/">Governo concentra pagamento do Bolsa Família de dezembro no dia 10</a></h3>
+<p class="primeiro-paragrafo">Antecipação vale para 19 milhões de famílias, que vão receber R$ 14,8 bilhões; ministério cita quase 200 municípios em situação de emergência</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Correio do Povo · RS</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.correiodopovo.com.br/not%C3%ADcias/cidades/mais-de-22-mil-clientes-da-ceee-equatorial-tem-ate-abril-de-2027-para-manter-desconto-na-conta-de-luz-1.1769830">Mais de 22 mil clientes da CEEE Equatorial têm até abril de 2027 para manter desconto na conta de luz</a></h3>
 <p class="primeiro-paragrafo">A Agência Nacional de Energia Elétrica (Aneel) prorrogou até 30 de abril de 2027 o prazo para regularização dos cadastros de beneficiários da Tarifa Social de Energia Elétrica. Na área de concessão da CEEE Equatorial no Rio Grande do Sul, 22.067 clientes precisam atualizar informações para continuar recebendo o desconto na conta de luz.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>O Correio do Povo</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>O Correio do Povo · SC</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://ocp.news/cotidiano/mais-de-224-milhoes-de-beneficios-do-inss-tem-prova-de-vida-renovada-pelo-voto">Mais de 22,4 milhões de benefícios do INSS têm prova de vida renovada pelo voto</a></h3>
 <p class="primeiro-paragrafo">O comparecimento às urnas nas eleições de 2026 permitiu a renovação automática da prova de vida de mais de 22,4 milhões de benefícios do INSS. Segundo o instituto, as comprovações feitas pelo registro eleitoral correspondem a 72% dos 31,2 milhões de benefícios que estavam com o procedimento em dia no levantamento divulgado em 25 de novembro.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://jornaldebrasilia.com.br/noticias/economia/pec-do-ajuste-fiscal-deve-prever-corte-de-emendas-e-contencao-na-previdencia-se-divida-publica-subir/">PEC do ajuste fiscal deve prever corte de emendas e contenção na Previdência se dívida pública subir</a></h3>
-<p class="primeiro-paragrafo">IDIANA TOMAZELLI E ADRIANA FERNANDES</p>    </article>
+<p class="primeiro-paragrafo">A PEC (proposta de emenda à Constituição) com medidas adicionais de ajuste fiscal deve prever um corte de 30% nas emendas parlamentares obrigatórias e uma meta de contenção de gastos com benefícios previdenciários e BPC (Benefício de Prestação Continuada) caso o governo observe aumento na dívida pública do país.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Massa!</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Massa! · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://jornalmassa.com.br/servicos/pagamento-do-bolsa-familia-de-dezembro-cai-antes-do-natal-veja-datas-1349495">Pagamento do Bolsa Família de dezembro cai antes do Natal; veja datas</a></h3>
 <p class="primeiro-paragrafo">O pagamento de dezembro do Bolsa Família foi antecipado e acontecerá antes das festas de fim de ano. Todas as parcelas serão liberadas entre os dias 10 e 14 de dezembro.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Gazeta de S.Paulo</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Gazeta de S.Paulo · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.gazetasp.com.br/politica/projeto-preve-auxilio-de-ate-r-2-700-para-mulheres-de-baixa-renda-que-trabalham-sem-carteira-e-emprestimo-de-r-10-mil-sem-juros/">Projeto prevê auxílio de até R$ 2.700 para mulheres de baixa renda que trabalham sem carteira assinada e empréstimo de R$ 10 mil sem juros</a></h3>
 <p class="primeiro-paragrafo">A Câmara dos Deputados aprovou uma proposta que prevê auxílio de até R$ 2.700 para mulheres de baixa renda que trabalham sem carteira assinada e foram afetadas por desastres naturais.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Tribuna de Minas</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Tribuna de Minas · MG</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://tribunademinas.com.br/noticias/economia/02-12-2026/quase-191-mil-familias-podem-perder-desconto-na-conta-de-luz-em-minas.html">Quase 191 mil famílias podem perder desconto na conta de luz em Minas</a></h3>
 <p class="primeiro-paragrafo">Quase 191 mil famílias atendidas pela Cemig em Minas Gerais podem perder os descontos na conta de energia elétrica caso não regularizem pendências cadastrais até 31 de dezembro. Segundo levantamento da companhia, o número de consumidores com inconsistências nos registros passou de aproximadamente 200 mil para 190,7 mil ao longo de novembro.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Morungaba</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Morungaba · SP</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.morungaba.sp.gov.br/noticias/atencao-beneficiarios-do-bolsa-familia-1">ATENÇÃO: PESAGEM OBRIGATÓRIA DO BOLSA FAMÍLIA</a></h3>
-<p class="primeiro-paragrafo">ATENÇÃO: PESAGEM OBRIGATÓRIA DO BOLSA FAMÍLIA</p>    </article>
+<p class="primeiro-paragrafo">Dirija-se à sua unidade de referência para realizar a pesagem obrigatória do segundo semestre de 2026, de segunda a sexta-feira!</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Aparecida de Goiânia</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Aparecida de Goiânia · GO</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://aparecida.go.gov.br/acao-itinerante-do-cadunico-atende-moradores-de-quatro-bairros-de-aparecida-nesta-quarta-e-quinta-feira/">Ação itinerante do CadÚnico atende moradores de quatro bairros de Aparecida nesta quarta e quinta-feira</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Aparecida de Goiânia, por meio da Secretaria Municipal de Assistência Social, realiza nesta quarta-feira (2) e quinta-feira (3) mais uma edição da ação itinerante do Cadastro Único (CadÚnico). O atendimento ocorre das 8h às 16h, no Centro de Ensino em Período Integral Sebastião Lemes Viana, na Rua 17, no Residencial Cândido de Queiroz.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Juazeiro</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Juazeiro · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.juazeiro.ba.gov.br/juazeiro-realiza-pesagem-do-bolsa-familia-nesta-sexta-feira-4-para-beneficiarios-faltosos/">Juazeiro realiza pesagem do Bolsa Família nesta sexta-feira (4) para beneficiários faltosos</a></h3>
 <p class="primeiro-paragrafo">As famílias beneficiárias do Programa Bolsa Família que ainda não realizaram o acompanhamento de saúde referente ao segundo semestre de 2026 poderão comparecer, nesta sexta-feira (4), ao Centro de Referência de Assistência Social (CRAS) do Tabuleiro. O atendimento será realizado das 17h às 20h pela Secretaria Municipal de Saúde de Juazeiro (Sesau).</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Paramoti</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Paramoti · CE</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.paramoti.ce.gov.br/informa/5203/paramoti-registra-365-atendimentos-do-cadastro-nic">PARAMOTI REGISTRA 365 ATENDIMENTOS DO CADASTRO ÚNICO E BOLSA FAMÍLIA EM NOVEMBRO DE 2026</a></h3>
-<p class="primeiro-paragrafo">PARAMOTI REGISTRA 365 ATENDIMENTOS DO CADASTRO ÚNICO E BOLSA FAMÍLIA EM NOVEMBRO DE 2026</p>    </article>
+<p class="primeiro-paragrafo">O Governo Municipal de Paramoti, por meio da Secretaria Municipal de Desenvolvimento Social, apresenta o balanço dos atendimentos do Cadastro Único e Bolsa Família referente a novembro de 2026. Foram registrados 365 atendimentos, incluindo novos cadastros, orientações, visitas e inclusões, reforçando o compromisso com a assistência social e o cuidado com a população. Trabalho, compromisso e…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Mossoró</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Mossoró · RN</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://prefeiturademossoro.com.br/noticias/prefeitura-de-mossoro-alerta-usuarios-do-cadunico-sobre-falsas-visitas/18486">Prefeitura de Mossoró alerta usuários do CadÚnico sobre falsas visitas</a></h3>
-<p class="primeiro-paragrafo">quarta-feira - 02/12/2026</p>    </article>
+<p class="primeiro-paragrafo">A orientação é não fornecer documentos nem informações familiares a esses indivíduos, para evitar golpes</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Paulista</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Paulista · PE</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://paulista.pe.gov.br/prefeitura-do-paulista-leva-servicos-de-saude-e-cidadania-as-marisqueiras-de-nossa-senhora-do-o/">Prefeitura do Paulista leva serviços de saúde e cidadania às marisqueiras de Nossa Senhora do Ó</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura do Paulista, por meio da Secretaria Executiva de Políticas para as Mulheres, realizou, nesta quarta-feira (2), mais uma edição da Secretaria da Mulher Itinerante, no bairro de Nossa Senhora do Ó. A ação integra o calendário municipal dos 21 Dias de Ativismo pelo Fim da Violência contra a Mulher e foi voltada especialmente para marisqueiras, pescadoras, trabalhadoras e comerciantes da…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Castanhal</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Castanhal · PA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://castanhal.pa.gov.br/semas-realiza-cafe-solidario-para-beneficiarios-do-cadastro-unico-em-castanhal/">SEMAS realiza Café Solidário para beneficiários do Cadastro Único em Castanhal</a></h3>
 <p class="primeiro-paragrafo">Dezenas de pessoas atendidas pelo setor do Cadastro Único da Secretaria Municipal de Assistência Social (Semas) participaram, na manhã desta terça-feira (1º de dezembro), de um Café Solidário. A programação marcou a culminância das atividades desenvolvidas pelo setor ao longo do ano, entre elas os serviços de inclusão e atualização cadastral, além de proporcionar um momento de integração e…</p>    </article>
   </section>
   <section class="secao" id="mds" data-secao>
     <h2>MDS</h2>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>g1</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <h3><a class="" href="https://g1.globo.com/ac/acre/noticia/2026/12/02/municipio-isolado-decreta-calamidade-publica-por-seca-que-atinge-quase-10-mil-pessoas-no-acre.ghtml">Município isolado no AC decreta calamidade pública por conta da seca</a></h3>
+<p class="primeiro-paragrafo">A seca que atinge Jordão, no interior do Acre, levou o município a decretar estado de calamidade pública nesta quarta-feira (2). Conforme parecer técnico da Defesa Civil Municipal, cerca de 9.222 mil pessoas estão expostas ao risco de insegurança alimentar e hídrica e de desabastecimento.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/gdf-libera-r-314-milhoes-para-cartao-prato-cheio-e-cartao-gas/">GDF libera R$ 31,4 milhões para Cartão Prato Cheio e Cartão Gás</a></h3>
 <p class="primeiro-paragrafo">A Secretaria de Desenvolvimento Social do Distrito Federal (Sedes-DF) liberou, nesta quarta-feira (2), R$ 31,4 milhões para o pagamento dos benefícios do Cartão Prato Cheio e do Cartão Gás. A maior parte dos recursos, R$ 24,4 milhões, foi destinada ao Cartão Prato Cheio, que atende 100 mil famílias com crédito mensal de R$ 250 para a compra de alimentos, durante um ciclo de 18 meses. Neste mês, o…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias – SECOM Bahia</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias – SECOM Bahia · BA</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.ba.gov.br/comunicacao/noticias/2026-12/386150/governo-do-estado-celebra-formatura-de-270-profissionais-no-projeto">Governo do Estado celebra formatura de 270 profissionais no projeto Mulheres na Construção Civil em Salvador</a></h3>
 <p class="primeiro-paragrafo">Com apoio do Governo Federal e parceria da Secretaria de Assistência e Desenvolvimento Social (Seades) com o Serviço Nacional de Aprendizagem Industrial (SENAI), o Governo do Estado celebrou, na manhã desta quarta-feira (2), na sede do SENAI Dendezeiros, no bairro do Bonfim, em Salvador, a formatura de 270 mulheres no projeto Mulheres na Construção Civil. O projeto tem como objetivo promover a…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>g1</span><time datetime="2026-12-02">02/12/2026</time></div>
-      <h3><a class="" href="https://g1.globo.com/ac/acre/noticia/2026/12/02/municipio-isolado-decreta-calamidade-publica-por-seca-que-atinge-quase-10-mil-pessoas-no-acre.ghtml">Município isolado no AC decreta calamidade pública por conta da seca</a></h3>
-<p class="primeiro-paragrafo">Rio Jordão 1,10 metro nesta quarta-feira (2) — Foto: Defesa Civil de Jordão</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Opinião CE</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Opinião CE · CE</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.opiniaoce.com.br/ceara/2026/12/02/na-onu-ceara-sem-fome-e-unica-iniciativa-da-america-latina-premiada-pela-fao/">Na ONU, Ceará Sem Fome é única iniciativa da América Latina premiada pela FAO</a></h3>
 <p class="primeiro-paragrafo">O programa Ceará Sem Fome recebeu, nesta quarta-feira (2), uma menção especial da Organização das Nações Unidas para a Alimentação e a Agricultura (FAO/ONU) pelo trabalho de enfrentamento à insegurança alimentar e de promoção do direito à alimentação adequada e saudável. A distinção foi anunciada durante a 182ª Sessão do Conselho da FAO, realizada em Roma, na Itália.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias – Governo do Piauí</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias – Governo do Piauí · PI</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.pi.gov.br/restaurante-popular-do-dirceu-completa-dois-anos-com-mais-de-315-mil-refeicoes-servidas-em-2026/">Restaurante Popular do Dirceu completa dois anos com mais de 315 mil refeições servidas em 2026</a></h3>
 <p class="primeiro-paragrafo">Inaugurado em dezembro de 2024, o Restaurante Popular do Dirceu, na zona Sudeste de Teresina, completa dois anos de funcionamento nesta quarta-feira (2), integrado à política estadual de segurança alimentar e nutricional. Entre janeiro e outubro de 2026, a unidade forneceu 315.117 refeições, sendo 66.327 cafés da manhã, 196.256 almoços e 52.534 jantares, garantindo acesso diário à alimentação…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>O São Gonçalo</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>O São Gonçalo · RJ</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.osaogoncalo.com.br/sao-goncalo/180759/restaurante-do-povo-de-sao-goncalo-completa-quatro-anos">Restaurante do Povo de São Gonçalo completa quatro anos</a></h3>
-<p class="primeiro-paragrafo">Restaurante do Povo de São Gonçalo completa quatro anos</p>    </article>
+<p class="primeiro-paragrafo">Equipamento oferece café da manhã e almoço a preços simbólicos</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Caicó</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Caicó · RN</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.caico.rn.gov.br/informa/2693/caic-realiza-1-confer-ncia-municipal-de-seguran-a-">Caicó realiza 1ª Conferência Municipal de Segurança Alimentar e Nutricional com foco no combate à fome</a></h3>
 <p class="primeiro-paragrafo">O município de Caicó sedia, nesta quarta-feira (2), a 1ª Conferência Municipal de Segurança Alimentar e Nutricional</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Baixa Grande do Ribeiro</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Baixa Grande do Ribeiro · PI</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://baixagrandedoribeiro.pi.gov.br/index/inscricoes-abertas-oficina-de-empreendedorismo">INSCRIÇÕES ABERTAS: OFICINA DE EMPREENDEDORISMO</a></h3>
-<p class="primeiro-paragrafo">INSCRIÇÕES ABERTAS: OFICINA DE EMPREENDEDORISMO</p>    </article>
+<p class="primeiro-paragrafo">A Prefeitura Municipal de Baixa Grande do Ribeiro – PI, por meio da Secretaria Municipal de Assistência Social, está com inscrições abertas para a Oficina de Empreendedorismo, uma iniciativa voltada à capacitação, ao incentivo à geração de renda e ao fortalecimento da autonomia financeira da população.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Baixa Grande do Ribeiro</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Baixa Grande do Ribeiro · PI</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://baixagrandedoribeiro.pi.gov.br/index/inscricoes-abertas-oficina-de-hamburgueria">INSCRIÇÕES ABERTAS: OFICINA DE HAMBURGUERIA</a></h3>
-<p class="primeiro-paragrafo">INSCRIÇÕES ABERTAS: OFICINA DE HAMBURGUERIA</p>    </article>
+<p class="primeiro-paragrafo">A Prefeitura Municipal de Baixa Grande do Ribeiro, por meio da Secretaria Municipal de Assistência Social, informa que estão abertas as inscrições para a Oficina de Hamburgueria, que será realizada no dia 04 de dezembro de 2026.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Camaragibe</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Camaragibe · PE</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://camaragibe.pe.gov.br/oficina-de-panetones-promovida-pela-prefeitura-ensina-tecnicas-de-producao-e-incentiva-a-geracao-de-renda/">Oficina de panetones promovida pela Prefeitura ensina técnicas de produção e incentiva a geração de renda</a></h3>
 <p class="primeiro-paragrafo">Realizada na Cozinha Comunitária da Secretaria de Desenvolvimento e Assistência Social, Direitos Humanos, Juventude e Combate à Fome, iniciativa reuniu 20 participantes em dois dias de atividades teóricas e práticas</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Penedo</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Penedo · AL</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://penedo.al.gov.br/2026/12/02/penedo-recebe-reconhecimento-estadual-pelos-avancos-no-combate-a-fome-na-primeira-infancia/">Penedo recebe reconhecimento estadual pelos avanços no combate à fome na primeira infância</a></h3>
 <p class="primeiro-paragrafo">Município é homenageado durante o 4º Seminário do Projeto Alagoas Sem Fome na Infância pelo trabalho de identificação de vulnerabilidades e promoção dos direitos das crianças</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São Bento do Una</span><time datetime="2026-12-02">02/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de São Bento do Una · PE</span><time datetime="2026-12-02">02/12/2026</time></div>
       <h3><a class="" href="https://www.saobentodouna.pe.gov.br/prefeitura-aprova-plano-municipal-de-seguranca-alimentar-e-nutricional/">Prefeitura aprova Plano Municipal de Segurança Alimentar e Nutricional</a></h3>
 <p class="primeiro-paragrafo">🙋🏻🍛Realizamos a 4ª Reunião Ordinária do COMSEA, com a aprovação do Plano Municipal de Segurança Alimentar e Nutricional (PLAMSAN 2027–2030).</p>    </article>
   </section>
 </div>
   </main>
-  <footer class="largura rodape"><a href="../arquivo/index.html">Arquivo de edições</a><span>Clipping de notícias Rede SUAS</span></footer>
-</body>
+<footer class="br-footer rodape">
+  <div class="largura">
+    <img class="rodape-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+    <nav class="rodape-links" aria-label="Navegação do rodapé">
+      <a href="../2026-12-02/index.html#snas">SNAS</a>
+<a href="../2026-12-02/index.html#suas">SUAS</a>
+<a href="../2026-12-02/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-02/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo de edições</a>
+
+    </nav>
+    <div class="rodape-meio">
+      <div>
+        <h2>Redes sociais</h2>
+        <div class="rodape-redes">
+          <!-- Ícones Font Awesome Free 5.15.4 (https://fontawesome.com/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). -->
+          <a class="instagram" href="https://www.instagram.com/snas_mds/" aria-label="Instagram da SNAS">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          </a>
+          <a class="youtube" href="https://www.youtube.com/channel/UC8YkP1rpSiNbyO0psEDB4CQ" aria-label="YouTube da SNAS">
+            <svg viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg>
+          </a>
+          <a class="blog" href="https://blog.mds.gov.br/redesuas/" aria-label="Blog da Rede SUAS">
+            <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M172.2 226.8c-14.6-2.9-28.2 8.9-28.2 23.8V301c0 10.2 7.1 18.4 16.7 22 18.2 6.8 31.3 24.4 31.3 45 0 26.5-21.5 48-48 48s-48-21.5-48-48V120c0-13.3-10.7-24-24-24H24c-13.3 0-24 10.7-24 24v248c0 89.5 82.1 160.2 175 140.7 54.4-11.4 98.3-55.4 109.7-109.7 17.4-82.9-37-157.2-112.5-172.2zM209 0c-9.2-.5-17 6.8-17 16v31.6c0 8.5 6.6 15.5 15 15.9 129.4 7 233.4 112 240.9 241.5.5 8.4 7.5 15 15.9 15h32.1c9.2 0 16.5-7.8 16-17C503.4 139.8 372.2 8.6 209 0zm.3 96c-9.3-.7-17.3 6.7-17.3 16.1v32.1c0 8.4 6.5 15.3 14.8 15.9 76.8 6.3 138 68.2 144.9 145.2.8 8.3 7.6 14.7 15.9 14.7h32.2c9.3 0 16.8-8 16.1-17.3-8.4-110.1-96.5-198.2-206.6-206.7z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="rodape-acesso" href="https://www.gov.br/acessoainformacao/pt-br">
+        <img src="../static/govbr/acesso-informacao.svg" alt="" width="40" height="40">
+        <span>Acesso à<br>informação</span>
+      </a>
+    </div>
+  </div>
+</footer></body>
 </html>

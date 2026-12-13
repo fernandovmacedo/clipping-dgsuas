@@ -5,51 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Clipping de 13/12/2026 — Clipping de notícias Rede SUAS</title>
+  <script src="../static/tema.js"></script>
+  <link rel="stylesheet" href="../static/govbr/core-lite.min.css">
   <link rel="stylesheet" href="../static/site.css">
   <script type="module" src="../static/site.js"></script>
 </head>
 <body data-raiz="../" data-dia="2026-12-13">
-  <a class="pular" href="#conteudo">Ir ao conteúdo</a>
-  <header class="cabecalho">
-    <div class="faixa largura">
-      <a class="marca" href="../index.html">Clipping de notícias Rede SUAS</a>
-      <div class="ferramentas">
-        <form class="busca-cabecalho" action="../2026-12-13/clipping.html">
-          <label class="sr" for="busca-edicao">Buscar na edição</label>
-          <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
-          <button type="submit">Buscar</button>
-        </form>
-        <form data-data data-destino="index.html" hidden>
-          <label class="sr" for="data-edicao">Data da edição</label>
-          <input type="date" id="data-edicao" name="dia" value="2026-12-13" required>
-          <button type="submit">Abrir edição</button>
-          <span class="sr" role="status"></span>
+  <a class="br-button primary pular" href="#conteudo">Ir ao conteúdo</a>
+  <header class="br-header small cabecalho">
+    <div class="largura">
+      <div class="header-bottom faixa">
+        <div class="header-menu">
+          <img class="header-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+          <span class="br-divider vertical" aria-hidden="true"></span>
+          <a class="header-title marca" href="../index.html">Clipping de notícias Rede SUAS</a>
+        </div>
+        <button class="br-button circle small tema-botao" type="button" data-tema-botao
+                aria-label="Modo noturno" aria-pressed="false" hidden><span aria-hidden="true">☾</span></button>
+        <form class="busca-cabecalho" role="search" action="../2026-12-13/clipping.html">
+          <div class="br-input input-highlight small">
+            <label class="sr" for="busca-edicao">Buscar na edição</label>
+            <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
+          </div>
+          <button class="br-button primary small" type="submit">Buscar</button>
         </form>
       </div>
+      <nav class="menu" aria-label="Seções">
+        <a href="../2026-12-13/index.html#snas">SNAS</a>
+<a href="../2026-12-13/index.html#suas">SUAS</a>
+<a href="../2026-12-13/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-13/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo</a>
+
+      </nav>
     </div>
-    <nav class="menu largura" aria-label="Seções">
-      <a href="../2026-12-13/index.html#snas">SNAS</a>
-      <a href="../2026-12-13/index.html#suas">SUAS</a>
-      <a href="../2026-12-13/index.html#estendido">Cadastro Único e benefícios</a>
-      <a href="../2026-12-13/index.html#mds">MDS</a>
-      <a href="../arquivo/index.html">Arquivo</a>
-    </nav>
   </header>
-  <main class="largura" id="conteudo">
+  <main class="largura" id="conteudo" tabindex="-1">
     <div class="edicao">
       <div>
-        <time datetime="2026-12-13">13/12/2026</time>
+<p class="data-atual">Edição de <time datetime="2026-12-13">13/12/2026</time></p>      </div>
+      <div class="edicao-controles">
+        <form class="seletor-data" data-data data-destino="index.html" hidden>
+  <div class="br-input">
+    <label for="data-edicao">Data da edição</label>
+    <input type="date" id="data-edicao" name="dia" value="2026-12-13" required>
+  </div>
+  <button class="br-button secondary" type="submit">Abrir edição</button>
+  <p class="sr" role="status"></p>
+</form>
+
+        <nav class="edicoes-vizinhas" aria-label="Edições vizinhas">
+<a rel="prev" href="../2026-12-12/index.html"><span aria-hidden="true">←</span> Anterior <span class="sr">12/12/2026</span></a>        </nav>
       </div>
-      <nav aria-label="Edições vizinhas">
-<a rel="prev" href="../2026-12-12/index.html">← Anterior <span class="sr">12/12/2026</span></a>      </nav>
     </div>
 <h1>Clipping da edição</h1>
 <div data-clipping data-index="../2026-12-13/indice.json">
-  <form class="filtros" data-filtros hidden>
-    <label>Título <input type="search" name="q"></label>
-    <label>Seção <select name="secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select></label>
-    <label>Veículo <select name="fonte"><option value="">Todos</option><option>A Tarde</option><option>Agência Belém</option><option>Agência Brasília</option><option>Agência Macapá (portal de notícias da Prefeitura de Macapá)</option><option>Agência Pará</option><option>Blog da Rede SUAS</option><option>CNN Brasil</option><option>Confederação Nacional de Municípios (CNM)</option><option>Consea</option><option>Conselho Regional de Serviço Social da 6ª Região (MG) (CRESS-MG)</option><option>Diarinho</option><option>Diário do Amapá</option><option>Diário do Amazonas (D24AM)</option><option>Frente Nacional de Prefeitas e Prefeitos (FNP)</option><option>g1</option><option>Hoje em Dia</option><option>JD1 Notícias / Jornal de Domingo</option><option>Jornal da Cidade (JC)</option><option>Jornal da Manhã</option><option>Jornal de Brasília</option><option>Jornal Opção</option><option>JOTA</option><option>Massa!</option><option>MidiaNews</option><option>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)</option><option>Notícias da Prefeitura de Barreiras</option><option>Notícias da Prefeitura de Bela Vista</option><option>Notícias da Prefeitura de Cuiabá</option><option>Notícias da Prefeitura de Mucambo</option><option>Notícias da Prefeitura de Palmas (Agência Palmas)</option><option>Notícias – Governo do Estado do Ceará</option><option>O Tempo</option><option>Prefeitura de Aracaju</option><option>Rondônia Dinâmica</option><option>Secretaria da Proteção Social (SPS)</option><option>Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS)</option><option>Secretaria de Estado de Assistência Social (SEAS)</option><option>Secretaria de Estado de Desenvolvimento Social (SEDS)</option><option>Super Notícia</option><option>Tribuna de Minas</option></select></label>
-    <button type="reset">Limpar</button>
+  <form class="filtros" aria-label="Filtros do clipping" data-filtros hidden>
+    <div class="br-input">
+      <label for="filtro-titulo">Título</label>
+      <input type="search" name="q" id="filtro-titulo">
+    </div>
+    <div class="br-input">
+      <label for="filtro-secao">Seção</label>
+      <select name="secao" id="filtro-secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select>
+    </div>
+    <div class="br-input">
+      <label for="filtro-fonte">Veículo</label>
+      <select name="fonte" id="filtro-fonte"><option value="">Todos</option><option value="98fmNews">98fmNews</option><option value="A Crítica de Campo Grande">A Crítica de Campo Grande</option><option value="A Tarde">A Tarde · BA</option><option value="Acre Agora">Acre Agora · AC</option><option value="Agora MT">Agora MT · MT</option><option value="Agência Belém">Agência Belém · PA</option><option value="Agência Brasília">Agência Brasília · DF</option><option value="Agência GBC">Agência GBC</option><option value="Agência Macapá (portal de notícias da Prefeitura de Macapá)">Agência Macapá (portal de notícias da Prefeitura de Macapá) · AP</option><option value="Agência Pará">Agência Pará · PA</option><option value="Alma Preta Jornalismo">Alma Preta Jornalismo · MG</option><option value="avozdocampo">avozdocampo</option><option value="BETIM ONLINE">BETIM ONLINE</option><option value="Blog da Rede SUAS">Blog da Rede SUAS</option><option value="Capital News">Capital News · MS</option><option value="Ciberjornal">Ciberjornal</option><option value="CNN Brasil">CNN Brasil</option><option value="Confederação Nacional de Municípios (CNM)">Confederação Nacional de Municípios (CNM)</option><option value="Consea">Consea</option><option value="Conselho Regional de Serviço Social da 6ª Região (MG) (CRESS-MG)">Conselho Regional de Serviço Social da 6ª Região (MG) (CRESS-MG) · MG</option><option value="Cruzeiro do Sul">Cruzeiro do Sul · SP</option><option value="Diarinho">Diarinho · SC</option><option value="Diário de São Paulo">Diário de São Paulo</option><option value="Diário do Amapá">Diário do Amapá · AP</option><option value="Diário do Amazonas (D24AM)">Diário do Amazonas (D24AM) · AM</option><option value="Diário do Estado">Diário do Estado</option><option value="Diário do Grande ABC">Diário do Grande ABC · SP</option><option value="Diário PcD">Diário PcD</option><option value="Edenevaldo Alves">Edenevaldo Alves</option><option value="Folha do ABC">Folha do ABC</option><option value="Folha Vitória">Folha Vitória · ES</option><option value="Frente Nacional de Prefeitas e Prefeitos (FNP)">Frente Nacional de Prefeitas e Prefeitos (FNP)</option><option value="g1">g1</option><option value="Hoje em Dia">Hoje em Dia · MG</option><option value="iG Economia">iG Economia</option><option value="Imprensa 24h">Imprensa 24h · PR</option><option value="JD1 Notícias / Jornal de Domingo">JD1 Notícias / Jornal de Domingo · MS</option><option value="Jornal Brasília Capital">Jornal Brasília Capital</option><option value="Jornal da Cidade (JC)">Jornal da Cidade (JC) · SP</option><option value="Jornal da Manhã">Jornal da Manhã · PR</option><option value="Jornal de Brasília">Jornal de Brasília · DF</option><option value="Jornal Opção">Jornal Opção · GO</option><option value="JOTA">JOTA</option><option value="LSM Notícias">LSM Notícias</option><option value="Mais Minas">Mais Minas</option><option value="Marília Notícia">Marília Notícia</option><option value="Massa!">Massa! · BA</option><option value="MidiaNews">MidiaNews · MT</option><option value="Migalhas">Migalhas · SP</option><option value="Minas Informa">Minas Informa · MG</option><option value="Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)">Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)</option><option value="Notícia Toda Hora">Notícia Toda Hora · GO</option><option value="Notícias da Prefeitura de Barreiras">Notícias da Prefeitura de Barreiras · BA</option><option value="Notícias da Prefeitura de Bela Vista">Notícias da Prefeitura de Bela Vista · MS</option><option value="Notícias da Prefeitura de Cuiabá">Notícias da Prefeitura de Cuiabá · MT</option><option value="Notícias da Prefeitura de Mucambo">Notícias da Prefeitura de Mucambo · CE</option><option value="Notícias da Prefeitura de Palmas (Agência Palmas)">Notícias da Prefeitura de Palmas (Agência Palmas) · TO</option><option value="Notícias – Governo do Estado do Ceará">Notícias – Governo do Estado do Ceará · CE</option><option value="O Cafezinho">O Cafezinho · PA</option><option value="O Republicano">O Republicano</option><option value="O Tempo">O Tempo · MG</option><option value="Plantão Brasil">Plantão Brasil</option><option value="Poder Paraíba">Poder Paraíba</option><option value="Portal ABC do ABC">Portal ABC do ABC</option><option value="Prefeitura de Aracaju">Prefeitura de Aracaju · SE</option><option value="Prefeitura de Lucas do Rio Verde">Prefeitura de Lucas do Rio Verde · MT</option><option value="Real News">Real News</option><option value="Rondônia Dinâmica">Rondônia Dinâmica · RO</option><option value="Rádio São Francisco 97.7 FM - Anápolis">Rádio São Francisco 97.7 FM - Anápolis</option><option value="SB Notícias">SB Notícias</option><option value="Secretaria da Proteção Social (SPS)">Secretaria da Proteção Social (SPS) · CE</option><option value="Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS)">Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS) · PE</option><option value="Secretaria de Estado de Assistência Social (SEAS)">Secretaria de Estado de Assistência Social (SEAS) · AM</option><option value="Secretaria de Estado de Desenvolvimento Social (SEDS)">Secretaria de Estado de Desenvolvimento Social (SEDS) · GO</option><option value="Super Notícia">Super Notícia · MG</option><option value="Surgiu">Surgiu (todas as UFs)</option><option value="Surgiu · TO">Surgiu · TO</option><option value="Só Notícias">Só Notícias · MT</option><option value="Tribuna de Minas">Tribuna de Minas · MG</option><option value="WH3">WH3</option><option value="www.brasileirao.com.br">www.brasileirao.com.br</option><option value="Zero Hora">Zero Hora · RS</option></select>
+    </div>
+    <button class="br-button secondary" type="reset">Limpar</button>
   </form>
   <p role="status" data-status></p>
   <section class="secao" id="snas" data-secao>
@@ -71,349 +95,699 @@
     <article class="linha" data-noticia>
       <div class="origem"><span>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/seminario-debate-prioridades-para-o-futuro-e-o-fortalecimento-do-suas">Seminário debate prioridades para o futuro e o fortalecimento do SUAS</a></h3>
-<p class="primeiro-paragrafo">Seminário debate prioridades para o futuro e o fortalecimento do SUAS</p>    </article>
+<p class="primeiro-paragrafo">A construção de uma agenda estratégica para o futuro do Sistema Único de Assistência Social (SUAS) reuniu, nos dias 8 e 9 de dezembro, em Brasília (DF), gestores, trabalhadores, pesquisadores, professores e conselheiros de diferentes regiões do país. Promovido pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), por meio da Secretaria Nacional de Assistência…</p>    </article>
   </section>
   <section class="secao" id="suas" data-secao>
     <h2>SUAS</h2>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-13">13/12/2026</time></div>
-      <h3><a class="" href="https://jornaldebrasilia.com.br/noticias/politica-e-poder/procuradoria-ve-indicio-de-violacao-da-prefeitura-do-rio-em-medida-para-controlar-acesso-as-praias/">Procuradoria vê indício de violação da Prefeitura do Rio em medida para controlar acesso às praias</a></h3>
-<p class="primeiro-paragrafo">YURI EIRAS</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>JOTA</span><time datetime="2026-12-13">13/12/2026</time></div>
       <h3><a class="" href="https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/quem-paga-a-conta-do-cuidado-o-que-a-loa-revela-sobre-genero-e-raca">Quem paga a conta do cuidado? O que a LOA revela sobre gênero e raça</a></h3>
 <p class="primeiro-paragrafo">Em artigo publicado no jornal O Globo em setembro, o ministro da Fazenda, Dario Durigan, e a secretária de Política Econômica, Débora Freire, defenderam que a participação feminina no trabalho precisa ocupar “lugar definitivo na política econômica”. Segundo eles, o cuidado está “no centro dessa equação” e ganhar escala “exige financiamento”.¹ Concordo com o diagnóstico. Por isso fui procurar esse…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>O Tempo</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.otempo.com.br/cidades/2026/12/12/apos-deslizamento-de-pedras-de-150-toneladas-120-moradores-deixam-condominio-em-juiz-de-fora">Após deslizamento de pedras de 150 toneladas, 120 moradores deixam condomínio em Juiz de Fora</a></h3>
-<p class="primeiro-paragrafo">Um deslizamento de rochas, com volume estimado em cerca de 150 toneladas, mobilizou o Corpo de Bombeiros na madrugada deste sábado (12/12), no bairro Paineiras, em Juiz de Fora, na Zona da Mata. Uma rocha com cerca de uma tonelada atingiu um apartamento do condomínio. Por causa do risco de novos desprendimentos, 120 moradores tiveram de deixar os imóveis. Ninguém ficou ferido.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
-  <li>
-    <span>Hoje em Dia</span>
-    <a class="" href="https://www.hojeemdia.com.br/minas/rocha-de-150-toneladas-se-desprende-e-forca-evacuac-o-de-120-moradores-em-juiz-de-fora-1.1144425">Rocha de 150 toneladas se desprende e força evacuação de 120 moradores em Juiz de Fora</a>
-  </li>
-  <li>
-    <span>Estado de Minas · edição de 12/12/2026</span>
-    <a class="" href="https://www.em.com.br/gerais/2026/12/7553500-rocha-se-parte-e-120-pessoas-precisam-evacuar-predio-em-juiz-de-fora.html">Rocha se parte e 120 pessoas precisam evacuar prédio em Juiz de Fora</a>
-  </li>
-</ul>
-    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/cartao-gas-atendeu-737-mil-familias-do-df-entre-abril-e-novembro/">Cartão Gás atendeu 73,7 mil famílias do DF entre abril e novembro</a></h3>
-<p class="primeiro-paragrafo">Mais de 73,7 mil famílias em situação de vulnerabilidade social receberam o Cartão Gás no Distrito Federal entre abril e novembro de 2026. Segundo balanço divulgado pela Secretaria de Desenvolvimento Social (Sedes-DF), foram pagas 279.987 parcelas no período, totalizando aproximadamente R$ 28 milhões em recursos públicos.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
-  <li>
-    <span>Agência Brasília</span>
-    <a class="" href="https://www.agenciabrasilia.df.gov.br/w/cartao-gas-contemplou-mais-de-737-mil-familias-em-2026-com-investimento-de-r-28-milhoes">Cartão Gás contemplou mais de 73,7 mil famílias em 2026 com investimento de R$ 28 milhões</a>
-  </li>
-</ul>
-    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal de Brasília</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/cartao-prato-cheio-custou-r-1972-milhoes-aos-cofres-do-df-em-oito-meses/">Cartão Prato Cheio custou R$ 197,2 milhões aos cofres do DF em oito meses</a></h3>
-<p class="primeiro-paragrafo">Entre abril e novembro de 2026, o Governo do Distrito Federal (GDF) destinou mais de R$ 197,2 milhões ao Cartão Prato Cheio, programa de transferência de renda destinado à compra de alimentos por famílias em situação de insegurança alimentar. Segundo a Secretaria de Desenvolvimento Social (Sedes-DF), responsável pela iniciativa, uma média de 98,6 mil famílias foi atendida mensalmente no período.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/12/cartao-recomecar-injeta-quase-r-4-milhoes-na-economia-de-rio-das-ostras.ghtml">Cartão Recomeçar injeta quase R$ 4 milhões na economia de Rio das Ostras</a></h3>
-<p class="primeiro-paragrafo">Benefício destinado a famílias em Rio das Ostras — Foto: Secom</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Super Notícia</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.otempo.com.br/cidades/2026/12/12/drone-aponta-risco-severo-de-novas-quedas-de-rochas-em-condominio-de-juiz-de-fora">Drone aponta risco severo de novas quedas de rochas em condomínio de Juiz de Fora</a></h3>
-<p class="primeiro-paragrafo">Drone aponta risco severo de novas quedas de rochas em condomínio de Juiz de Fora</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diarinho</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://diarinho.net/materia/677776/Ida-de-Leo-Severino-para-a-camara-provoca-mudanca-no-secretariado-de-Itajai">Ida de Léo Severino para a câmara provoca mudança no secretariado de Itajaí</a></h3>
-<p class="primeiro-paragrafo">MOVIMENTAÇÃO POLÍTICA</p>    </article>
+<p class="primeiro-paragrafo">O benefício emergencial do Governo do Estado prevê o repasse de R$ 3 mil, em parcela única, para cada família contemplada. O valor total destinado ao Município é de aproximadamente R$ 3,8 milhões, que deverão ser utilizados na compra de materiais de construção, móveis e eletrodomésticos, contribuindo para a recuperação dos lares atingidos pelas fortes chuvas.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/pb/paraiba/noticia/2026/12/12/idosas-na-paraiba-contam-como-tecnologia-facilita-tarefas-do-dia-a-dia-e-amplia-autonomia.ghtml">Inclusão digital de idosos: curso na Paraíba amplia a autonomia</a></h3>
-<p class="primeiro-paragrafo">&#39;Vida ficou mais tranquila&#39;: Idosas contam como uso da tecnologia muda a rotina e amplia autonomia, na Paraíba — Foto: Izabel Bezerra/Arquivo Pessoal</p>    </article>
+<p class="primeiro-paragrafo">A população idosa está cada vez mais em busca de aprender a se inserir no uso de diversas tecnologias para ampliar a autonomia e ajudar nos afazeres do dia a dia, em um mundo cada vez mais digitalizado. Em João Pessoa, o programa Acessuas Trabalho, da Secretaria de Direitos Humanos e Cidadania (Sedhuc), ajuda a categoria com essa rotina.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>CNN Brasil</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://www.cnnbrasil.com.br/nacional/sudeste/rj/mpf-questiona-nova-operacao-de-seguranca-nas-praias-do-rio-de-janeiro/">MPF questiona nova operação de segurança nas praias do Rio de Janeiro</a></h3>
-<p class="primeiro-paragrafo">MPF questiona nova operação de segurança nas praias do Rio de Janeiro</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Tribuna de Minas</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://tribunademinas.com.br/noticias/cidade/12-12-2026/queda-de-rocha.html">Queda de rocha atinge apartamento e provoca interdição de dois blocos residenciais em Juiz de Fora</a></h3>
-<p class="primeiro-paragrafo">O desprendimento de uma rocha provocou a evacuação de aproximadamente 120 moradores de um conjunto residencial localizado na Olegário Maciel, nº 1930, no bairro Paineiras, em Juiz de Fora. A ocorrência foi registrada por volta de 1h da madrugada deste sábado (12) e mobilizou equipes do Corpo de Bombeiros Militar de Minas Gerais e da Defesa Civil. Não houve registro de vítimas. De acordo com o 4º…</p>    </article>
+<p class="primeiro-paragrafo">O Ministério Público Federal (MPF) questionou a nova operação de segurança anunciada pela prefeitura do Rio de Janeiro para as praias da cidade. Na sexta-feira (11), a administração municipal anunciou uma mobilização para combater ações criminosas nas praias cariocas durante o verão.</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/video-rocha-de-1-tonelada-invade-apartamento-e-120-moradores-sao-retirados-de-condominio-em-juiz-de-fora.ghtml">Rocha cai em condomínio em Juiz de Fora e atinge apartamento</a></h3>
 <p class="primeiro-paragrafo">Uma pedra de aproximadamente uma tonelada invadiu um apartamento após um desprendimento de rochas em um condomínio na Avenida Olegário Maciel, no Bairro Paineiras, em Juiz de Fora, na madrugada deste sábado (12). Por causa do risco de novos rolamentos de pedras, dois blocos foram interditados preventivamente e cerca de 120 moradores precisaram deixar suas casas. Ninguém ficou ferido.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Hoje em Dia</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.hojeemdia.com.br/minas/rocha-de-150-toneladas-se-desprende-e-forca-evacuac-o-de-120-moradores-em-juiz-de-fora-1.1144425">Rocha de 150 toneladas se desprende e força evacuação de 120 moradores em Juiz de Fora</a></h3>
-<p class="primeiro-paragrafo">Cerca de 120 moradores precisaram deixar os apartamentos onde vivem após um deslizamento de rochas atingir um conjunto residencial no bairro Paineiras, em Juiz de Fora, na Zona da Mata mineira, na madrugada deste sábado (12). Um bloco rochoso se desprendeu e se dividiu em três partes, cada uma com peso estimado em 50 toneladas. Uma pedra de aproximadamente uma tonelada invadiu um dos imóveis.…</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/justica-volta-a-interditar-abrigo-em-ribeirao-preto-sp-e-aponta-risco-iminente-a-criancas-acolhidas.ghtml">Saica Ribeirão Preto: Justiça vê risco iminente e interdita abrigo</a></h3>
-<p class="primeiro-paragrafo">Saica I, em Ribeirão Preto (SP) — Foto: Reprodução/EPTV</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Agência Pará</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://agenciapara.com.br/noticia/81078/sarau-natalino-reune-poesia-musica-e-confraternizacao-no-lar-da-providencia">Sarau natalino reúne poesia, música e confraternização no Lar da Providência</a></h3>
-<p class="primeiro-paragrafo">Sarau natalino reúne poesia, música e confraternização no Lar da Providência</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Rondônia Dinâmica</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.rondoniadinamica.com/noticias/2026/12/seminario-debate-caminhos-para-garantir-convivencia-familiar-a-criancas-e-adolescentes,260948.shtml">Seminário debate caminhos para garantir convivência familiar a crianças e adolescentes</a></h3>
-<p class="primeiro-paragrafo">A Secretaria Municipal de Inclusão e Assistência Social (Semias) da Prefeitura de Porto Velho, realiza no próximo dia 15 de dezembro o 2º Seminário Municipal de Acolhimento Familiar, com o tema “Desafios e possibilidades: a experiência de Porto Velho na garantia do direito à convivência familiar e comunitária”. O evento acontecerá das 8h às 17h, no Colégio Classe A Eletronorte, localizado na…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>JD1 Notícias / Jornal de Domingo</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.jd1noticias.com/cidade/2026/12/12/cidades-chuvas.html">Vídeo: Temporais abrem crateras e deixam rastro de destruição nas rodovias de MS</a></h3>
-<p class="primeiro-paragrafo">As fortes chuvas que atingem Mato Grosso do Sul, com acumulados superiores a 127 milímetros em 24 horas, provocaram estragos em rodovias estaduais e federais. Neste sábado (12), a força da correnteza arrancou parte do asfalto, abriu crateras e provocou interdições totais e parciais de pistas, principalmente na região sul do Estado.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Secretaria de Estado de Assistência Social (SEAS)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="https://www.seas.am.gov.br/bazar-de-natal-centro-de-convivencia-andre-araujo-incentiva-o-empreendedorismo-na-comunidade/">Bazar de Natal:  Centro de Convivência André Araújo incentiva o empreendedorismo na comunidade</a></h3>
-<p class="primeiro-paragrafo">O Centro Estadual de Convivência da Família (CECF) André Araújo, situado na Raiz, zona sul de Manaus, administrado pela Secretaria de Estado da Assistência Social e Combate à Fome (Seas), realizou nesta sexta-feira (11/12), o Bazar de Natal. A programação aconteceu, na sede do centro, localizada no bairro da Raiz, zona sul de Manaus.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+<p class="primeiro-paragrafo">A Justiça de Ribeirão Preto (SP) determinou a interdição nesta sexta-feira (11) o Serviço de Acolhimento Institucional de Crianças e Adolescentes (Saica I), abrigo municipal que recebe crianças e adolescentes afastados da família por decisão judicial. Segundo a decisão, a prefeitura descumpriu ordens do Tribunal de Justiça (TJ-SP), e uma vistoria encontrou &#34;risco iminente aos acolhidos&#34;.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Agência Amazonas de Notícias · edição de 11/12/2026</span>
-    <a class="" href="https://www.agenciaamazonas.am.gov.br/noticias/bazar-de-natal-centro-de-convivencia-andre-araujo-incentiva-o-empreendedorismo-na-comunidade/">Bazar de Natal: Centro de Convivência André Araújo incentiva o empreendedorismo na comunidade</a>
+    <span>Migalhas · SP</span>
+    <a class="" href="https://www.migalhas.com.br/amp/quentes/470429/juiz-interdita-abrigo-de-criancas-precariedade-ja-foi-debatida-no-stj">Juiz interdita abrigo em Ribeirão Preto/SP; precariedade já foi debatida no STJ</a>
   </li>
 </ul>
     </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="http://www.sas.pe.gov.br/cib-pe-realiza-a-ultima-reuniao-ordinaria-do-ano-e-debate-pautas-estrategicas-para-a-assistencia-social-em-pernambuco/">CIB/PE realiza a última reunião ordinária do ano e debate pautas estratégicas para a assistência social em Pernambuco</a></h3>
-<p class="primeiro-paragrafo">Encontro descentralizado reuniu representantes das gestões estadual e municipais para discutir benefícios eventuais, educação permanente, cofinanciamento e avaliação de políticas públicas.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Conselho Regional de Serviço Social da 6ª Região (MG) (CRESS-MG)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="https://www.cress-mg.org.br/2026/12/11/cress-mg-participa-do-12o-seminario-e-plenaria-nacional-do-fntsuas-e-articula-defesa-do-financiamento-da-assistencia-em-minas-gerais/">CRESS-MG participa do 12º Seminário e Plenária Nacional do FNTSUAS e articula defesa do financiamento da assistência em Minas Gerais</a></h3>
-<p class="primeiro-paragrafo">O CRESS-MG marcou presença no 12º Seminário e Plenária Nacional do Fórum Nacional de Trabalhadores e Trabalhadoras do Sistema Único de Assistência Social (FNTSUAS), realizado entre os dias 4 e 6 de dezembro, em Goiânia (GO). O encontro reuniu trabalhadoras e trabalhadores de todo o país para atualizar o Plano de Lutas da categoria e mobilizar apoio nacional pela prorrogação do Fundo de…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Agência Brasília</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="https://www.agenciabrasilia.df.gov.br/w/cartao-gas-contemplou-mais-de-737-mil-familias-em-2026-com-investimento-de-r-28-milhoes">Cartão Gás contemplou mais de 73,7 mil famílias em 2026 com investimento de R$ 28 milhões</a></h3>
-<p class="primeiro-paragrafo">Mais de 73,7 mil famílias em situação de vulnerabilidade social no Distrito Federal receberam o Cartão Gás de abril a novembro deste ano. O benefício no valor de R$ 100 é pago a cada dois meses e destinado à compra do botijão de gás de cozinha, essencial para a preparação adequada dos alimentos. No período, foram contabilizadas 279.987 parcelas, com investimento de cerca de R$ 28 milhões do…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Secretaria da Proteção Social (SPS)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="https://www.ce.gov.br/sps/2026/12/11/ceara-reune-representantes-dos-184-municipios-em-encontro-sobre-vigilancia-socioassistencial-e-cadastro-unico/">Ceará reúne representantes dos 184 municípios em encontro sobre Vigilância Socioassistencial e Cadastro Único</a></h3>
-<p class="primeiro-paragrafo">Evento será realizado nos dias 15 e 16 de dezembro, em Fortaleza, com mostra de experiências municipais, palestras e debates sobre o uso de dados na assistência social</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Secretaria de Estado de Assistência Social (SEAS)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="https://www.seas.am.gov.br/centro-de-convivencia-magdalena-arce-daou-celebra-15-anos-de-atividades/">Centro de Convivência Magdalena Arce Daou celebra 15 anos de atividades</a></h3>
-<p class="primeiro-paragrafo">Programação especial reuniu frequentadores do espaço em um momento de integração, alegria e celebração da trajetória do centro</p><ul class="relacionadas" aria-label="Matérias relacionadas">
-  <li>
-    <span>Agência Amazonas de Notícias · edição de 11/12/2026</span>
-    <a class="" href="https://www.agenciaamazonas.am.gov.br/noticias/centro-de-convivencia-magdalena-arce-daou-celebra-15-anos-de-atividades/">Centro de Convivência Magdalena Arce Daou celebra 15 anos de atividades</a>
-  </li>
-</ul>
-    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Secretaria de Estado de Desenvolvimento Social (SEDS)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="https://goias.gov.br/social/comunicado-importante-sobre-adesao-ao-servico-de-protecao-social-basica-no-domicilio-para-gestantes-e-criancas-de-0-a-6-anos/">Comunicado importante sobre adesão ao Serviço de Proteção Social Básica no Domicílio para Gestantes e Crianças de 0 a 6 anos</a></h3>
-<p class="primeiro-paragrafo">Programa Criança Feliz/Foto: Carol Costa/Seds</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Confederação Nacional de Municípios (CNM)</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://cnm.org.br/comunicacao/noticias/em-reuniao-com-a-cnm-municipio-de-catas-altas-da-noruega-mg-esclarece-duvidas-na-area-de-assistencia-social">Em reunião com a CNM, Município de Catas Altas da Noruega (MG) esclarece dúvidas na área de Assistência Social</a></h3>
 <p class="primeiro-paragrafo">Gestores do Município de Catas Altas da Noruega (MG) estiveram reunidos com consultores das áreas de Assistência Social e Obras, Transferências e Parcerias da Confederação Nacional de Municípios (CNM) nesta quinta-feira, 10 de dezembro. Na oportunidade, buscaram esclarecer dúvidas em relação à Lei 13.019/2014, referente ao ao Marco Regulatório das Organizações da Sociedade Civil (MROSC), além de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS)</span><time datetime="2026-12-11">11/12/2026</time></div>
-      <h3><a class="" href="http://www.sas.pe.gov.br/governo-de-pernambuco-lanca-9a-edicao-do-projeto-praia-legal-para-fortalecer-o-enfrentamento-ao-trabalho-infantil-no-litoral/">Governo de Pernambuco lança 9ª edição do Projeto Praia Legal para fortalecer o enfrentamento ao trabalho infantil no litoral</a></h3>
-<p class="primeiro-paragrafo">Iniciativa mobiliza municípios litorâneos e Fernando de Noronha durante a alta temporada, com ações de identificação e encaminhamento de casos à rede de proteção.</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>Frente Nacional de Prefeitas e Prefeitos (FNP)</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://fnp.org.br/noticias/item/4083-conexao-urbana-encerra-visitas-tecnicas-na-regiao-metropolitana-do-rio-com-oficina-de-troca-de-experiencias">Portal FNP - Conexão Urbana encerra visitas técnicas na Região Metropolitana do Rio</a></h3>
 <p class="primeiro-paragrafo">Depois de percorrer 17 municípios da Região Metropolitana do Rio de Janeiro/RJ, o Conexão Urbana, parceria entre a Frente Nacional de Prefeitas e Prefeitos (FNP) e o Sebrae Nacional, com apoio do Sebrae RJ, encerra nesta sexta-feira (11) essa etapa de visitas técnicas com uma oficina na sede do Sebrae carioca.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias – Governo do Estado do Ceará</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Diário do Grande ABC · SP</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.dgabc.com.br/Noticia/4374059/prefeitura-de-maua-reinaugura-dois-cras-apos-investimento-de-rs-1-milhao">Prefeitura de Mauá reinaugura dois CRAS após investimento de R$ 1 milhão</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Mauá entregou, neste fim de semana, as novas instalações dos CRAS (Centros de Referência em Assistência Social) Macuco e Vila Mercedes. As cerimônias foram conduzidas pelo prefeito Marcelo Oliveira (PT) e pela primeira-dama e secretária de Assistência Social, Fernanda Oliveira. Juntos, os dois equipamentos atendem uma média de 10 mil famílias da região.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Portal ABC do ABC</span>
+    <a class="" href="https://www.abcdoabc.com.br/maua-reforma-dois-cras-investimento-r-1-milhao/">Mauá entrega CRAS reformados com investimento de R$ 1 milhão</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://jornaldebrasilia.com.br/noticias/politica-e-poder/procuradoria-ve-indicio-de-violacao-da-prefeitura-do-rio-em-medida-para-controlar-acesso-as-praias/">Procuradoria vê indício de violação da Prefeitura do Rio em medida para controlar acesso às praias</a></h3>
+<p class="primeiro-paragrafo">RIO DE JANEIRO, RJ (FOLHAPRESS) – A Procuradoria do Rio de Janeiro vê indícios de violação por parte da prefeitura da cidade na adoção de um esquema de controle de acesso às praias.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Imprensa 24h · PR</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://imprensa24h.com.br/palmeira-pr-seletivo-assistencia-social-cadastro-reserva/">Seletivo Prefeitura de Palmeira-PR abre cadastro reserva</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Palmeira, no Paraná, publicou o edital do Processo Seletivo Simplificado (PSS) nº 03/2026 para formação de cadastro de reserva na Secretaria Municipal de Assistência Social. As inscrições são gratuitas e ocorrem de 15 de dezembro de 2026 a 20 de janeiro de 2027, exclusivamente pela internet, no site oficial do município.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Notícias da Prefeitura de Palmeira · PR · edição de 11/12/2026</span>
+    <a class="" href="https://palmeira.pr.gov.br/2026/12/11/prefeitura-de-palmeira-abre-processo-seletivo-simplificado-para-seis-cargos-na-assistencia-social/">O QUE VOCÊ PROCURA?</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Só Notícias · MT</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.sonoticias.com.br/politica/sinop-amplia-participacao-de-entidades-e-estabelece-novas-regras-para-comite-voltado-a-pessoas-em-situacao-de-rua/">Sinop amplia participação de entidades e estabelece novas regras para comitê voltado a pessoas em situação de rua</a></h3>
+<p class="primeiro-paragrafo">A prefeitura de Sinop atualizou as regras de funcionamento do Comitê Intersetorial de Acompanhamento e Monitoramento da Política Municipal para a População em Situação de Rua (CIAMP Rua), responsável por acompanhar e fiscalizar a implementação das políticas públicas voltadas a esse público. O novo regimento amplia a participação de instituições, estabelece critérios de quórum para votações e…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Tempo · MG</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.otempo.com.br/cidades/2026/12/12/apos-deslizamento-de-pedras-de-150-toneladas-120-moradores-deixam-condominio-em-juiz-de-fora">Após deslizamento de pedras de 150 toneladas, 120 moradores deixam condomínio em Juiz de Fora</a></h3>
+<p class="primeiro-paragrafo">Um deslizamento de rochas, com volume estimado em cerca de 150 toneladas, mobilizou o Corpo de Bombeiros na madrugada deste sábado (12/12), no bairro Paineiras, em Juiz de Fora, na Zona da Mata. Uma rocha com cerca de uma tonelada atingiu um apartamento do condomínio. Por causa do risco de novos desprendimentos, 120 moradores tiveram de deixar os imóveis. Ninguém ficou ferido.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Hoje em Dia · MG</span>
+    <a class="" href="https://www.hojeemdia.com.br/minas/rocha-de-150-toneladas-se-desprende-e-forca-evacuac-o-de-120-moradores-em-juiz-de-fora-1.1144425">Rocha de 150 toneladas se desprende e força evacuação de 120 moradores em Juiz de Fora</a>
+  </li>
+  <li>
+    <span>Estado de Minas · MG · edição de 12/12/2026</span>
+    <a class="" href="https://www.em.com.br/gerais/2026/12/7553500-rocha-se-parte-e-120-pessoas-precisam-evacuar-predio-em-juiz-de-fora.html">Rocha se parte e 120 pessoas precisam evacuar prédio em Juiz de Fora</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/cartao-gas-atendeu-737-mil-familias-do-df-entre-abril-e-novembro/">Cartão Gás atendeu 73,7 mil famílias do DF entre abril e novembro</a></h3>
+<p class="primeiro-paragrafo">Mais de 73,7 mil famílias em situação de vulnerabilidade social receberam o Cartão Gás no Distrito Federal entre abril e novembro de 2026. Segundo balanço divulgado pela Secretaria de Desenvolvimento Social (Sedes-DF), foram pagas 279.987 parcelas no período, totalizando aproximadamente R$ 28 milhões em recursos públicos.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Agência Brasília · DF</span>
+    <a class="" href="https://www.agenciabrasilia.df.gov.br/w/cartao-gas-contemplou-mais-de-737-mil-familias-em-2026-com-investimento-de-r-28-milhoes">Cartão Gás contemplou mais de 73,7 mil famílias em 2026 com investimento de R$ 28 milhões</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal de Brasília · DF</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://jornaldebrasilia.com.br/brasilia/cartao-prato-cheio-custou-r-1972-milhoes-aos-cofres-do-df-em-oito-meses/">Cartão Prato Cheio custou R$ 197,2 milhões aos cofres do DF em oito meses</a></h3>
+<p class="primeiro-paragrafo">Entre abril e novembro de 2026, o Governo do Distrito Federal (GDF) destinou mais de R$ 197,2 milhões ao Cartão Prato Cheio, programa de transferência de renda destinado à compra de alimentos por famílias em situação de insegurança alimentar. Segundo a Secretaria de Desenvolvimento Social (Sedes-DF), responsável pela iniciativa, uma média de 98,6 mil famílias foi atendida mensalmente no período.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Surgiu · TO</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://surgiu.com.br/2026/12/12/creas-cinema-natal/">Creas de Palmas levam famílias acompanhadas ao cinema e distribuem panetones no Espaço Cultural</a></h3>
+<p class="primeiro-paragrafo">Famílias acompanhadas pelos Centros de Referência Especializados de Assistência Social (Creas) I e II assistiram, na sexta-feira, 11, a uma sessão de cinema no Espaço Cultural, em Palmas. O filme Crônicas de Natal marcou o encerramento das ações de 2026, informou a Prefeitura.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span>
+    <a class="" href="https://www.palmas.to.gov.br/core/noticias/creas-de-palmas-encerram-atividades-de-2026-com-sessao-especial-de-cinema-para-familias-acolhidas/">Creas de Palmas realizam sessão especial de cinema para famílias acolhidas</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Super Notícia · MG</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.otempo.com.br/cidades/2026/12/12/drone-aponta-risco-severo-de-novas-quedas-de-rochas-em-condominio-de-juiz-de-fora">Drone aponta risco severo de novas quedas de rochas em condomínio de Juiz de Fora</a></h3>
+<p class="primeiro-paragrafo">Defesa Civil percorreu imóveis de porta em porta para orientar moradores a deixarem o local após deslizamento que atingiu apartamento</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diarinho · SC</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://diarinho.net/materia/677776/Ida-de-Leo-Severino-para-a-camara-provoca-mudanca-no-secretariado-de-Itajai">Ida de Léo Severino para a câmara provoca mudança no secretariado de Itajaí</a></h3>
+<p class="primeiro-paragrafo">Aline Gonçalves deixa a diretoria-executiva de Assistência Social para assumir o comando da pasta</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Migalhas · SP</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.migalhas.com.br/amp/quentes/470429/juiz-interdita-abrigo-de-criancas-precariedade-ja-foi-debatida-no-stj">Juiz interdita abrigo em Ribeirão Preto/SP; precariedade já foi debatida no STJ</a></h3>
+<p class="primeiro-paragrafo">A Justiça de Ribeirão Preto/SP determinou nova interdição do Saica I – Serviço de Acolhimento Institucional de Crianças e Adolescentes, diante da constatação de irregularidades estruturais que comprometem a segurança dos acolhidos e do descumprimento de determinações judiciais pelo município.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Tribuna de Minas · MG</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://tribunademinas.com.br/noticias/cidade/12-12-2026/queda-de-rocha.html">Queda de rocha atinge apartamento e provoca interdição de dois blocos residenciais em Juiz de Fora</a></h3>
+<p class="primeiro-paragrafo">O desprendimento de uma rocha provocou a evacuação de aproximadamente 120 moradores de um conjunto residencial localizado na Olegário Maciel, nº 1930, no bairro Paineiras, em Juiz de Fora. A ocorrência foi registrada por volta de 1h da madrugada deste sábado (12) e mobilizou equipes do Corpo de Bombeiros Militar de Minas Gerais e da Defesa Civil. Não houve registro de vítimas. De acordo com o 4º…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Hoje em Dia · MG</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.hojeemdia.com.br/minas/rocha-de-150-toneladas-se-desprende-e-forca-evacuac-o-de-120-moradores-em-juiz-de-fora-1.1144425">Rocha de 150 toneladas se desprende e força evacuação de 120 moradores em Juiz de Fora</a></h3>
+<p class="primeiro-paragrafo">Cerca de 120 moradores precisaram deixar os apartamentos onde vivem após um deslizamento de rochas atingir um conjunto residencial no bairro Paineiras, em Juiz de Fora, na Zona da Mata mineira, na madrugada deste sábado (12). Um bloco rochoso se desprendeu e se dividiu em três partes, cada uma com peso estimado em 50 toneladas. Uma pedra de aproximadamente uma tonelada invadiu um dos imóveis.…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agência Pará · PA</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://agenciapara.com.br/noticia/81078/sarau-natalino-reune-poesia-musica-e-confraternizacao-no-lar-da-providencia">Sarau natalino reúne poesia, música e confraternização no Lar da Providência</a></h3>
+<p class="primeiro-paragrafo">Apresentações marcaram a programação especial, que reuniu os idosos residentes e suas expressões artísticas</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Rondônia Dinâmica · RO</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.rondoniadinamica.com/noticias/2026/12/seminario-debate-caminhos-para-garantir-convivencia-familiar-a-criancas-e-adolescentes,260948.shtml">Seminário debate caminhos para garantir convivência familiar a crianças e adolescentes</a></h3>
+<p class="primeiro-paragrafo">A Secretaria Municipal de Inclusão e Assistência Social (Semias) da Prefeitura de Porto Velho, realiza no próximo dia 15 de dezembro o 2º Seminário Municipal de Acolhimento Familiar, com o tema “Desafios e possibilidades: a experiência de Porto Velho na garantia do direito à convivência familiar e comunitária”. O evento acontecerá das 8h às 17h, no Colégio Classe A Eletronorte, localizado na…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>JD1 Notícias / Jornal de Domingo · MS</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.jd1noticias.com/cidade/2026/12/12/cidades-chuvas.html">Vídeo: Temporais abrem crateras e deixam rastro de destruição nas rodovias de MS</a></h3>
+<p class="primeiro-paragrafo">As fortes chuvas que atingem Mato Grosso do Sul, com acumulados superiores a 127 milímetros em 24 horas, provocaram estragos em rodovias estaduais e federais. Neste sábado (12), a força da correnteza arrancou parte do asfalto, abriu crateras e provocou interdições totais e parciais de pistas, principalmente na região sul do Estado.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Secretaria de Estado de Assistência Social (SEAS) · AM</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="https://www.seas.am.gov.br/bazar-de-natal-centro-de-convivencia-andre-araujo-incentiva-o-empreendedorismo-na-comunidade/">Bazar de Natal:  Centro de Convivência André Araújo incentiva o empreendedorismo na comunidade</a></h3>
+<p class="primeiro-paragrafo">O Centro Estadual de Convivência da Família (CECF) André Araújo, situado na Raiz, zona sul de Manaus, administrado pela Secretaria de Estado da Assistência Social e Combate à Fome (Seas), realizou nesta sexta-feira (11/12), o Bazar de Natal. A programação aconteceu, na sede do centro, localizada no bairro da Raiz, zona sul de Manaus.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Agência Amazonas de Notícias · AM · edição de 11/12/2026</span>
+    <a class="" href="https://www.agenciaamazonas.am.gov.br/noticias/bazar-de-natal-centro-de-convivencia-andre-araujo-incentiva-o-empreendedorismo-na-comunidade/">Bazar de Natal: Centro de Convivência André Araújo incentiva o empreendedorismo na comunidade</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS) · PE</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="http://www.sas.pe.gov.br/cib-pe-realiza-a-ultima-reuniao-ordinaria-do-ano-e-debate-pautas-estrategicas-para-a-assistencia-social-em-pernambuco/">CIB/PE realiza a última reunião ordinária do ano e debate pautas estratégicas para a assistência social em Pernambuco</a></h3>
+<p class="primeiro-paragrafo">Encontro descentralizado reuniu representantes das gestões estadual e municipais para discutir benefícios eventuais, educação permanente, cofinanciamento e avaliação de políticas públicas.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Conselho Regional de Serviço Social da 6ª Região (MG) (CRESS-MG) · MG</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="https://www.cress-mg.org.br/2026/12/11/cress-mg-participa-do-12o-seminario-e-plenaria-nacional-do-fntsuas-e-articula-defesa-do-financiamento-da-assistencia-em-minas-gerais/">CRESS-MG participa do 12º Seminário e Plenária Nacional do FNTSUAS e articula defesa do financiamento da assistência em Minas Gerais</a></h3>
+<p class="primeiro-paragrafo">O CRESS-MG marcou presença no 12º Seminário e Plenária Nacional do Fórum Nacional de Trabalhadores e Trabalhadoras do Sistema Único de Assistência Social (FNTSUAS), realizado entre os dias 4 e 6 de dezembro, em Goiânia (GO). O encontro reuniu trabalhadoras e trabalhadores de todo o país para atualizar o Plano de Lutas da categoria e mobilizar apoio nacional pela prorrogação do Fundo de…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agência Brasília · DF</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="https://www.agenciabrasilia.df.gov.br/w/cartao-gas-contemplou-mais-de-737-mil-familias-em-2026-com-investimento-de-r-28-milhoes">Cartão Gás contemplou mais de 73,7 mil famílias em 2026 com investimento de R$ 28 milhões</a></h3>
+<p class="primeiro-paragrafo">Mais de 73,7 mil famílias em situação de vulnerabilidade social no Distrito Federal receberam o Cartão Gás de abril a novembro deste ano. O benefício no valor de R$ 100 é pago a cada dois meses e destinado à compra do botijão de gás de cozinha, essencial para a preparação adequada dos alimentos. No período, foram contabilizadas 279.987 parcelas, com investimento de cerca de R$ 28 milhões do…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Secretaria da Proteção Social (SPS) · CE</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="https://www.ce.gov.br/sps/2026/12/11/ceara-reune-representantes-dos-184-municipios-em-encontro-sobre-vigilancia-socioassistencial-e-cadastro-unico/">Ceará reúne representantes dos 184 municípios em encontro sobre Vigilância Socioassistencial e Cadastro Único</a></h3>
+<p class="primeiro-paragrafo">Evento será realizado nos dias 15 e 16 de dezembro, em Fortaleza, com mostra de experiências municipais, palestras e debates sobre o uso de dados na assistência social</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Secretaria de Estado de Assistência Social (SEAS) · AM</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="https://www.seas.am.gov.br/centro-de-convivencia-magdalena-arce-daou-celebra-15-anos-de-atividades/">Centro de Convivência Magdalena Arce Daou celebra 15 anos de atividades</a></h3>
+<p class="primeiro-paragrafo">Programação especial reuniu frequentadores do espaço em um momento de integração, alegria e celebração da trajetória do centro</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Agência Amazonas de Notícias · AM · edição de 11/12/2026</span>
+    <a class="" href="https://www.agenciaamazonas.am.gov.br/noticias/centro-de-convivencia-magdalena-arce-daou-celebra-15-anos-de-atividades/">Centro de Convivência Magdalena Arce Daou celebra 15 anos de atividades</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Secretaria de Estado de Desenvolvimento Social (SEDS) · GO</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="https://goias.gov.br/social/comunicado-importante-sobre-adesao-ao-servico-de-protecao-social-basica-no-domicilio-para-gestantes-e-criancas-de-0-a-6-anos/">Comunicado importante sobre adesão ao Serviço de Proteção Social Básica no Domicílio para Gestantes e Crianças de 0 a 6 anos</a></h3>
+<p class="primeiro-paragrafo">A Secretaria de Estado de Desenvolvimento Social de Goiás (SEDS), por meio da Gerência de Proteção Social Básica e da Coordenação Estadual do Programa Primeira Infância no SUAS, vem reforçar a importância da formalização da adesão ao Serviço de Proteção Social Básica no Domicílio para Gestantes e Crianças de 0 a 6 anos (SPSBD-GC). Conforme orientações do Ministério do Desenvolvimento e…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Secretaria de Assistência Social, Combate à Fome e Políticas sobre Drogas (SAS) · PE</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <h3><a class="" href="http://www.sas.pe.gov.br/governo-de-pernambuco-lanca-9a-edicao-do-projeto-praia-legal-para-fortalecer-o-enfrentamento-ao-trabalho-infantil-no-litoral/">Governo de Pernambuco lança 9ª edição do Projeto Praia Legal para fortalecer o enfrentamento ao trabalho infantil no litoral</a></h3>
+<p class="primeiro-paragrafo">Iniciativa mobiliza municípios litorâneos e Fernando de Noronha durante a alta temporada, com ações de identificação e encaminhamento de casos à rede de proteção.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Notícias – Governo do Estado do Ceará · CE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.ce.gov.br/2026/12/11/sedih-realiza-capacitacao-em-direitos-humanos-para-estudantes-internacionais-e-migrantes/">Sedih realiza capacitação em Direitos Humanos para estudantes internacionais e migrantes</a></h3>
 <p class="primeiro-paragrafo">A Secretaria dos Direitos Humanos do Ceará (Sedih), por meio da Política Estadual para Migrantes e Refugiados, realizou, nesta terça-feira (8), uma capacitação em Direitos Humanos voltada para estudantes internacionais e migrantes. O evento também contou com a participação de representantes de instituições de ensino parceiras.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Agência Macapá (portal de notícias da Prefeitura de Macapá)</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <div class="origem"><span>Agência Macapá (portal de notícias da Prefeitura de Macapá) · AP</span><time datetime="2026-12-13">13/12/2026</time></div>
       <h3><a class="" href="https://agencia.macapa.ap.gov.br/casa-abrigo-marluza-araujo-reune-adolescentes-e-promove-cantada-natalina/">Casa Abrigo Marluza Araújo reúne adolescentes e promove Cantata Natalina</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Macapá, por meio da Secretaria Municipal de Assistência Social (Semas), realizou neste sábado, 12, no Cras Pedrinhas, a Cantata Natalina com os adolescentes da Casa Abrigo Marluza Araújo. A programação foi marcada por apresentações dos jovens, dinâmicas de socialização e um culto ecumênico, proporcionando um momento de confraternização, reflexão e celebração do espírito natalino.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Mucambo</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://mucambo.ce.gov.br/a-magia-do-natal-ja-chegou-em-mucambo-e-que-noite-linda-muitas-alegria-por-aqui/">A magia do Natal já chegou em Mucambo. E que noite linda. Muitas alegria por aqui!</a></h3>
-<p class="primeiro-paragrafo">A magia do Natal já chegou em Mucambo. E que noite linda. Muitas alegria por aqui!</p>    </article>
+      <div class="origem"><span>Prefeitura de Lucas do Rio Verde · MT</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://lucasdorioverde.mt.gov.br/site/noticias/mutirao-no-cras-abre-portas-para-jovens-em-busca-do-primeiro-emprego-15033">Mutirão no Cras abre portas para jovens em busca do primeiro emprego</a></h3>
+<p class="primeiro-paragrafo">https://lucasdorioverde.mt.gov.br/site/noticias/15033/</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Bela Vista</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Mucambo · CE</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://mucambo.ce.gov.br/a-magia-do-natal-ja-chegou-em-mucambo-e-que-noite-linda-muitas-alegria-por-aqui/">A magia do Natal já chegou em Mucambo. E que noite linda. Muitas alegria por aqui!</a></h3>
+<p class="primeiro-paragrafo">Como parte da programação comemorativa dos 73 anos de emancipação política de Mucambo, a Prefeitura Municipal, por meio da Secretaria do Trabalho e Assistência Social, realizou o evento “CRAS e a Magia do Natal”.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Notícias da Prefeitura de Bela Vista · MS</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://www.belavista.ms.gov.br/portal/noticias/0/3/384/com-rio-apa-8-metros-acima-do-nivel-normal-bela-vista-decreta-estado-de-alerta">Com Rio Apa 8 metros acima do nível normal, Bela Vista decreta Estado de Alerta</a></h3>
 <p class="primeiro-paragrafo">Segundo informações da Defesa Civil de Bela Vista, responsável pelo monitoramento do Rio Apa, o rio já está 8 metros acima do seu nível normal. Diante das fortes chuvas registradas nos últimos dias e do risco de novos eventos climáticos severos, o prefeito Gabriel Boccia decretou, nesta sexta-feira (11), Estado de Alerta em todo o território municipal.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Barreiras</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Barreiras · BA</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://barreiras.ba.gov.br/natal-que-encanta-prefeitura-de-barreiras-abre-programacao-natalina-com-cultura-musica-e-valorizacao-dos-empreendedores-locais/">Natal que Encanta: Prefeitura de Barreiras abre programação natalina com cultura, música e valorização dos empreendedores locais</a></h3>
 <p class="primeiro-paragrafo">A magia do Natal já tomou conta de Barreiras. Na noite desta sexta-feira (11), a Prefeitura deu início à programação do Natal na Capital do Presente e do Futuro, com o tema “Natal que Encanta, Empreende e Transforma”, na Praça Castro Alves. A abertura reuniu famílias, autoridades, empreendedores e a comunidade em uma noite marcada por apresentações culturais, música e momentos de confraternização.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Cuiabá</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Cuiabá · MT</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://www.cuiaba.mt.gov.br/noticias/prefeitura-de-cuiaba-leva-servicos-publicos-as-familias-do-aguacu-durante-acao-defensoria-ate-voce">Notícias</a></h3>
-<p class="primeiro-paragrafo">Assistência Social, Direitos Humanos e Inclusão / APOIO À POPULAÇÃO</p>    </article>
+<p class="primeiro-paragrafo">Prefeitura de Cuiabá leva serviços públicos às famílias do Aguaçu durante ação “Defensoria até Você”</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Prefeitura de Aracaju</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Prefeitura de Aracaju · SE</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://www.aracaju.se.gov.br/noticias/120962/prefeita-emilia-encerra-primeira-edicao-do-nossa-mesa-ao-lado-de-familias-atendidas-pela-assistencia-social">Prefeita Emília encerra primeira edição do &#39;Nossa Mesa&#39; ao lado de famílias atendidas pela assistência social</a></h3>
 <p class="primeiro-paragrafo">Em clima de celebração e proximidade com a população, a prefeita Emília Corrêa, participou, neste sábado, 12, da última noite do programa Nossa Mesa , iniciativa da Secretaria Municipal da Família e da Assistência Social (Semfas). A ação promove jantares de confraternização e acolhimento para famílias acompanhadas pela rede socioassistencial do município. Em sua primeira edição, o Nossa Mesa…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Prefeitura de Aracaju</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Prefeitura de Aracaju · SE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.aracaju.se.gov.br/noticias/120932/cras-madre-tereza-leva-idosos-assistidos-para-aulas-de-natacao">Cras Madre Tereza leva idosos assistidos para aulas de natação</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Aracaju, por meio da Secretaria Municipal da Família e da Assistência Social (Semfas), promoveu na manhã desta sexta-feira, 11, uma programação diferente para os idosos assistidos pelo Cras Madre Tereza. A ação ocorreu no Tropical Club, localizado no bairro Ponto Novo. A programação contou com aulas de natação e atividade física. A iniciativa buscou fortalecer os vínculos sociais…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Prefeitura de Aracaju</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Prefeitura de Aracaju · SE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.aracaju.se.gov.br/noticias/120922/natal-no-abrigo-sorriso-celebra-afeto-e-fortalecimento-de-vinculos-em-aracaju">Natal no Abrigo Sorriso celebra afeto e fortalecimento de vínculos em Aracaju</a></h3>
 <p class="primeiro-paragrafo">Sorrisos, música, alegria e muita emoção marcaram a celebração natalina das crianças do Abrigo Sorriso, unidade de acolhimento institucional mantida pela Prefeitura de Aracaju, por meio da Secretaria Municipal da Família e da Assistência Social (Semfas). Intitulada ‘Natal Encantado Sorriso’, a programação proporcionou momentos de confraternização, afeto e fortalecimento de vínculos entre os…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Prefeitura de Aracaju</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Prefeitura de Aracaju · SE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.aracaju.se.gov.br/noticias/120956/nossa-mesa-leva-acolhimento-e-confraternizacao-natalina-ao-bairro-17-de-marco">Nossa Mesa leva acolhimento e confraternização natalina ao bairro 17 de Março</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Aracaju, por meio da Secretaria da Assistência Social (Semfas), realizou nesta sexta-feira, 11, mais uma ação do Nossa Mesa. A iniciativa chegou ao terceiro dia no bairro 17 de Março, reforçando o cuidado, a presença nos territórios e a aproximação com as famílias acompanhadas pelo município no período natalino. A ação reuniu cerca de 400 pessoas atendidas e contou com atrações…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Prefeitura de Aracaju</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Prefeitura de Aracaju · SE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.aracaju.se.gov.br/noticias/120924/programa-nossa-mesa-chega-ao-segundo-dia-com-jantar-de-confraternizacao-no-bairro-olaria">Programa &#39;Nossa Mesa&#39; chega ao segundo dia com jantar de confraternização no bairro Olaria</a></h3>
 <p class="primeiro-paragrafo">Famílias acompanhadas pelos serviços da rede socioassistencial de Aracaju participaram, nesta quinta-feira, 10, de uma noite de encontros, música, partilha e acolhimento no bairro Olaria. A programação marcou o segundo dia do programa Nossa Mesa , promovido pela Prefeitura de Aracaju, por meio da Secretaria Municipal da Família e da Assistência Social (Semfas), no Centro de Referência de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Prefeitura de Aracaju</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Prefeitura de Aracaju · SE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.aracaju.se.gov.br/noticias/120942/trilhando-o-futuro-parceria-entre-semfas-e-ciee-prepara-jovens-para-o-mercado-de-trabalho">Trilhando o Futuro: parceria entre Semfas e CIEE prepara jovens para o mercado de trabalho</a></h3>
 <p class="primeiro-paragrafo">A conquista do primeiro emprego representa um importante passo na construção da autonomia e na realização de sonhos. Com o propósito de ampliar oportunidades e preparar adolescentes e jovens para o mercado de trabalho, a Prefeitura de Aracaju, por meio da Secretaria Municipal da Família e da Assistência Social (Semfas), em parceria com o Centro de Integração Empresa-Escola (CIEE), realiza a ação…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/cras-javae-realiza-atividade-de-natal-com-criancas-do-servico-de-convivencia/">Cras Javaé promove atividade de Natal com crianças do Serviço de Convivência</a></h3>
 <p class="primeiro-paragrafo">O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) do Cras Javaé, na região sul de Palmas, realizou nesta quarta-feira, 9, uma atividade especial de Natal com as crianças atendidas pelo serviço. A programação contou com a produção de cartinhas para o Papai Noel, nas quais os participantes puderam escrever ou desenhar os presentes que gostariam de ganhar neste Natal.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/cras-pankararu-realiza-dinamica-de-gratidao-com-pessoas-idosas-do-grupo-de-convivencia/">Cras Pankararu realiza dinâmica de gratidão com pessoas idosas do grupo de convivência</a></h3>
 <p class="primeiro-paragrafo">Dando continuidade ao Percurso IV, ‘Entre sorrisos e histórias’, o grupo de idosos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV) do Cras Pankararu, em Taquaruçu, participou, nesta quinta-feira, 3, da dinâmica ‘Cadeira da Gratidão’. A atividade proporcionou um momento de acolhimento, reflexão e compartilhamento de experiências, incentivando os participantes a reconhecerem motivos…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/creas-de-palmas-encerram-atividades-de-2026-com-sessao-especial-de-cinema-para-familias-acolhidas/">Creas de Palmas realizam sessão especial de cinema para famílias acolhidas</a></h3>
 <p class="primeiro-paragrafo">As famílias acompanhadas pelos Centros de Referência Especializados de Assistência Social (Creas) I e II participaram, nesta sexta-feira-feira, 11, de uma sessão especial de cinema no Espaço Cultural. A atividade marcou o encerramento das ações de 2026 e proporcionou um momento de lazer, diversão e convivência para crianças e adultos, com a exibição do filme Crônicas de Natal.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/criancas-e-pessoas-idosas-constroem-juntos-a-arvore-dos-saberes-no-cras-karaja-ii/">Crianças e pessoas idosas constroem juntos a ‘Árvore dos Saberes’ no Cras Karajá II</a></h3>
 <p class="primeiro-paragrafo">O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) da Pessoa Idosa realizou, nesta quinta-feira, 10, uma atividade intergeracional com o tema ‘Juntos Somos Mais Fortes’, no Centro de Referência de Assistência Social (Cras) Karajá II, na região sul da Capital. A iniciativa buscou aproximar crianças e pessoas idosas, incentivando a convivência entre diferentes gerações.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/defesa-civil-orienta-idosos-sobre-prevencao-de-acidentes-domesticos-no-cras-taquarucu/">Defesa Civil orienta pessoas idosas sobre prevenção de acidentes domésticos no Cras Taquaruçu</a></h3>
 <p class="primeiro-paragrafo">A Defesa Civil Municipal de Palmas realizou, na quinta-feira, 10, uma palestra sobre prevenção de acidentes domésticos para pessoas idosas atendidas pelo Centro de Referência de Assistência Social (Cras) Pankararu, em Taquaruçu. A atividade foi promovida em parceria com a Secretaria Municipal de Desenvolvimento Social (Sedes) e fez parte do Percurso IV – Entre Sorrisos e Histórias.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/tarde-de-forro-e-diversao-movimenta-grupo-do-cras-javae-ll/">Música e brincadeiras movimentam encontro de pessoas idosas no Cras Javaé II</a></h3>
-<p class="primeiro-paragrafo">O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) da Pessoa Idosa realizou, nesta sexta-feira, 11, uma confraternização no Centro de Referência de Assistência Social (Cras) Javaé II, no setor Morada do Sol I, em celebração à valorização da pessoa idosa. Com o objetivo incentivar o protagonismo e a participação social dos integrantes, a programação contou com amigo secreto,…</p>    </article>
+<p class="primeiro-paragrafo">O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) da Pessoa Idosa realizou, nesta sexta-feira, 11, uma confraternização no Centro de Referência de Assistência Social (Cras) Javaé II, no setor Morada do Sol I, em celebração à valorização da pessoa idosa. Com o objetivo incentivar o protagonismo e a participação social dos integrantes, a programação contou com amigo secreto,…</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Surgiu</span>
+    <a class="" href="https://surgiu.com.br/2026/12/12/cras-javae-confraternizacao/">Idosos do Cras Javaé II, em Palmas, fazem confraternização com amigo secreto e forró</a>
+  </li>
+</ul>
+    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/palmas-lanca-manual-para-orientar-identificacao-e-enfrentamento-do-trabalho-infantil/">Palmas lança manual para orientar identificação e enfrentamento do trabalho infantil</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Desenvolvimento Social de Palmas (Sedes), por meio da Comissão Intersetorial das Ações Estratégicas do Programa de Erradicação do Trabalho Infantil (Aepeti), em parceria com o Centro de Apoio Operacional da Infância, Juventude e Educação (Caopije), do Ministério Público do Estado do Tocantins (MPTO), lançou o Manual Intersetorial de Enfrentamento ao Trabalho Infantil. O…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/parceria-entre-prefeitura-de-palmas-e-lbv-entrega-300-cestas-de-alimentos-a-familias-palmenses/">Parceria entre Prefeitura de Palmas e LBV entrega 400 cestas de alimentos a famílias palmenses</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Palmas, por meio da Secretaria Municipal de Desenvolvimento Social (Sedes), e a Legião da Boa Vontade (LBV) iniciaram nesta quarta-feira, 9, a entrega de 400 cestas de alimentos arrecadadas por meio da tradicional campanha da instituição, &#39;Natal Permanente da LBV – Jesus, o Pão Nosso de Cada Dia!&#39;. A iniciativa vai beneficiar moradores da região norte, do Taquari e da região sul…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/pessoas-idosas-aprendem-a-aproveitar-melhor-os-alimentos-em-atividade-no-cras-kraho/">Pessoas idosas aprendem a aproveitar melhor os alimentos em atividade no Cras Krahô</a></h3>
 <p class="primeiro-paragrafo">Na manhã desta quinta-feira, 10, o Serviço de Convivência e Fortalecimento de Vínculos (SCFV) da Pessoa Idosa realizou uma atividade do percurso ‘A vida precisa de espaço’, no Centro de Referência de Assistência Social (Cras) Krahô, localizado na Arse 131 (1304 Sul), em Palmas. A programação contou com a parceria de estudantes de Nutrição da Faculdade Unitop e teve como objetivo orientar os…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/plantao-social-de-palmas-tem-novo-telefone-para-atendimento-as-familias/">Plantão Social de Palmas tem novo telefone para atendimento às famílias</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Desenvolvimento Social de Palmas (Sedes) informa que, a partir desta terça-feira, 8, o número do Plantão Social passa a ser (63) 98133-0668. O serviço é responsável pelo acolhimento emergencial de famílias em situação de risco pessoal e social. Ele oferece atendimentos como auxílio funeral, sepultamento, kit natalidade e passagens de ônibus gratuitas.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/prefeitura-de-palmas-orienta-familias-sobre-acesso-ao-aluguel-social/">Prefeitura de Palmas orienta famílias sobre acesso ao aluguel social</a></h3>
 <p class="primeiro-paragrafo">As famílias em situação de vulnerabilidade social que enfrentam dificuldades para garantir moradia podem solicitar o aluguel social, um benefício, previsto na Lei nº 2.432, de 20 de dezembro de 2018, e regulamentado pelo Decreto nº 2.853, de 28 de janeiro de 2026, que oferece apoio financeiro temporário. O benefício é no valor mensal de R$ 840,42, pelo período de até três meses, com possibilidade…</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Conexão Tocantins · edição de 11/12/2026</span>
+    <span>Conexão Tocantins · TO · edição de 11/12/2026</span>
     <a class="" href="https://conexaoto.com.br/2026/12/10/prefeitura-de-palmas-orienta-familias-sobre-acesso-ao-aluguel-social">Prefeitura de Palmas orienta famílias sobre acesso ao aluguel social</a>
   </li>
 </ul>
     </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/prefeitura-de-palmas-participa-do-mutirao-popruajud-e-reforca-atendimento-a-populacao-em-situacao-de-rua/">Prefeitura de Palmas participa do Mutirão PopRuaJud e reforça atendimento à população em situação de rua</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Desenvolvimento Social de Palmas (Sedes) participou, nesta sexta-feira, 4, da 4ª edição do Mutirão PopRuaJud, promovido pelo Tribunal de Justiça do Tocantins (TJTO), na Escola Municipal de Tempo Integral Padre Josimo Morais Tavares, na Quadra 301 Norte. A iniciativa teve como objetivo garantir direitos e ampliar o acesso a serviços essenciais para pessoas em situação de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/prefeitura-de-palmas-recebe-doacao-de-bicicleta-para-premiacao-do-concurso-das-aepeti/">Prefeitura de Palmas recebe doação de bicicleta para premiação do Concurso das Aepeti</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Palmas, por meio da Secretaria Municipal de Desenvolvimento Social (Sedes), recebeu nesta terça-feira, 8, uma bicicleta doada pela Associação Comercial e Industrial de Palmas (Acipa). A bicicleta será o prêmio do concurso que vai escolher o desenho e o mascote das Ações Estratégicas do Programa de Erradicação do Trabalho Infantil (Aepeti) na Capital.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/programa-apadrinha-palmas-encerra-formacao-de-padrinhos-e-madrinhas-afetivos-com-entrega-de-certificados/">Programa Apadrinha Palmas encerra primeira formação de padrinhos e madrinhas afetivos com entrega de certificados</a></h3>
 <p class="primeiro-paragrafo">A Secretaria Municipal de Desenvolvimento Social de Palmas (Sedes) realizou o último encontro de formação de 2026 do Programa Apadrinha Palmas, marcando a conclusão da etapa preparatória dos participantes interessados no apadrinhamento de crianças e adolescentes acolhidos. A programação contou com a entrega dos certificados e um momento de confraternização com a participação de padrinhos,…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas)</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Palmas (Agência Palmas) · TO</span></div>
       <h3><a class="" href="https://www.palmas.to.gov.br/core/noticias/cras-javae-ii-morada-do-sol-i-da-continuidade-as-acoes-do-scfv-idosos-e-prepara-confraternizacao-de-encerramento/">Valorização da pessoa idosa é tema de programação de Serviço de Convivência e Fortalecimento de Vínculos do Cras Javaé II</a></h3>
 <p class="primeiro-paragrafo">O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) com a Pessoa Idosa do Cras Javaé II, localizado no setor Morada do Sol I, sul de Palmas, deu continuidade, nesta sexta-feira, 4, ao Percurso IV, com a temática ‘Valorização da Pessoa Idosa’. O encontro foi marcado pelos últimos alinhamentos para a confraternização de encerramento das atividades, prevista para o dia 11 de dezembro.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Edenevaldo Alves</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://edenevaldoalves.com.br/comite-da-populacao-em-situacao-de-rua-inscricoes-para-formacao-do-comite-vao-ate-o-dia-21-de-dezembro/">Comitê da População em Situação de Rua: inscrições para formação do comitê vão até o dia 21 de dezembro</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Petrolina, por meio da Secretaria de Assistência Social e Combate à Fome, está com chamamento público aberto para seleção de representantes da sociedade civil que irão compor o Comitê Intersetorial de Acompanhamento e Monitoramento da Política Municipal para a População em Situação de Rua. O prazo para inscrições será até o dia 21 de dezembro.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Portal ABC do ABC</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.abcdoabc.com.br/maua-reforma-dois-cras-investimento-r-1-milhao/">Mauá entrega CRAS reformados com investimento de R$ 1 milhão</a></h3>
+<p class="primeiro-paragrafo">- Publicado: 13/12/2026 14:42</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Folha do ABC</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://folhadoabc.com.br/maua-entrega-revitalizacao-de-mais-dois-cras-neste-fim-de-semana/">Mauá entrega revitalização de mais dois CRAS</a></h3>
+<p class="primeiro-paragrafo">A programação de entregas em comemoração aos 72 anos de Mauá continua neste fim de semana com a revitalização de mais duas unidades do Centro de Referência de Assistência Social (CRAS). Na última terça (08), aniversário da cidade, o prefeito Marcelo Oliveira entregou as melhorias do CRAS Zaíra. Neste sábado (12) foi entregue o CRAS Vila Mercedes e, no domingo (13), será entregue o CRAS Macuco.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Rádio São Francisco 97.7 FM - Anápolis</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://radiosaochico.com.br/prefeitura-alerta-sobre-golpe-envolvendo-vagas-no-cras-em-anapolis/">Prefeitura alerta sobre golpe envolvendo vagas no CRAS em Anápolis</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Anápolis emitiu um alerta à população sobre um golpe que circula nas redes sociais anunciando a abertura de um processo seletivo para os Centros de Referência de Assistência Social (CRAS).</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Notícias da Prefeitura de Anápolis · GO · edição de 11/12/2026</span>
+    <a class="" href="https://www.anapolis.go.gov.br/cuidado-com-o-golpe-processo-seletivo-para-o-cras-e-fake-news/">Cuidado com o golpe: Processo Seletivo para o CRAS é fake news</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>SB Notícias</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://sbnoticias.com.br/noticia/Prefeitura-prorroga-prazo-de-inscricao-e-atualizacao-cadastral-para-moradias-no-bairro-Vila-Rica/233722">Prefeitura prorroga prazo de inscrição e atualização cadastral para moradias no bairro Vila Rica</a></h3>
+<p class="primeiro-paragrafo">Foi prorrogado até 31 de janeiro de 2027, o prazo para inscrição e atualização cadastral das famílias interessadas em participar do processo de seleção das 248 moradias do programa Minha Casa, Minha Vida – Faixa 1, em construção no bairro Vila Rica.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Real News</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://realnews.com.br/webstories/tupancireta-recebeu-unidade-movel-do-cadastro-unico/">Tupanciretã recebeu unidade móvel do Cadastro Único</a></h3>
+<p class="primeiro-paragrafo">O atendimento foi organizado pela Secretaria de Desenvolvimento Social (Sedes) do Rio Grande do Sul para facilitar o acesso a programas de assistência social estaduais e federais.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>LSM Notícias</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://lsmnoticias.com.br/cidades/marica/noticias-de-marica/familias-cras-santa-paula-recebem-alimentos-marica/">Famílias atendidas pelo CRAS recebem alimentos frescos</a></h3>
+<p class="primeiro-paragrafo">LSM – Famílias acompanhadas pelo Centro de Referência de Assistência Social (CRAS) de Santa Paula, em Maricá, receberam caixas com frutas, verduras e temperos cultivados sem o uso de agrotóxicos. A distribuição foi realizada pela Secretaria de Agricultura e Pecuária, em parceria com a Cooperar.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Surgiu</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://surgiu.com.br/2026/12/12/prefeitura-de-pugmil-promove-confraternizacao-para-integrantes-do-grupo-de-idosos-do-cras/">Idosos de Pugmil participam de confraternização do CRAS</a></h3>
+<p class="primeiro-paragrafo">Prefeitura de Pugmil promove confraternização para integrantes do Grupo de Idosos do CRAS</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Surgiu</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://surgiu.com.br/2026/12/12/cras-javae-confraternizacao/">Idosos do Cras Javaé II, em Palmas, fazem confraternização com amigo secreto e forró</a></h3>
+<p class="primeiro-paragrafo">O encontro no Cras Javaé II reuniu o grupo de convivência da pessoa idosa na sexta-feira, 11, no setor Morada do Sol I. Quem quiser participar do serviço pode se cadastrar no Cras mais próximo de casa.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>WH3</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://wh3.com.br/noticia/280918/natal-solidario-entrega-presentes-para-mais-de-700-criancas-em-sao-miguel-do-oeste.html">Natal Solidário entrega presentes para mais de 700 crianças em São Miguel do Oeste</a></h3>
+<p class="primeiro-paragrafo">O Natal Solidário 2026 reuniu crianças e familiares na tarde deste sábado (12), em São Miguel do Oeste, para uma programação especial de confraternização, diversão e entrega de presentes.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>BETIM ONLINE</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.betimonline.com/index.php/noticias/prefeitura-de-betim-orienta-familias-a-atualizarem-o-cadastro-unico-para-garantir-a-continuidade-do-bolsa-familia">Prefeitura de Betim orienta famílias a atualizarem o Cadastro Único para garantir a continuidade do Bolsa Família</a></h3>
+<p class="primeiro-paragrafo">A Prefeitura de Betim reforça a orientação para que os beneficiários do Programa Bolsa Família mantenham os dados do Cadastro Único (CadÚnico) sempre atualizados. A medida é fundamental para garantir a continuidade do repasse mensal sem interrupções, assegurando mais estabilidade e tranquilidade no orçamento doméstico das famílias em situação de vulnerabilidade.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Notícias da Prefeitura de Betim · MG · edição de 11/12/2026</span>
+    <a class="" href="https://www.betim.mg.gov.br/portal/noticias/0/3/15910/prefeitura-de-betim-orienta-familias-a-atualizarem-o-cadastro-unico-para-garantir-a-continuidade-do-bolsa-familia">Prefeitura de Betim orienta famílias a atualizarem o Cadastro Único para garantir a continuidade do Bolsa Família</a>
+  </li>
+</ul>
+    </article>
   </section>
   <section class="secao" id="estendido" data-secao>
     <h2>Cadastro Único e benefícios</h2>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-13">13/12/2026</time></div>
-      <h3><a class="" href="https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml">BPC: Ajuste fiscal muda regras para concessão por decisão judicial</a></h3>
-<p class="primeiro-paragrafo">Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 resultou de decisão judicial.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Amazonas (D24AM)</span><time datetime="2026-12-13">13/12/2026</time></div>
-      <h3><a class="" href="https://d24am.com/economia/bolsa-familia-chega-a-1902-milhoes-de-familias-brasileiras-em-dezembro/">Bolsa Família chega a 19,02 milhões de famílias brasileiras em dezembro</a></h3>
-<p class="primeiro-paragrafo">Brasília – O Bolsa Família chega a 19,02 milhões de famílias em todo o país em dezembro, alcançando 48,8 milhões de pessoas. Com investimento de R$ 14,8 bilhões do Governo Federal, o benefício médio é de R$ 782,99 por família.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+      <h3><a class="" href="https://g1.globo.com/google/amp/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml">BPC: Ajuste fiscal muda regras para concessão por decisão judicial</a></h3>
+<p class="primeiro-paragrafo">PEC das contas públicas é promulgada</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Correio do Estado · edição de 11/12/2026</span>
-    <a class="" href="https://correiodoestado.com.br/cidades/2026/12/11/bolsa-familia-injeta-r-151-milhoes-na-economia-de-ms-em-dezembro.html">Bolsa Família injeta R$ 151 milhões na economia de MS em dezembro</a>
+    <span>avozdocampo</span>
+    <a class="" href="https://avozdocampo.com/economia/bpc-ajuste-fiscal-muda-regras-para-concessao-por-decisao-judicial/">BPC: Ajuste fiscal muda regras para concessão por decisão judicial</a>
   </li>
 </ul>
     </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>MidiaNews</span><time datetime="2026-12-13">13/12/2026</time></div>
-      <h3><a class="" href="https://www.midianews.com.br/cotidiano/governo-lula-gasta-mais-com-beneficios-do-que-com-prevencao-a-transtorno-mental/536503">Governo Lula gasta mais com benefícios do que com prevenção a transtorno mental</a></h3>
-<p class="primeiro-paragrafo">O governo federal gastou em 2025 cerca de 63 vezes mais pagando benefícios do que com políticas de prevenção e promoção da saúde mental.</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>A Tarde</span><time datetime="2026-12-13">13/12/2026</time></div>
-      <h3><a class="" href="https://atarde.com.br/politica/oab-questiona-mudancas-nos-precatorios-e-inss-ao-stf-1412509">OAB questiona mudanças nos precatórios e INSS ao STF</a></h3>
-<p class="primeiro-paragrafo">O Conselho Federal da Ordem dos Advogados do Brasil (OAB) acionou o Supremo Tribunal Federal (STF) no último sábado, 12, para contestar trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira, 11. A entidade questiona, entre outras determinações, as mudanças nas normas de pagamento de precatórios.A contestação também envolveu os processos judiciais referentes a concessão ou…</p><ul class="relacionadas" aria-label="Matérias relacionadas">
-  <li>
-    <span>g1</span>
-    <a class="" href="https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml">Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias</a>
-  </li>
-</ul>
-    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal da Cidade (JC)</span><time datetime="2026-12-13">13/12/2026</time></div>
-      <h3><a class="" href="https://sampi.net.br/franca/noticias/3025067/opiniao/2026/12/pentefino-do-inss-os-bilhoes-que-o-governo-quer-economizar">Pente-fino do INSS: os bilhões que o governo quer economizar</a></h3>
-<p class="primeiro-paragrafo">Por quanto tempo você conseguiria pagar suas contas, comprar seus medicamentos e colocar comida dentro de casa se, de uma hora para outra, deixasse de receber o seu benefício do INSS?</p>    </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml">Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias</a></h3>
-<p class="primeiro-paragrafo">O Conselho Federal da Ordem dos Advogados do Brasil (OAB) entrou neste sábado (12) com uma ação no Supremo Tribunal Federal (STF) questionando trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira (11).</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Amapá</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.diariodoamapa.com.br/cadernos/cidades/especialista-explica-nova-emenda-de-ajuste-fiscal-que-restringe-acesso-ao-beneficio-de-prestacao-continuada/">Especialista explica nova emenda de ajuste fiscal que restringe acesso ao Benefício de Prestação Continuada</a></h3>
-<p class="primeiro-paragrafo">Douglas Lima</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Massa!</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://jornalmassa.com.br/servicos/inss-oferece-586-vagas-para-mutirao-na-bahia-neste-fim-de-semana-1350639">INSS oferece 586 vagas para mutirão na Bahia neste fim de semana</a></h3>
-<p class="primeiro-paragrafo">O Instituto Nacional do Seguro Social (INSS) e o Ministério da Previdência Social (MPS) oferece 586 vagas para o atendimento do mutirão que realizará avaliações sociais e perícia médicas neste fim de semana. O evento ocorrerá nas cidades de Feira de Santana e Salvador, e se estende até o domingo (13).</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+<p class="primeiro-paragrafo">O Conselho Federal da Ordem dos Advogados do Brasil (OAB) entrou neste sábado (12) com uma ação no Supremo Tribunal Federal (STF) questionando trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira (11).</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Rondônia Dinâmica · edição de 12/12/2026</span>
-    <a class="" href="https://www.rondoniadinamica.com/noticias/2026/12/mutirao-do-inss-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13,260919.shtml">Mutirão do INSS oferece mais de 7 mil vagas neste fim de semana (12 e 13)</a>
+    <span>A Tarde · BA</span>
+    <a class="" href="https://atarde.com.br/politica/oab-questiona-mudancas-nos-precatorios-e-inss-ao-stf-1412509">OAB questiona mudanças nos precatórios e INSS ao STF</a>
   </li>
-</ul>
-    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal da Manhã</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://arede.info/cotidiano/699210/nova-regra-do-inss-pode-suspender-pagamento-de-atrasados-mesmo-apos-decisao-judicial">Nova regra do INSS pode suspender pagamento de atrasados mesmo após decisão judicial</a></h3>
-<p class="primeiro-paragrafo">Nova regra do INSS pode suspender pagamento de atrasados mesmo após decisão judicial</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opção</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.jornalopcao.com.br/ultimas-noticias/veja-quanto-deve-ser-o-salario-minimo-em-2027-904627/">Salário mínimo deve subir para R$ 1.743 em 2027 com alta de 7,5%</a></h3>
-<p class="primeiro-paragrafo">Veja quanto deve ser o salário mínimo em 2027</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>O Mossoroense · edição de 12/12/2026</span>
-    <a class="" href="https://omossoroense.com.br/salario-minimo-sobe-para-r-1-743-em-2027/">Salário mínimo sobe para R$ 1.743 em 2027</a>
+    <span>O Republicano</span>
+    <a class="" href="https://www.orepublicano.com.br/noticias/10305/oab-aciona-o-supremo-para-derrubar-regras-do-inss-na-pec-do-ajuste">OAB aciona o Supremo para derrubar regras do INSS na PEC do ajuste</a>
   </li>
 </ul>
     </article>
     <article class="linha" data-noticia>
       <div class="origem"><span>Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-um-caminho-de-esperanca-um-futuro-de-possibilidades">Bolsa Família: um caminho de esperança, um futuro de possibilidades</a></h3>
-<p class="primeiro-paragrafo">O BRASIL CRESCE COM A GENTE</p>    </article>
+<p class="primeiro-paragrafo">“O Bolsa Família significa esperança para mim.” É assim que Mônica da Silva, de 53 anos, moradora de Sabará, em Minas Gerais, define a importância do programa em sua vida. Cozinheira de profissão, ela mora com a filha de 26 anos e dois netos e está entre as beneficiárias atendidas pela Regra de Proteção do Bolsa Família.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Agência Belém</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Acre Agora · AC</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://acreagora.com/2026/12/13/acre-tem-1806-mil-criancas-e-adolescentes-com-adicionais-do-bolsa-familia-em-dezembro/">Acre tem 180,6 mil crianças e adolescentes com adicionais do Bolsa Família em dezembro</a></h3>
+<p class="primeiro-paragrafo">Pelo menos 180.674 crianças e adolescentes integram os grupos beneficiados pelos adicionais do Bolsa Família no Acre em dezembro de 2026. Desse total, 68.168 têm até seis anos e outros 112.506 estão na faixa dos sete aos 18 anos.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Amazonas (D24AM) · AM</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://d24am.com/politica/bpc-beneficios-sociais-e-salarios-saiba-o-que-muda-com-a-pec-do-ajuste-fiscal/">BPC, benefícios sociais e salários: saiba o que muda com a PEC do ajuste fiscal</a></h3>
+<p class="primeiro-paragrafo">Brasília – A PEC do ajuste fiscal (Proposta de Emenda à Constituição 26/26) cria regras mais rígidas para o acesso ao Benefício de Prestação Continuada (BPC) por idosos e pessoas com deficiência de baixa renda.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Diário PcD</span>
+    <a class="" href="https://diariopcd.com.br/brasil-determina-novo-retrocesso-no-bpc-em-nome-do-ajuste-fiscal-idosos-e-pessoas-com-deficiecia-pagam-a-conta/">Brasil determina novo retrocesso no BPC: em nome do Ajuste Fiscal, idosos e pessoas com deficiêcia pagam a conta</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Folha Vitória · ES</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.folhavitoria.com.br/economia/bolsa-familia-inss-e-bpc-vao-exigir-biometria-em-2027-veja-como-cadastrar/">Biometria será exigida para Bolsa Família e INSS em 2027; entenda</a></h3>
+<p class="primeiro-paragrafo">Favorite o Folha Vitória no Google</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Amazonas (D24AM) · AM</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://d24am.com/economia/bolsa-familia-chega-a-1902-milhoes-de-familias-brasileiras-em-dezembro/">Bolsa Família chega a 19,02 milhões de famílias brasileiras em dezembro</a></h3>
+<p class="primeiro-paragrafo">Brasília – O Bolsa Família chega a 19,02 milhões de famílias em todo o país em dezembro, alcançando 48,8 milhões de pessoas. Com investimento de R$ 14,8 bilhões do Governo Federal, o benefício médio é de R$ 782,99 por família.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Capital News · MS</span>
+    <a class="" href="https://www.capitalnews.com.br/politica-e-poder/executivo/bolsa-familia-injeta-r-151-milhoes-em-mato-grosso-do-sul/451551">Bolsa Família injeta R$ 151 milhões em Mato Grosso do Sul</a>
+  </li>
+  <li>
+    <span>Correio do Estado · MS · edição de 11/12/2026</span>
+    <a class="" href="https://correiodoestado.com.br/cidades/2026/12/11/bolsa-familia-injeta-r-151-milhoes-na-economia-de-ms-em-dezembro.html">Bolsa Família injeta R$ 151 milhões na economia de MS em dezembro</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Zero Hora · RS</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/bolsa-familia-comeca-a-ser-paga-nesta-quinta-feira-veja-calendario-cmxheisc5015t0165a4eisrq8.html">Bolsa Família começa a ser paga nesta quinta-feira; veja calendário</a></h3>
+<p class="primeiro-paragrafo">Os depósitos começam para beneficiários com número de identificação social (NIS) de final 1. Nesta sexta-feira (11), recebem aqueles com NIS de final 2. Já os inscritos com finais 3, 4, 5, 6, 7, 8, 9 e 0 terão o dinheiro liberado na próxima segunda-feira (14). Veja o calendário abaixo.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Minas Informa · MG</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://minasinforma.com/bolsa-familia-dezembro-2026-minas-gerais-pagamento-unificado/">Bolsa Família de dezembro atende 1,4 milhão em Minas</a></h3>
+<p class="primeiro-paragrafo">⏱️ Tempo de leitura: 4 minutos</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>O Girassol · TO · edição de 11/12/2026</span>
+    <a class="" href="https://ogirassol.com.br/acao-social/pagamento-do-bolsa-familia-para-mais-de-138-mil-familias-no-tocantins-comecou-nessa-quinta-feira-10/">• Pagamento do Bolsa Família para mais de 138 mil famílias no Tocantins começou nessa quinta-feira, 10</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Capital News · MS</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.capitalnews.com.br/politica-e-poder/executivo/bolsa-familia-injeta-r-151-milhoes-em-mato-grosso-do-sul/451551">Bolsa Família injeta R$ 151 milhões em Mato Grosso do Sul</a></h3>
+<p class="primeiro-paragrafo">Lyon Santos/ MDS</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Notícia Toda Hora · GO</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://noticiatodahora.com.br/bolsa-familia-movimenta-r-354-milhoes-em-goias/">Bolsa Família movimenta R$ 354 milhões em Goiás</a></h3>
+<p class="primeiro-paragrafo">Mais de 450 mil famílias dos 246 municípios goianos receberam, nesta quinta-feira (10), o pagamento do Bolsa Família referente a dezembro. O repasse do Governo Federal soma R$ 354 milhões, com benefício médio de R$ 790,10 por família. Neste mês, o pagamento foi unificado, independentemente do final do Número de Identificação Social (NIS).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Alma Preta Jornalismo · MG</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://almapreta.com.br/sessao/cotidiano/desemprego-problemas-familiares-populacao-situacao-rua/">Desemprego e problemas familiares estão entre os fatores que mais levam brasileiros a viver nas ruas</a></h3>
+<p class="primeiro-paragrafo">O Brasil chegou, em 2026, a 388.855 pessoas em situação de rua inscritas no Cadastro Único (CadÚnico), número mais de 17 vezes superior ao de 2013. Atrás desse crescimento estão fatores que se combinam: a exclusão econômica — que inclui desemprego, perda de moradia e dificuldades ligadas ao trabalho — foi citada por 54% das pessoas nessa condição, enquanto a fragilização ou ruptura de vínculos…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>MidiaNews · MT</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.midianews.com.br/amp/cotidiano/governo-lula-gasta-mais-com-beneficios-do-que-com-prevencao-a-saude-mental/536503">Governo Lula gasta mais com benefícios do que com prevenção à saúde mental</a></h3>
+<p class="primeiro-paragrafo">Ministério diz que investimento na rede de atendimento Raps cresceu 53%</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Plantão Brasil</span>
+    <a class="" href="https://www.plantaobrasil.net/noticias/168820-desequilibrio-no-orcamento-uniao-gasta-63-vezes-mais-com-auxilios-do-que-com-prevencao-em-saude-mental">Desequilíbrio no orçamento: União gasta 63 vezes mais com auxílios do que com prevenção em saúde mental</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agora MT · MT</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.agoramt.com.br/2026/12/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027/">Governo propõe incluir Desenrola, Pé-de-Meia e Pix MEI no Orçamento de 2027</a></h3>
+<p class="primeiro-paragrafo">O governo federal encaminhou ao Congresso Nacional uma proposta de alteração no PLOA (Projeto de Lei Orçamentária Anual) de 2027 que prevê a destinação de R$ 26,7 bilhões adicionais para a ampliação do Bolsa Família, uma nova etapa do Desenrola Brasil e a implementação dos programas Pé-de-Meia Universitário e Pix MEI.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>CNN Brasil · edição de 11/12/2026</span>
+    <a class="" href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027/">Governo propõe incluir Desenrola, Pé-de-Meia e Pix MEI no Orçamento de 2027</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>A Tarde · BA</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://atarde.com.br/politica/oab-questiona-mudancas-nos-precatorios-e-inss-ao-stf-1412509">OAB questiona mudanças nos precatórios e INSS ao STF</a></h3>
+<p class="primeiro-paragrafo">O Conselho Federal da Ordem dos Advogados do Brasil (OAB) acionou o Supremo Tribunal Federal (STF) no último sábado, 12, para contestar trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira, 11. A entidade questiona, entre outras determinações, as mudanças nas normas de pagamento de precatórios.A contestação também envolveu os processos judiciais referentes a concessão ou…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal da Cidade (JC) · SP</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://sampi.net.br/franca/noticias/3025067/opiniao/2026/12/pentefino-do-inss-os-bilhoes-que-o-governo-quer-economizar">Pente-fino do INSS: os bilhões que o governo quer economizar</a></h3>
+<p class="primeiro-paragrafo">Por quanto tempo você conseguiria pagar suas contas, comprar seus medicamentos e colocar comida dentro de casa se, de uma hora para outra, deixasse de receber o seu benefício do INSS?</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Amapá · AP</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.diariodoamapa.com.br/cadernos/cidades/especialista-explica-nova-emenda-de-ajuste-fiscal-que-restringe-acesso-ao-beneficio-de-prestacao-continuada/">Especialista explica nova emenda de ajuste fiscal que restringe acesso ao Benefício de Prestação Continuada</a></h3>
+<p class="primeiro-paragrafo">O Benefício de Prestação Continuada (BPC/LOAS) é um benefício assistencial garantido pela Constituição que assegura o pagamento de um salário mínimo mensal a idosos a partir de 65 anos e a pessoas com deficiência de qualquer idade em situação de vulnerabilidade social. Promulgada pelo Congresso Nacional como parte do pacote de ajuste fiscal do governo federal, a Emenda Constitucional (decorrente…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Massa! · BA</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://jornalmassa.com.br/servicos/inss-oferece-586-vagas-para-mutirao-na-bahia-neste-fim-de-semana-1350639">INSS oferece 586 vagas para mutirão na Bahia neste fim de semana</a></h3>
+<p class="primeiro-paragrafo">O Instituto Nacional do Seguro Social (INSS) e o Ministério da Previdência Social (MPS) oferece 586 vagas para o atendimento do mutirão que realizará avaliações sociais e perícia médicas neste fim de semana. O evento ocorrerá nas cidades de Feira de Santana e Salvador, e se estende até o domingo (13).</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Rondônia Dinâmica · RO · edição de 12/12/2026</span>
+    <a class="" href="https://www.rondoniadinamica.com/noticias/2026/12/mutirao-do-inss-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13,260919.shtml">Mutirão do INSS oferece mais de 7 mil vagas neste fim de semana (12 e 13)</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal da Manhã · PR</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://arede.info/cotidiano/699210/nova-regra-do-inss-pode-suspender-pagamento-de-atrasados-mesmo-apos-decisao-judicial">Nova regra do INSS pode suspender pagamento de atrasados mesmo após decisão judicial</a></h3>
+<p class="primeiro-paragrafo">A nova regra do ajuste fiscal pode alterar o pagamento de valores atrasados do Instituto Nacional do Seguro Social (INSS), inclusive em processos nos quais o segurado já venceu uma ação judicial. A mudança está prevista na Emenda Constitucional 143/2026, promulgada pelo Congresso Nacional na sexta-feira (11), e estabelece mecanismos de reanálise de benefícios previdenciários e assistenciais.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Opção · GO</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.jornalopcao.com.br/ultimas-noticias/veja-quanto-deve-ser-o-salario-minimo-em-2027-904627/">Salário mínimo deve subir para R$ 1.743 em 2027 com alta de 7,5%</a></h3>
+<p class="primeiro-paragrafo">O salário mínimo deve passar dos atuais R$ 1.621 para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste de R$ 122 representa uma alta de aproximadamente 7,5% e foi confirmado pelo Ministério do Planejamento e Orçamento após a divulgação da inflação de novembro pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta sexta-feira, 11.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>O Mossoroense · RN · edição de 12/12/2026</span>
+    <a class="" href="https://omossoroense.com.br/salario-minimo-sobe-para-r-1-743-em-2027/">Salário mínimo sobe para R$ 1.743 em 2027</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Cruzeiro do Sul · SP</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.jornalcruzeiro.com.br/trends/2026/12/769577-trabalho-temporario-causa-a-perda-do-bolsa-familia.html">Trabalho temporário causa a perda do Bolsa Família?</a></h3>
+<p class="primeiro-paragrafo">Receber rendimentos extras por atividades sazonais não resulta na exclusão automática do Bolsa Família, conforme declaração feita pelo ministro Wellington Dias. O titular da pasta do Desenvolvimento e Assistência Social afirmou que o aumento pontual nos ganhos dos beneficiários não compromete o acesso ao auxílio governamental.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Folha de Pernambuco · PE · edição de 11/12/2026</span>
+    <a class="" href="https://www.folhape.com.br/economia/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro/528983/">Trabalho temporário não implica perda do Bolsa Família, diz ministro</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agência Belém · PA</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://agencia.belem.pa.gov.br/belem-para-todos-oferta-servicos-gratuitos-a-300-pessoas-no-jurunas/">Belém Pra Todos oferta serviços gratuitos a 300 pessoas no Jurunas</a></h3>
 <p class="primeiro-paragrafo">Moradores do bairro do Jurunas contaram com uma manhã de atendimentos gratuitos voltados à cidadania, à saúde e à assistência social neste sábado (12). Mais de 300 pessoas foram atendidas em mais uma edição do projeto Belém Pra Todos, promovido pela Prefeitura de Belém, por meio da Secretaria Municipal de Direitos Humanos (Sedh). A ação ocorreu das 8h às 12h, na Escola Municipal Professor Miguel…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Poder Paraíba</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://poderparaiba.com.br/ajuste-fiscal-altera-regras-do-bpc-e-endurece-acesso-pela-via-judicial/">Ajuste fiscal altera regras do BPC e endurece acesso pela via judicial</a></h3>
+<p class="primeiro-paragrafo">Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 foi liberado por decisão da Justiça. Segundo dados do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), 22,6% das concessões registradas entre janeiro e novembro ocorreram por determinação judicial.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Diário de São Paulo</span>
+    <a class="" href="https://spdiario.com.br/noticias/economia/ajuste-fiscal-restringe-concessao-judicial-de-beneficios-sociais-e-do-bpc.html">Ajuste fiscal restringe concessão judicial de benefícios sociais e do BPC</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário de São Paulo</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://spdiario.com.br/noticias/economia/ajuste-fiscal-restringe-concessao-judicial-de-beneficios-sociais-e-do-bpc.html">Ajuste fiscal restringe concessão judicial de benefícios sociais e do BPC</a></h3>
+<p class="primeiro-paragrafo">Larissa Viana Publicado em 13/12/2026, às 13h28</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agência GBC</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://agenciagbc.com/2026/12/13/aposentadoria-do-inss-e-bpc-entram-na-mira-de-novas-regras-da-pec-do-ajuste-fiscal/">Aposentadoria do INSS e BPC entram na mira de novas regras da PEC do ajuste fiscal</a></h3>
+<p class="primeiro-paragrafo">A aposentadoria do INSS, as pensões e o Benefício de Prestação Continuada (BPC) estão entre os assuntos envolvidos na nova etapa do pacote de ajuste fiscal do governo federal. A Proposta de Emenda à Constituição (PEC) 26/2026 estabelece mecanismos para controlar despesas públicas e aperfeiçoar a fiscalização dos benefícios previdenciários e assistenciais.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Congresso em Foco · DF · edição de 11/12/2026</span>
+    <a class="" href="https://www.congressoemfoco.com.br/noticia/132384/camara-aprova-em-1-turno-texto-base-da-pec-que-corta-gastos-e-emendas">Câmara aprova em 1º turno texto-base da PEC que corta gastos e emendas</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>avozdocampo</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://avozdocampo.com/economia/bpc-ajuste-fiscal-muda-regras-para-concessao-por-decisao-judicial/">BPC: Ajuste fiscal muda regras para concessão por decisão judicial</a></h3>
+<p class="primeiro-paragrafo">Segundo técnicos do governo ouvidos pelo g1, a judicialização do BPC é elevada e a razão para isso é a diferença entre os critérios utilizados pelo Executivo e pelo Poder Judiciário para conceder o benefício.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Surgiu</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://surgiu.com.br/2026/12/13/bolsa-familia-dezembro-calendario-unificado/">Bolsa Família dezembro unificado com piso de R$ 691</a></h3>
+<p class="primeiro-paragrafo">Bolsa Família de dezembro segue no calendário unificado com piso de R$ 691 por família</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Extra · edição de 11/12/2026</span>
+    <a class="" href="https://extra.globo.com/economia/noticia/2026/12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-para-todos-os-beneficiarios-nesta-quinta-feira.ghtml">Caixa paga parcela do Bolsa Família de dezembro para todos os beneficiários nesta quinta-feira</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Plantão Brasil</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.plantaobrasil.net/noticias/168820-desequilibrio-no-orcamento-uniao-gasta-63-vezes-mais-com-auxilios-do-que-com-prevencao-em-saude-mental">Desequilíbrio no orçamento: União gasta 63 vezes mais com auxílios do que com prevenção em saúde mental</a></h3>
+<p class="primeiro-paragrafo">O governo federal destinou, em 2025, R$ 21,2 bilhões para o pagamento de benefícios do INSS relacionados a transtornos mentais, como depressão, ansiedade e esquizofrenia. O montante, que engloba auxílios, aposentadorias e o Benefício de Prestação Continuada (BPC), é 63 vezes superior aos R$ 330 milhões investidos em ações de prevenção e promoção da saúde mental no mesmo período.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Agência GBC</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://agenciagbc.com/2026/12/13/governo-esclarece-duvidas-sobre-pix-para-mei-valores-do-bolsa-familia-e-suspensao-da-cnh/">Governo esclarece dúvidas sobre PIX para MEI, valores do Bolsa Família e suspensão da CNH</a></h3>
+<p class="primeiro-paragrafo">O Pix de R$ 5 mil para MEI é uma iniciativa prevista pelo Governo Federal para apoiar pequenos empreendedores, mas ainda não está disponível para solicitação. O programa está em fase de estruturação e tem previsão de começar em 2027.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Republicano</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.orepublicano.com.br/noticias/10305/oab-aciona-o-supremo-para-derrubar-regras-do-inss-na-pec-do-ajuste">OAB aciona o Supremo para derrubar regras do INSS na PEC do ajuste</a></h3>
+<p class="primeiro-paragrafo">undefined</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>A Crítica de Campo Grande</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://acritica.net/justica/oab-stf-adi-emenda-143-precatorios-bpc-ajuste-fiscal/">OAB vai ao STF contra suspensão de precatórios e mudanças no BPC da emenda do ajuste fiscal</a></h3>
+<p class="primeiro-paragrafo">Siga A Crítica de Campo Grande no Google</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Jornal Brasília Capital</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://bsbcapital.com.br/reforma-fiscal-beneficios-sociais-e-decisoes-judiciais-em-foco/">Reforma Fiscal: Benefícios Sociais e Decisões Judiciais em Foco</a></h3>
+<p class="primeiro-paragrafo">**Data e Hora Atual:** 13/12/2026, 09:06:12</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Ciberjornal</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://ciberjornal.com.br/aparecida-de-goiana-ultimas-noticias/saude-de-aparecida-alerta-beneficiarios-do-bolsa-familia-para-atualizacao-do-acompanhamento-ate-16-de-janeiro/308955/">Saúde de Aparecida alerta beneficiários do Bolsa Família para atualização do acompanhamento até 16 de janeiro</a></h3>
+<p class="primeiro-paragrafo">Na gestão do prefeito Leandro Vilela, Aparecida já acompanhou 14.395 beneficiários na segunda vigência de 2026. Secretaria de Saúde orienta famílias que ainda não realizaram o procedimento a procurar uma UBS para regularizar a situação dentro do prazo</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Notícias da Prefeitura de Aparecida de Goiânia · GO · edição de 11/12/2026</span>
+    <a class="" href="https://aparecida.go.gov.br/saude-de-aparecida-alerta-beneficiarios-do-bolsa-familia-para-atualizacao-do-acompanhamento-ate-16-de-janeiro">Saúde de Aparecida alerta beneficiários do Bolsa Família para atualização do acompanhamento até 16 de janeiro</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Mais Minas</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://maisminas.com.br/oportunidades/sistema-do-cadunico-volta-as-7h-de-segunda-e-familias-de-tres-grupos-da-revisao-ja-perderam-o-prazo-de-10-de-dezembro/">Sistema do CadÚnico volta às 7h de segunda, e famílias de três grupos da revisão já perderam o prazo de 10 de dezembro</a></h3>
+<p class="primeiro-paragrafo">O sistema do Cadastro Único para Programas Sociais, o CadÚnico, volta às 7h desta segunda-feira, 14 de dezembro. A parada começou às 19h de quinta-feira, 10 de dezembro, para a extração mensal da base.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>iG Economia</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://economia.ig.com.br/2026-12-13/trabalho-temporario-nao-cancela-bolsa-familia-automaticamente.html">Trabalho temporário não cancela Bolsa Família automaticamente</a></h3>
+<p class="primeiro-paragrafo">Conseguir um emprego temporário ou fazer um bico para aumentar a renda da família não significa, obrigatoriamente, perder o Bolsa Família . Isso pois o programa conta com a chamada Regra de Proteção, que permite a continuidade de parte do benefício mesmo quando a renda familiar aumenta.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Imirante.com (O Estado do Maranhão) · MA · edição de 11/12/2026</span>
+    <a class="" href="https://imirante.com/noticias/brasil/2026/12/10/ipolitica-renda-temporaria-nao-implica-perda-automatica-bolsa-familia-ministro">Renda temporária não implica perda automática do Bolsa Família, diz ministro</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário PcD</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://diariopcd.com.br/brasil-determina-novo-retrocesso-no-bpc-em-nome-do-ajuste-fiscal-idosos-e-pessoas-com-deficiecia-pagam-a-conta/">Brasil determina novo retrocesso no BPC: em nome do Ajuste Fiscal, idosos e pessoas com deficiêcia pagam a conta</a></h3>
+<p class="primeiro-paragrafo">PEC aprovada em tempo recorde pela Câmara e promulgada em 11 de dezembro restringe critérios de acesso ao Benefício de Prestação Continuada, dificulta a atuação da Justiça e reacende o alerta sobre a retirada de direitos de quem mais precisa da proteção do Estado.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>www.brasileirao.com.br</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.brasileirao.com.br/salario-minimo-2027-inss-pis-pasep">Salário mínimo de R$ 1.743 em 2027 altera INSS, BPC e PIS/Pasep</a></h3>
+<p class="primeiro-paragrafo">O salário mínimo 2027 será de R$ 1.743 em todo o Brasil a partir de 1º de janeiro, conforme confirmação após a divulgação do INPC de novembro pelo IBGE. O novo piso nacional representa alta de R$ 122 sobre os R$ 1.621 vigentes em 2026 e impacta diretamente benefícios do INSS, BPC e abono salarial.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Extra · edição de 11/12/2026</span>
+    <a class="" href="https://extra.globo.com/economia/noticia/2026/12/salario-minimo-deve-subir-para-r-1743-em-2027-veja-o-que-muda-no-inss-no-pispasep-e-no-mei.ghtml">Salário mínimo deve subir para R$ 1.743 em 2027: veja o que muda no INSS, no PIS/Pasep e no MEI</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Plantão Brasil</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.plantaobrasil.net/noticias/168731-wellington-dias-desmente-mito-sobre-bolsa-familia-e-destaca-forca-do-trabalho-popular">Wellington Dias desmente mito sobre Bolsa Família e destaca força do trabalho popular</a></h3>
+<p class="primeiro-paragrafo">Ministro rebate críticas de que auxílio desestimula o emprego, revelando que beneficiários ocuparam a vasta maioria das vagas formais criadas em 2026 e detalhando avanços na proteção social.</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário do Estado</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://diariodoestadogo.com.br/wellington-dias-revela-impacto-do-bolsa-familia-em-empregos/">Wellington Dias revela impacto do Bolsa Família em empregos</a></h3>
+<p class="primeiro-paragrafo">Wellington Dias (PI) — O ministro do Desenvolvimento Social, Wellington Dias, provocou agitação ao afirmar que 85% das vagas de emprego no Brasil são ocupadas por beneficiários do Bolsa Família. Essa declaração, além de impactante, reflete um olhar crítico sobre a realidade do emprego no país, com informações que circulam rapidamente nos corredores do governo.</p>    </article>
   </section>
   <section class="secao" id="mds" data-secao>
     <h2>MDS</h2>
     <article class="linha" data-noticia>
       <div class="origem"><span>Consea</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/consea-nacional-inicia-processo-continuado-de-formacao-para-fortalecer-atuacao-dos-conselhos">Consea Nacional inicia processo continuado de formação para fortalecer atuação dos Conselhos</a></h3>
-<p class="primeiro-paragrafo">OFICINA PREPARATÓRIA</p>    </article>
+<p class="primeiro-paragrafo">A Secretaria-Executiva do Conselho Nacional de Segurança Alimentar e Nutricional (Consea) promoveu a Oficina Preparatória para Formação de Conselheiras (os) dos Conseas Estaduais – Conhecer, contribuir e pactuar. Realizada na Escola Nacional de Administração Pública (Enap), em Brasília, no dia 23 de novembro, a atividade reuniu presidentas, presidentes e representantes dos Conselhos Estaduais de…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Consea</span></div>
-      <h3><a class="" href="https://www.gov.br/secretariageral/pt-br/noticias/2026/marco/consea-reforca-papel-do-controle-social-na-abertura-da-capacitacao-do-protocolo-brasil-sem-fome">Consea reforça papel do controle social na abertura da capacitação do Protocolo Brasil Sem Fome</a></h3>
+      <div class="origem"><span>O Cafezinho · PA</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://www.ocafezinho.com/2026-12-13/500-agricultores-do-para-aprendem-a-vender-sementes-crioulas-ao-governo/">500 agricultores do Pará aprendem a vender sementes crioulas ao governo</a></h3>
+<p class="primeiro-paragrafo">O superintendente regional substituto da Companhia Nacional de Abastecimento, a Conab, no Pará, Raimundo Nonato, conduziu na sexta-feira, 11 de dezembro, uma oficina sobre mercados institucionais para cerca de 500 agricultores em Igarapé-Açu. Ele detalhou as modalidades do Programa de Aquisição de Alimentos, o PAA, e do Programa Nacional de Alimentação Escolar, o PNAE, com foco na compra de…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Marília Notícia</span><time datetime="2026-12-13">13/12/2026</time></div>
+      <h3><a class="" href="https://marilianoticia.com.br/mariliaeregiao/ceagesp-doa-55-toneladas-de-alimentos-ao-fundo-social-de-marilia/">Ceagesp doa 5,5 toneladas de alimentos ao Fundo Social de Marília</a></h3>
+<p class="primeiro-paragrafo">Siga Marília Notícia no Google</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Notícias da Prefeitura de Marília · SP · edição de 11/12/2026</span>
+    <a class="" href="https://www.marilia.sp.gov.br/portal/noticias/0/3/17949/fundo-social-recebe-doacao-de-55-toneladas-de-alimentos-nao-pereciveis-da-ceagesp-de-marilia">Fundo Social recebe doação de 5,5 toneladas de alimentos não perecíveis da Ceagesp de Marília</a>
+  </li>
+</ul>
+    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>98fmNews</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://98fmnews.com.br/gas-do-povo-mais-de-13-mil-familias-ja-retiraram-botijoes-em-apucarana/">Gás do Povo: mais de 1,3 mil famílias já retiraram botijões em Apucarana</a></h3>
+<p class="primeiro-paragrafo">Governo Federal disponibilizou 4,6 milhões de vales para recarga gratuita do gás de cozinha em dezembro</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+  <li>
+    <span>Cidade Verde · PI · edição de 11/12/2026</span>
+    <a class="" href="https://cidadeverde.com/economia/467730/gas-do-povo-libera-novos-vales-nesta-quinta-veja-quem-recebe">Gás do Povo libera novos vales nesta quinta; veja quem recebe</a>
+  </li>
+</ul>
     </article>
   </section>
 </div>
   </main>
-  <footer class="largura rodape"><a href="../arquivo/index.html">Arquivo de edições</a><span>Clipping de notícias Rede SUAS</span></footer>
-</body>
+<footer class="br-footer rodape">
+  <div class="largura">
+    <img class="rodape-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+    <nav class="rodape-links" aria-label="Navegação do rodapé">
+      <a href="../2026-12-13/index.html#snas">SNAS</a>
+<a href="../2026-12-13/index.html#suas">SUAS</a>
+<a href="../2026-12-13/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-13/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo de edições</a>
+
+    </nav>
+    <div class="rodape-meio">
+      <div>
+        <h2>Redes sociais</h2>
+        <div class="rodape-redes">
+          <!-- Ícones Font Awesome Free 5.15.4 (https://fontawesome.com/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). -->
+          <a class="instagram" href="https://www.instagram.com/snas_mds/" aria-label="Instagram da SNAS">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          </a>
+          <a class="youtube" href="https://www.youtube.com/channel/UC8YkP1rpSiNbyO0psEDB4CQ" aria-label="YouTube da SNAS">
+            <svg viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg>
+          </a>
+          <a class="blog" href="https://blog.mds.gov.br/redesuas/" aria-label="Blog da Rede SUAS">
+            <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M172.2 226.8c-14.6-2.9-28.2 8.9-28.2 23.8V301c0 10.2 7.1 18.4 16.7 22 18.2 6.8 31.3 24.4 31.3 45 0 26.5-21.5 48-48 48s-48-21.5-48-48V120c0-13.3-10.7-24-24-24H24c-13.3 0-24 10.7-24 24v248c0 89.5 82.1 160.2 175 140.7 54.4-11.4 98.3-55.4 109.7-109.7 17.4-82.9-37-157.2-112.5-172.2zM209 0c-9.2-.5-17 6.8-17 16v31.6c0 8.5 6.6 15.5 15 15.9 129.4 7 233.4 112 240.9 241.5.5 8.4 7.5 15 15.9 15h32.1c9.2 0 16.5-7.8 16-17C503.4 139.8 372.2 8.6 209 0zm.3 96c-9.3-.7-17.3 6.7-17.3 16.1v32.1c0 8.4 6.5 15.3 14.8 15.9 76.8 6.3 138 68.2 144.9 145.2.8 8.3 7.6 14.7 15.9 14.7h32.2c9.3 0 16.8-8 16.1-17.3-8.4-110.1-96.5-198.2-206.6-206.7z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="rodape-acesso" href="https://www.gov.br/acessoainformacao/pt-br">
+        <img src="../static/govbr/acesso-informacao.svg" alt="" width="40" height="40">
+        <span>Acesso à<br>informação</span>
+      </a>
+    </div>
+  </div>
+</footer></body>
 </html>

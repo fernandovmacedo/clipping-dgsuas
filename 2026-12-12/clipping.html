@@ -5,51 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Clipping de 12/12/2026 — Clipping de notícias Rede SUAS</title>
+  <script src="../static/tema.js"></script>
+  <link rel="stylesheet" href="../static/govbr/core-lite.min.css">
   <link rel="stylesheet" href="../static/site.css">
   <script type="module" src="../static/site.js"></script>
 </head>
 <body data-raiz="../" data-dia="2026-12-12">
-  <a class="pular" href="#conteudo">Ir ao conteúdo</a>
-  <header class="cabecalho">
-    <div class="faixa largura">
-      <a class="marca" href="../index.html">Clipping de notícias Rede SUAS</a>
-      <div class="ferramentas">
-        <form class="busca-cabecalho" action="../2026-12-12/clipping.html">
-          <label class="sr" for="busca-edicao">Buscar na edição</label>
-          <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
-          <button type="submit">Buscar</button>
-        </form>
-        <form data-data data-destino="index.html" hidden>
-          <label class="sr" for="data-edicao">Data da edição</label>
-          <input type="date" id="data-edicao" name="dia" value="2026-12-12" required>
-          <button type="submit">Abrir edição</button>
-          <span class="sr" role="status"></span>
+  <a class="br-button primary pular" href="#conteudo">Ir ao conteúdo</a>
+  <header class="br-header small cabecalho">
+    <div class="largura">
+      <div class="header-bottom faixa">
+        <div class="header-menu">
+          <img class="header-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+          <span class="br-divider vertical" aria-hidden="true"></span>
+          <a class="header-title marca" href="../index.html">Clipping de notícias Rede SUAS</a>
+        </div>
+        <button class="br-button circle small tema-botao" type="button" data-tema-botao
+                aria-label="Modo noturno" aria-pressed="false" hidden><span aria-hidden="true">☾</span></button>
+        <form class="busca-cabecalho" role="search" action="../2026-12-12/clipping.html">
+          <div class="br-input input-highlight small">
+            <label class="sr" for="busca-edicao">Buscar na edição</label>
+            <input type="search" id="busca-edicao" name="q" placeholder="Buscar na edição">
+          </div>
+          <button class="br-button primary small" type="submit">Buscar</button>
         </form>
       </div>
+      <nav class="menu" aria-label="Seções">
+        <a href="../2026-12-12/index.html#snas">SNAS</a>
+<a href="../2026-12-12/index.html#suas">SUAS</a>
+<a href="../2026-12-12/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-12/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo</a>
+
+      </nav>
     </div>
-    <nav class="menu largura" aria-label="Seções">
-      <a href="../2026-12-12/index.html#snas">SNAS</a>
-      <a href="../2026-12-12/index.html#suas">SUAS</a>
-      <a href="../2026-12-12/index.html#estendido">Cadastro Único e benefícios</a>
-      <a href="../2026-12-12/index.html#mds">MDS</a>
-      <a href="../arquivo/index.html">Arquivo</a>
-    </nav>
   </header>
-  <main class="largura" id="conteudo">
+  <main class="largura" id="conteudo" tabindex="-1">
     <div class="edicao">
       <div>
-        <time datetime="2026-12-12">12/12/2026</time>
+<p class="data-atual">Edição de <time datetime="2026-12-12">12/12/2026</time></p>      </div>
+      <div class="edicao-controles">
+        <form class="seletor-data" data-data data-destino="index.html" hidden>
+  <div class="br-input">
+    <label for="data-edicao">Data da edição</label>
+    <input type="date" id="data-edicao" name="dia" value="2026-12-12" required>
+  </div>
+  <button class="br-button secondary" type="submit">Abrir edição</button>
+  <p class="sr" role="status"></p>
+</form>
+
+        <nav class="edicoes-vizinhas" aria-label="Edições vizinhas">
+<a rel="prev" href="../2026-12-11/index.html"><span aria-hidden="true">←</span> Anterior <span class="sr">11/12/2026</span></a><a rel="next" href="../2026-12-13/index.html">Seguinte <span aria-hidden="true">→</span> <span class="sr">13/12/2026</span></a>        </nav>
       </div>
-      <nav aria-label="Edições vizinhas">
-<a rel="prev" href="../2026-12-11/index.html">← Anterior <span class="sr">11/12/2026</span></a><a rel="next" href="../2026-12-13/index.html">Seguinte → <span class="sr">13/12/2026</span></a>      </nav>
     </div>
 <h1>Clipping da edição</h1>
 <div data-clipping data-index="../2026-12-12/indice.json">
-  <form class="filtros" data-filtros hidden>
-    <label>Título <input type="search" name="q"></label>
-    <label>Seção <select name="secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select></label>
-    <label>Veículo <select name="fonte"><option value="">Todos</option><option>A Tribuna</option><option>Campo Grande News</option><option>Correio Popular</option><option>Diário de Santa Maria</option><option>Diário do Vale</option><option>Estado de Minas</option><option>g1</option><option>Jornal Opinião</option><option>Notícias da Prefeitura de Amaturá</option><option>Notícias da Prefeitura de Careiro</option><option>Notícias da Prefeitura de Jaguaruana</option><option>Notícias da Prefeitura de Juazeiro do Norte</option><option>Notícias da Prefeitura de Martinópolis</option><option>Notícias da Prefeitura de São José de Princesa</option><option>Notícias da Prefeitura de Vitória</option><option>Notícias da Prefeitura de Zabelê</option><option>O Dia</option><option>O Globo</option><option>O Mossoroense</option><option>Rondônia Dinâmica</option><option>Roraima 1</option></select></label>
-    <button type="reset">Limpar</button>
+  <form class="filtros" aria-label="Filtros do clipping" data-filtros hidden>
+    <div class="br-input">
+      <label for="filtro-titulo">Título</label>
+      <input type="search" name="q" id="filtro-titulo">
+    </div>
+    <div class="br-input">
+      <label for="filtro-secao">Seção</label>
+      <select name="secao" id="filtro-secao"><option value="">Todas</option><option value="snas">SNAS</option><option value="suas">SUAS</option><option value="estendido">Cadastro Único e benefícios</option><option value="mds">MDS</option></select>
+    </div>
+    <div class="br-input">
+      <label for="filtro-fonte">Veículo</label>
+      <select name="fonte" id="filtro-fonte"><option value="">Todos</option><option value="A Tribuna">A Tribuna · ES</option><option value="Campo Grande News">Campo Grande News · MS</option><option value="Correio Popular">Correio Popular · RO</option><option value="Diário de Santa Maria">Diário de Santa Maria · RS</option><option value="Diário do Vale">Diário do Vale · RJ</option><option value="Estado de Minas">Estado de Minas · MG</option><option value="g1">g1</option><option value="Jornal Opinião">Jornal Opinião · AC</option><option value="Notícias da Prefeitura de Amaturá">Notícias da Prefeitura de Amaturá · AM</option><option value="Notícias da Prefeitura de Careiro">Notícias da Prefeitura de Careiro · AM</option><option value="Notícias da Prefeitura de Jaguaruana">Notícias da Prefeitura de Jaguaruana · CE</option><option value="Notícias da Prefeitura de Juazeiro do Norte">Notícias da Prefeitura de Juazeiro do Norte · CE</option><option value="Notícias da Prefeitura de Martinópolis">Notícias da Prefeitura de Martinópolis · SP</option><option value="Notícias da Prefeitura de São José de Princesa">Notícias da Prefeitura de São José de Princesa · PB</option><option value="Notícias da Prefeitura de Vitória">Notícias da Prefeitura de Vitória · ES</option><option value="Notícias da Prefeitura de Zabelê">Notícias da Prefeitura de Zabelê · PB</option><option value="O Dia">O Dia · RJ</option><option value="O Globo">O Globo</option><option value="O Mossoroense">O Mossoroense · RN</option><option value="Rondônia Dinâmica">Rondônia Dinâmica · RO</option><option value="Roraima 1">Roraima 1 · RR</option></select>
+    </div>
+    <button class="br-button secondary" type="reset">Limpar</button>
   </form>
   <p role="status" data-status></p>
   <section class="secao" id="snas" data-secao>
@@ -59,99 +83,99 @@
   <section class="secao" id="suas" data-secao>
     <h2>SUAS</h2>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Diário do Vale</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://diariodovale.com.br/cidade/acao-comunitaria-leva-servicos-e-atividades-de-lazer-ao-bairro-belmonte-em-vr/">Ação comunitária leva serviços e atividades de lazer ao bairro Belmonte, em VR</a></h3>
-<p class="primeiro-paragrafo">Volta Redonda – Moradores do Condomínio Residencial Therezinha Gonçalves, no bairro Belmonte, receberam nesta semana uma ação comunitária com serviços públicos, orientações de saúde, atendimento social e atividades recreativas. A programação também incluiu informações sobre os direitos das Pessoas com Deficiência (PCDs).</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Campo Grande News</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.campograndenews.com.br/cidades/interior/com-pontes-interditadas-assentamentos-em-bela-vista-ficam-isolados">Com pontes interditadas, assentamentos em Bela Vista ficam isolados</a></h3>
-<p class="primeiro-paragrafo">Os assentamentos de Santa Marina e Caracol, em Bela Vista, estão isolados desde ontem (11), devido às cheias na Bacia do Rio Apa. Um vídeo publicado pela prefeitura da cidade de fronteira, localizada a 324 quilômetros de Campo Grande, mostra que a água do Rio Piripucu chegou ao nível da ponte, impedindo a passagem dos moradores. “O transbordamento dos cursos d’água, especialmente do Córrego Azul,…</p>    </article>
-    <article class="linha" data-noticia>
-      <div class="origem"><span>Diário de Santa Maria</span><time datetime="2026-12-12">12/12/2026</time></div>
-      <h3><a class="" href="https://www.diariosm.com.br/noticias/geral/estado-paga-segundo-lote-do-volta-por-cima-a-481-familias-atingidas-pelo-temporal-em-tupancireta.30901333">Estado paga segundo lote do Volta por Cima a 481 famílias atingidas pelo temporal em Tupanciretã</a></h3>
-<p class="primeiro-paragrafo">Com novo repasse de mais de R$ 1,2 milhão, programa já destinou R$ 4,91 milhões a 1.964 famílias do município</p>    </article>
-    <article class="linha" data-noticia>
       <div class="origem"><span>g1</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/inundacoes-em-piracicaba-e-regiao-veja-como-se-inscrever-para-receber-auxilio-de-r-1-mil-de-sp.ghtml">Inundações em Piracicaba e região: veja como se inscrever para receber auxílio de R$ 1 mil de SP</a></h3>
 <p class="primeiro-paragrafo">Famílias perderam pertences após alagamentos em Piracicaba Reprodução/EPTV O Governo de São Paulo detalhou, nesta sexta-feira (11), o passo a passo para que as famílias atingidas pelas fortes chuvas de dezembro de 2026 nas regiões de Piracicaba (SP) e Campinas (SP) acessem o apoio socioassistencial, que inclui um repasse de R$ 1 mil por família. As chuvas intensas que atingiram a região entre os…</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Agência SP · edição de 11/12/2026</span>
+    <span>Agência SP · SP · edição de 11/12/2026</span>
     <a class="" href="https://www.agenciasp.sp.gov.br/social/sp-familias-chuvas/">Governo de SP detalha o passo a passo do atendimento às famílias atingidas pelas chuvas</a>
   </li>
 </ul>
     </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>O Dia</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Diário do Vale · RJ</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://diariodovale.com.br/cidade/acao-comunitaria-leva-servicos-e-atividades-de-lazer-ao-bairro-belmonte-em-vr/">Ação comunitária leva serviços e atividades de lazer ao bairro Belmonte, em VR</a></h3>
+<p class="primeiro-paragrafo">Volta Redonda – Moradores do Condomínio Residencial Therezinha Gonçalves, no bairro Belmonte, receberam nesta semana uma ação comunitária com serviços públicos, orientações de saúde, atendimento social e atividades recreativas. A programação também incluiu informações sobre os direitos das Pessoas com Deficiência (PCDs).</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Campo Grande News · MS</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.campograndenews.com.br/cidades/interior/com-pontes-interditadas-assentamentos-em-bela-vista-ficam-isolados">Com pontes interditadas, assentamentos em Bela Vista ficam isolados</a></h3>
+<p class="primeiro-paragrafo">Os assentamentos de Santa Marina e Caracol, em Bela Vista, estão isolados desde ontem (11), devido às cheias na Bacia do Rio Apa. Um vídeo publicado pela prefeitura da cidade de fronteira, localizada a 324 quilômetros de Campo Grande, mostra que a água do Rio Piripucu chegou ao nível da ponte, impedindo a passagem dos moradores. “O transbordamento dos cursos d’água, especialmente do Córrego Azul,…</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>Diário de Santa Maria · RS</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <h3><a class="" href="https://www.diariosm.com.br/noticias/geral/estado-paga-segundo-lote-do-volta-por-cima-a-481-familias-atingidas-pelo-temporal-em-tupancireta.30901333">Estado paga segundo lote do Volta por Cima a 481 famílias atingidas pelo temporal em Tupanciretã</a></h3>
+<p class="primeiro-paragrafo">Com novo repasse de mais de R$ 1,2 milhão, programa já destinou R$ 4,91 milhões a 1.964 famílias do município</p>    </article>
+    <article class="linha" data-noticia>
+      <div class="origem"><span>O Dia · RJ</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://odia.ig.com.br/rio-de-janeiro/2026/12/7330965-mutirao-nos-arcos-da-lapa-oferece-vacinacao-e-servicos-gratuitos.html">Mutirão nos Arcos da Lapa oferece vacinação e serviços gratuitos</a></h3>
 <p class="primeiro-paragrafo">Moradores em situação de vulnerabilidade social poderão ter acesso a vacinação, atendimento previdenciário, orientação sobre benefícios sociais e até cortes de cabelo gratuitos nos Arcos da Lapa, no Centro do Rio. Os serviços serão oferecidos na próxima terça-feira (15), durante um mutirão promovido pelo Sesc RJ, em parceria com o INSS, a Prefeitura do Rio e o Senac RJ. A ação acontece das 10h às…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Estado de Minas</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Estado de Minas · MG</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://www.em.com.br/gerais/2026/12/7553500-rocha-se-parte-e-120-pessoas-precisam-evacuar-predio-em-juiz-de-fora.html">Rocha se parte e 120 pessoas precisam evacuar prédio em Juiz de Fora</a></h3>
-<p class="primeiro-paragrafo">Rocha se parte e 120 pessoas precisam evacuar prédio em Juiz de Fora</p>    </article>
+<p class="primeiro-paragrafo">Um bloco rochoso se dividiu em três partes, cada uma com 50 toneladas</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Correio Popular</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Correio Popular · RO</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://correiopopular.com.br/vernot.php?id=621696">Sem título</a></h3>
 <p class="primeiro-paragrafo">JARU Programa Mamãe Cheguei entregou mais de 170 kits maternidade em 2026 Data da notícia: 2026-12-11 12:16:27</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Rondônia Dinâmica · edição de 11/12/2026</span>
+    <span>Rondônia Dinâmica · RO · edição de 11/12/2026</span>
     <a class="" href="https://www.rondoniadinamica.com/noticias/2026/12/programa-realizado-por-meio-de-parceria-entre-o-governo-e-a-prefeitura-entregou-mais-de-170-kits-maternidade-ao-longo-de-2026,260730.shtml">Programa realizado por meio de parceria entre o Governo e a Prefeitura entregou mais de 170 kits maternidade ao longo de 2026</a>
   </li>
 </ul>
     </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Roraima 1</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Roraima 1 · RR</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://roraima1.com.br/governador-eleito-anuncia-gabriel-de-paula-como-novo-secretario-da-setrabes-em-roraima/">Governador eleito anuncia Gabriel de Paula como novo secretário da Setrabes em Roraima</a></h3>
 <p class="primeiro-paragrafo">O governador eleito de Roraima, Arthur Henrique (PL), anunciou nesta sexta-feira, 11, Gabriel Sousa de Paula como novo secretário de Trabalho e Bem-Estar Social (Setrabes) para a próxima gestão. O nome foi divulgado nas redes sociais do futuro governador, que destacou a experiência do indicado na administração pública e na área de assistência social.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Jornal Opinião</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Jornal Opinião · AC</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://jornalopiniao.net/prefeitura-de-rio-branco-fortalece-assistencia-social-com-entrega-de-veiculos-equipamentos-e-repasse-ao-lar-dos-vicentinos/">Prefeitura de Rio Branco fortalece assistência social com entrega de veículos, equipamentos e repasse ao Lar dos Vicentinos</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Rio Branco, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, reforçou as políticas públicas de proteção social com a entrega de veículos e equipamentos destinados à rede socioassistencial do município, além da formalização de um novo termo de parceria com o Lar dos Vicentinos.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Página 20 (PáginaNet) · edição de 11/12/2026</span>
+    <span>Página 20 (PáginaNet) · AC · edição de 11/12/2026</span>
     <a class="" href="https://paginanet.com.br/prefeitura-de-rio-branco-fortalece-assistencia-social-com/">Prefeitura de Rio Branco fortalece assistência social com entrega de veículos, equipamentos e repasse ao Lar dos Vicentinos</a>
   </li>
 </ul>
     </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Careiro</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Careiro · AM</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://careiro.am.gov.br/confraternizacao-cras-purupuru/">Confraternização celebra empenho da equipe do CRAS Purupuru</a></h3>
 <p class="primeiro-paragrafo">- Valorização e reconhecimento dos profissionais da assistência social.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Zabelê</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de Zabelê · PB</span></div>
       <h3><a class="" href="https://www.zabele.pb.gov.br/noticia/In%C3%ADcio-das-atividades-com-o-grupo-de-gestantes-do-munic%C3%ADpio-">Início das atividades com o grupo de gestantes do município!</a></h3>
-<p class="primeiro-paragrafo">Início das atividades com o grupo de gestantes do município!</p>    </article>
+<p class="primeiro-paragrafo">No dia 15 de Agosto, realizamos um encontro especial voltado para as mulheres gestantes do nosso município.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de São José de Princesa</span></div>
+      <div class="origem"><span>Notícias da Prefeitura de São José de Princesa · PB</span></div>
       <h3><a class="" href="https://www.saojosedeprincesa.pb.gov.br/noticia/programa-crianca-feliz-atendera-cerca-de-90-familias-de-sao-jose-de-princesa.-">Programa Criança Feliz atenderá cerca de 90 famílias de São José de Princesa.</a></h3>
-<p class="primeiro-paragrafo">Programa Criança Feliz atenderá cerca de 90 famílias de São José de Princesa.</p>    </article>
+<p class="primeiro-paragrafo">A Prefeitura da cidade de São</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória · ES</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="http://www.vitoria.es.gov.br/noticias/celebracao-de-natal-no-centro-pop-centro-assegura-convivencia-comunitaria-57966">Assistência Social - Celebração de Natal no Centro Pop Centro assegura convivência comunitária</a></h3>
 <p class="primeiro-paragrafo">O clima de Natal tomou conta do Centro de Referência Especializado para População em Situação de Rua (Centro Pop) Centro, nesta quinta-feira (10). Em parceria com o Projeto Sol, a equipe do serviço promoveu um café da manhã especial para os munícipes atendidos na unidade. Os 100 participantes de atividades no serviço receberam lembranças do evento.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Vitória</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Vitória · ES</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="http://www.vitoria.es.gov.br/noticias/cras-inhangueta-reune-atendidos-em-festa-que-celebra-a-convivencia-e-os-lacos-comunitarios-57965">Assistência Social - Cras Inhanguetá reúne atendidos em festa que celebra a convivência e os laços comunitários</a></h3>
 <p class="primeiro-paragrafo">Depois de encantar as famílias com uma decoração natalina repleta de árvores enfeitadas, luzes e cores, o Centro de Referência de Assistência Social (Cras) de Inhanguetá abriu as portas, nesta sexta-feira (11), para uma grande festa de confraternização. O encontro reuniu mais de 50 pessoas acompanhadas pelo serviço e teve como propósito celebrar a vida, compartilhar alegrias e fortalecer os…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Amaturá</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Amaturá · AM</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://amatura.am.gov.br/expo-cras-amatura-talento-e-cultura/">EXPO CRAS Amaturá celebra talentos e cultura na Praça São Cristóvão</a></h3>
 <p class="primeiro-paragrafo">- Celebração da diversidade cultural e talentos locais através da EXPO CRAS.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Martinópolis</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Martinópolis · SP</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://www.martinopolis.sp.gov.br/portal/noticias/0/3/2749/martinopolis-inicia-distribuicao-de-kits-de-ajuda-humanitaria-as-familias-atingidas-pelo-temporal">Martinópolis inicia distribuição de kits de ajuda humanitária às famílias atingidas pelo temporal</a></h3>
-<p class="primeiro-paragrafo">Martinópolis inicia distribuição de kits de ajuda humanitária às famílias atingidas pelo temporal</p>    </article>
+<p class="primeiro-paragrafo">A distribuição de kits de ajuda humanitária enviados pela Defesa Civil do Estado de São Paulo, em conjunto com o Fundo Social de São Paulo, teve início nesta quarta-feira (09/12), em Martinópolis.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Juazeiro do Norte</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Juazeiro do Norte · CE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="http://www.juazeirodonorte.ce.gov.br/informa.php?id=33087">Natal dos CRAS inicia programação nesta sexta-feira (11)</a></h3>
 <p class="primeiro-paragrafo">A Prefeitura de Juazeiro do Norte, por meio da Secretaria de Assistência Social (SAS), iniciou nesta sexta-feira (11), a realização do Natal dos CRAS, com uma programação especial para todas as 10 unidades dos CRAS municipais. A programação terá encerramento no dia 17 de dezembro.</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
-    <span>Notícias da Prefeitura de Juazeiro do Norte · edição de 10/12/2026</span>
+    <span>Notícias da Prefeitura de Juazeiro do Norte · CE · edição de 10/12/2026</span>
     <a class="" href="https://www.juazeirodonorte.ce.gov.br/informa/33087/natal-dos-cras-inicia-programa-o-nesta-sexta-feira">Natal dos CRAS inicia programação nesta sexta-feira (11)</a>
   </li>
 </ul>
     </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Notícias da Prefeitura de Jaguaruana</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>Notícias da Prefeitura de Jaguaruana · CE</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="http://www.jaguaruana.ce.gov.br/informa.php?id=5273">Secretaria de Assistência Social da Prefeitura de Jaguaruana realiza mais uma etapa da entrega do Kit Bebê!</a></h3>
 <p class="primeiro-paragrafo">A ação leva cuidado e apoio para as mamães que estão à espera dos seus pequenos.</p>    </article>
   </section>
@@ -160,7 +184,7 @@
     <article class="linha" data-noticia>
       <div class="origem"><span>O Globo</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://oglobo.globo.com/economia/noticia/2026/12/12/de-beneficio-do-inss-ao-pispasep-veja-o-que-muda-com-o-salario-minimo-de-r-1743-em-2027.ghtml">De benefício do INSS ao PIS/Pasep, veja o que muda com o salário mínimo de R$ 1.743 em 2027</a></h3>
-<p class="primeiro-paragrafo">De benefício do INSS ao PIS/Pasep, veja o que muda com o salário mínimo de R$ 1.743 em 2027</p><ul class="relacionadas" aria-label="Matérias relacionadas">
+<p class="primeiro-paragrafo">Valor ficará R$ 122 acima do patamar atual e vai alterar pagamentos de seguro-desemprego, benefícios do INSS, abono salarial do PIS/Pasep e indenizações de quem ganha ações nos Juizados Especiais</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
     <span>O Globo · edição de 11/12/2026</span>
     <a class="" href="https://oglobo.globo.com/economia/noticia/2026/12/11/salario-minimo-sera-de-r-1743-em-2027-veja-o-que-vai-mudar-com-o-novo-piso-nacional.ghtml">Salário mínimo deve ser R$ 1.743 em 2027; veja o que muda com o novo piso nacional</a>
@@ -168,15 +192,15 @@
 </ul>
     </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>Rondônia Dinâmica</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>Rondônia Dinâmica · RO</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://www.rondoniadinamica.com/noticias/2026/12/mutirao-do-inss-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13,260919.shtml">Mutirão do INSS oferece mais de 7 mil vagas neste fim de semana (12 e 13)</a></h3>
 <p class="primeiro-paragrafo">O Governo Federal, por meio do Ministério da Previdência Social, realiza neste sábado e domingo um mutirão de perícias médicas para benefícios por incapacidade e assistenciais (BPC/LOAS). Os atendimentos serão realizados em cidades de 11 estados, em quatro regiões do país. Para ser atendido, o cidadão precisa agendar pelo site ou aplicativo Meu INSS ou por ligação para a Central 135. São, ao…</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>A Tribuna</span><time datetime="2026-12-12">12/12/2026</time></div>
+      <div class="origem"><span>A Tribuna · ES</span><time datetime="2026-12-12">12/12/2026</time></div>
       <h3><a class="" href="https://tribunaonline.com.br/economia/nova-lei-limita-acoes-na-justica-contra-o-inss/">Nova lei limita ações na Justiça contra o INSS</a></h3>
 <p class="primeiro-paragrafo">Quem tiver um pedido de aposentadoria, pensão ou outro benefício negado pelo INSS poderá enfrentar mais dificuldades para conseguir a liberação do pagamento pela Justiça.</p>    </article>
     <article class="linha" data-noticia>
-      <div class="origem"><span>O Mossoroense</span><time datetime="2026-12-11">11/12/2026</time></div>
+      <div class="origem"><span>O Mossoroense · RN</span><time datetime="2026-12-11">11/12/2026</time></div>
       <h3><a class="" href="https://omossoroense.com.br/salario-minimo-sobe-para-r-1-743-em-2027/">Salário mínimo sobe para R$ 1.743 em 2027</a></h3>
 <p class="primeiro-paragrafo">O salário mínimo nacional será de R$ 1.743 a partir de 1º de janeiro de 2027, aumento de R$ 122 sobre o piso atual, de R$ 1.621, equivalente a cerca de 7,5%. O valor foi definido nesta sexta-feira (11), após a divulgação da inflação de novembro pelo Instituto Brasileiro de Geografia e Estatística (IBGE), e confirmado pelo Ministério do Planejamento e Orçamento. Falta apenas o decreto presidencial…</p><ul class="relacionadas" aria-label="Matérias relacionadas">
   <li>
@@ -192,6 +216,38 @@
   </section>
 </div>
   </main>
-  <footer class="largura rodape"><a href="../arquivo/index.html">Arquivo de edições</a><span>Clipping de notícias Rede SUAS</span></footer>
-</body>
+<footer class="br-footer rodape">
+  <div class="largura">
+    <img class="rodape-govbr" src="../static/govbr/govbr.webp" alt="gov.br" width="200" height="72">
+    <nav class="rodape-links" aria-label="Navegação do rodapé">
+      <a href="../2026-12-12/index.html#snas">SNAS</a>
+<a href="../2026-12-12/index.html#suas">SUAS</a>
+<a href="../2026-12-12/index.html#estendido">Cadastro Único e benefícios</a>
+<a href="../2026-12-12/index.html#mds">MDS</a>
+<a href="../arquivo/index.html">Arquivo de edições</a>
+
+    </nav>
+    <div class="rodape-meio">
+      <div>
+        <h2>Redes sociais</h2>
+        <div class="rodape-redes">
+          <!-- Ícones Font Awesome Free 5.15.4 (https://fontawesome.com/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). -->
+          <a class="instagram" href="https://www.instagram.com/snas_mds/" aria-label="Instagram da SNAS">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          </a>
+          <a class="youtube" href="https://www.youtube.com/channel/UC8YkP1rpSiNbyO0psEDB4CQ" aria-label="YouTube da SNAS">
+            <svg viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg>
+          </a>
+          <a class="blog" href="https://blog.mds.gov.br/redesuas/" aria-label="Blog da Rede SUAS">
+            <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M172.2 226.8c-14.6-2.9-28.2 8.9-28.2 23.8V301c0 10.2 7.1 18.4 16.7 22 18.2 6.8 31.3 24.4 31.3 45 0 26.5-21.5 48-48 48s-48-21.5-48-48V120c0-13.3-10.7-24-24-24H24c-13.3 0-24 10.7-24 24v248c0 89.5 82.1 160.2 175 140.7 54.4-11.4 98.3-55.4 109.7-109.7 17.4-82.9-37-157.2-112.5-172.2zM209 0c-9.2-.5-17 6.8-17 16v31.6c0 8.5 6.6 15.5 15 15.9 129.4 7 233.4 112 240.9 241.5.5 8.4 7.5 15 15.9 15h32.1c9.2 0 16.5-7.8 16-17C503.4 139.8 372.2 8.6 209 0zm.3 96c-9.3-.7-17.3 6.7-17.3 16.1v32.1c0 8.4 6.5 15.3 14.8 15.9 76.8 6.3 138 68.2 144.9 145.2.8 8.3 7.6 14.7 15.9 14.7h32.2c9.3 0 16.8-8 16.1-17.3-8.4-110.1-96.5-198.2-206.6-206.7z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="rodape-acesso" href="https://www.gov.br/acessoainformacao/pt-br">
+        <img src="../static/govbr/acesso-informacao.svg" alt="" width="40" height="40">
+        <span>Acesso à<br>informação</span>
+      </a>
+    </div>
+  </div>
+</footer></body>
 </html>
