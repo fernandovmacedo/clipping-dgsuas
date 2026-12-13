@@ -69,14 +69,17 @@ main { min-height: 63vh; padding-block: 1.5rem 3rem; }
 
 .grade-destaques { display: grid; grid-template-columns: 3fr 2fr; border-block: 1px solid var(--linha); }
 .grade-destaques.unica { grid-template-columns: 1fr; }
-.chamada { padding: 1rem 0; min-width: 0; }
+.chamada { display: flow-root; padding: 1rem 0; min-width: 0; }
 .manchete { padding: 1.7rem 2rem 2rem; background: #eef2e8; }
 .manchete h3 { font-size: clamp(1.9rem, 3.7vw, 3.2rem); letter-spacing: -.045em; }
 .laterais { padding-inline: 1.35rem; }
 .laterais > .chamada + .chamada { border-top: 1px solid var(--linha); }
 .origem { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .65rem; color: var(--suave); font-size: .8rem; margin: 0 0 .4rem; }
 .origem > :first-child { font-weight: 750; color: var(--marca); }
-.foto { display: block; width: 100%; max-height: 23rem; object-fit: cover; margin-block: .85rem; border-radius: .2rem; }
+.foto-chamada { margin: .85rem 0; }
+.foto-chamada img { display: block; width: 100%; aspect-ratio: 16/9; max-height: 23rem; object-fit: cover; border-radius: .2rem; }
+.foto-chamada.miniatura { width: 7.5rem; float: right; margin: 0 0 .45rem .7rem; }
+.foto-chamada.miniatura img { aspect-ratio: 4/3; }
 .relacionadas { margin: .55rem 0 .65rem; padding: 0 0 0 .65rem; border-left: 2px solid #a4bca5; list-style: none; font-size: .86rem; }
 .relacionadas li + li { margin-top: .3rem; }
 .relacionadas span:not(a span) { display: block; font-size: .76rem; color: var(--suave); }

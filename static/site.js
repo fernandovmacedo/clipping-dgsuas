@@ -120,3 +120,9 @@ const seletor = document.querySelector("[data-data]");
 if (seletor) rotaData(seletor);
 const lista = document.querySelector("[data-clipping]");
 if (lista) clipping(lista);
+
+for (const imagem of document.querySelectorAll(".foto-chamada img")) {
+  const ocultar = () => { imagem.closest("figure").hidden = true; };
+  if (imagem.complete && imagem.naturalWidth === 0) ocultar();
+  else imagem.addEventListener("error", ocultar, { once: true });
+}
