@@ -110,6 +110,12 @@ summary { cursor: pointer; }
 .paginacao, .rodape { display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
 .rodape { justify-content: space-between; border-top: 1px solid var(--linha); padding-block: 1rem; color: var(--suave); font-size: .86rem; }
 
+@media (width > 58rem) {
+  .grade-secao.invertida { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .grade-secao.compacta.invertida { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .invertida > .manchete { grid-area: 1 / 2; }
+  .invertida > .chamadas-secao { grid-area: 1 / 1; }
+}
 @media (max-width: 58rem) {
   .faixa { align-items: start; flex-direction: column; }
   .grade-secao, .grade-secao.compacta { grid-template-columns: 1fr; gap: .35rem; }
