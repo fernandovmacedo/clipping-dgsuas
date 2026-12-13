@@ -52,7 +52,7 @@ h3 a:hover, .linha h2 a:hover { color: var(--marca); text-decoration: underline;
 .ferramentas, .ferramentas form { display: flex; gap: .45rem; align-items: center; }
 .ferramentas { flex-wrap: wrap; }
 .ferramentas [role="status"]:not(.sr) { font-size: .82rem; max-width: 12rem; }
-.busca-cabecalho input { width: 10rem; }
+.busca-cabecalho input { width: 11rem; }
 .menu, .abas { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem 1.35rem; font-size: .92rem; }
 .menu a, .abas a { padding: .45rem 0; text-decoration: none; font-weight: 650; }
 .menu [aria-current], .abas [aria-current] { border-bottom: 2px solid var(--marca); }
