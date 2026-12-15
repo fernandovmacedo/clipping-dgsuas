@@ -76,6 +76,7 @@ function rotaData(form) {
 
 function clipping(container) {
   const form = container.querySelector("form");
+  const filtroExtra = form.querySelector("[data-filtro-extra]");
   const linhas = [...container.querySelectorAll("[data-noticia]")];
   const secoes = [...container.querySelectorAll("[data-secao]")];
   const status = container.querySelector("[data-status]");
@@ -85,7 +86,8 @@ function clipping(container) {
     const titulo = normalizar(busca.get("q") || "");
     const fonte = busca.get("fonte");
     const secao = busca.get("secao");
-    const filtrando = titulo || fonte || secao;
+    const extra = filtroExtra && busca.get(filtroExtra.name);
+    const filtrando = titulo || fonte || secao || extra;
     if (!filtrando) {
       for (const item of [...secoes, ...linhas]) item.hidden = false;
       status.textContent = "";
@@ -97,9 +99,10 @@ function clipping(container) {
       const noticias = await indice;
       if (rodada !== revisao) return;
       let total = 0;
-      noticias.forEach(([t, f, s, , , rotuloFonte], i) => {
+      noticias.forEach(([t, f, s, , , rotuloFonte, valorExtra], i) => {
         const visivel = (!titulo || normalizar(t).includes(titulo))
-          && (!fonte || fonte === f || fonte === rotuloFonte) && (!secao || secao === s);
+          && (!fonte || fonte === f || fonte === rotuloFonte) && (!secao || secao === s)
+          && (!extra || extra === valorExtra);
         linhas[i].hidden = !visivel;
         if (visivel) total++;
       });

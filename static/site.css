@@ -86,6 +86,12 @@
   filter: brightness(0) invert(1);
 }
 
+[data-tema="escuro"] .header-rede-suas {
+  background: var(--gray-2);
+  border-radius: 2px;
+  box-shadow: 0 0 0 3px var(--gray-2);
+}
+
 [hidden] { display: none !important; }
 
 body {
@@ -140,7 +146,7 @@ a, summary { text-underline-offset: .2em; }
   gap: var(--spacing-scale-2x);
 }
 
-.header-govbr { flex: none; height: 26px; width: auto; }
+.header-govbr, .header-rede-suas { flex: none; height: 26px; width: auto; }
 .cabecalho .header-menu .br-divider { flex: none; align-self: stretch; }
 
 .cabecalho .header-menu .marca {
@@ -305,6 +311,41 @@ main > h1 {
   color: var(--color-light);
 }
 
+.br-tag.etiqueta[data-cor] {
+  background: var(--etiqueta-clara);
+  color: var(--etiqueta-escura);
+}
+
+[data-tema="escuro"] .br-tag.etiqueta[data-cor] {
+  background: var(--etiqueta-escura);
+  color: var(--etiqueta-clara);
+}
+
+[data-cor="verde"] {
+  --etiqueta-clara: var(--green-cool-vivid-10);
+  --etiqueta-escura: var(--green-cool-vivid-80);
+}
+
+[data-cor="vermelha"] {
+  --etiqueta-clara: var(--red-vivid-10);
+  --etiqueta-escura: var(--red-vivid-80);
+}
+
+[data-cor="amarela"] {
+  --etiqueta-clara: var(--yellow-vivid-10);
+  --etiqueta-escura: var(--yellow-vivid-80);
+}
+
+[data-cor="azul"] {
+  --etiqueta-clara: var(--blue-warm-vivid-10);
+  --etiqueta-escura: var(--blue-warm-vivid-80);
+}
+
+[data-cor="cinza"] {
+  --etiqueta-clara: var(--gray-10);
+  --etiqueta-escura: var(--gray-80);
+}
+
 .edicao-capa .br-tag.etiqueta { margin-top: var(--spacing-scale-base); color: var(--blue-warm-vivid-90); }
 
 .abas {
@@ -374,6 +415,30 @@ main > h1 {
 
 .chamada .card-content { display: flow-root; }
 .chamada-topo { display: flex; align-items: start; justify-content: space-between; gap: var(--spacing-scale-base); }
+.chamada-metadados {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-scale-half) var(--spacing-scale-base);
+  margin-bottom: var(--spacing-scale-base);
+}
+
+.chamada-tempo {
+  color: var(--texto-secundario);
+  font-size: var(--font-size-scale-down-01);
+}
+
+.chamada-marcador {
+  display: inline-block;
+  inline-size: .8em;
+  aspect-ratio: 1;
+  margin-inline-end: .15em;
+  vertical-align: -.03em;
+  border-radius: 50%;
+  background-color: var(--etiqueta-clara);
+}
+
+[data-tema="escuro"] .chamada-marcador { background-color: var(--etiqueta-escura); }
 
 .manchete .br-card {
   --card-padding: var(--spacing-scale-3x);
@@ -643,6 +708,7 @@ summary:focus-visible, .filtros select:focus-visible {
   .largura { width: calc(100% - 2rem); }
   .cabecalho .faixa { gap: var(--spacing-scale-base); }
   .cabecalho .header-menu { gap: var(--spacing-scale-base); }
+  .header-rede-suas { height: 22px; }
   .cabecalho .header-menu .marca { font-size: var(--font-size-scale-base); }
   .cabecalho .busca-cabecalho, .cabecalho .seletor-data { flex-basis: 100%; }
   .busca-cabecalho .br-input { flex-basis: 8rem; }
